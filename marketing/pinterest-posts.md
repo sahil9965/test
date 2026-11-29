@@ -1314,3 +1314,30 @@ One pin a day, in this order. Cowork reads the same list from https://tools.rooh
 - **Description:** No. InvoiceKit works without an account. Your drafts are saved in your own browser on this device. Free tool: invoice.roohsites.com
 - **Alt text:** Do I need to sign up?: Create and download PDF invoices free. The image shows a one-page document preview, from invoice.roohsites.com.
 - **Keywords:** invoice generator, invoice template, free invoice generator, small business
+
+## Day 145: How many punches suit younger children?
+
+- **Board:** Small Business Printables
+- **Image:** https://tools.roohsites.com/pins/how-many-punches-suit-younger-children.png
+- **Link:** https://punchcard.roohsites.com/reward-punch-card-for-kids?utm_source=pinterest&utm_medium=social&utm_campaign=pins
+- **Description:** For ages 4 to 6, try 5 or 6 punches so the reward arrives within a week. Older children can handle 10 or 12 for a month-long goal. A reward that arrives soon matters more than a big one that is far away. Free tool: punchcard.roohsites.com
+- **Alt text:** How many punches suit younger children?: Loyalty punch cards, 10 per page. The image shows two loyalty punch cards with ten punch circles and a free reward, from punchcard.roohsites.com.
+- **Keywords:** reward punch card for kids, punch card template, loyalty card, small business
+
+## Day 146: How do Discord timestamps work?
+
+- **Board:** Streamer Schedules
+- **Image:** https://tools.roohsites.com/pins/how-do-discord-timestamps-work.png
+- **Link:** https://streamschedule.roohsites.com/?utm_source=pinterest&utm_medium=social&utm_campaign=pins
+- **Description:** Copy for Discord writes each stream as a code such as <t:1793044800:F>. Discord replaces the code with the date and time in each reader's own time zone, and <t:…:R> shows a countdown such as “in 3 days”. See the Discord timestamp guide. Free tool: streamschedule.roohsites.com
+- **Alt text:** How do Discord timestamps work?: Weekly stream schedules with time zones. The image shows a weekly stream schedule with days, times and stream titles, from streamschedule.roohsites.com.
+- **Keywords:** stream schedule template and maker with time zones, stream schedule, twitch schedule, streamer
+
+## Day 147: Does dual enrollment go on a homeschool transcript?
+
+- **Board:** Homeschool Records
+- **Image:** https://tools.roohsites.com/pins/does-dual-enrollment-go-on-a-homeschool-transcript.png
+- **Link:** https://transcript.roohsites.com/dual-enrollment-homeschool-transcript?utm_source=pinterest&utm_medium=social&utm_campaign=pins
+- **Description:** Yes. List each course in the year it was taken, with the grade from the college and the high school credit you award, marked as dual enrollment. Applicants usually also send the college's own transcript. Free tool: transcript.roohsites.com
+- **Alt text:** Does dual enrollment go on a homeschool transcript?: Homeschool transcripts and GPA, free. The image shows a one-page document preview, from transcript.roohsites.com.
+- **Keywords:** dual enrollment on a homeschool transcript, homeschool transcript, homeschool high school, gpa

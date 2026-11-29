@@ -2028,6 +2028,57 @@
       "desc": "No. InvoiceKit works without an account. Your drafts are saved in your own browser on this device. Free tool: invoice.roohsites.com",
       "keywords": "invoice generator, invoice template, free invoice generator, small business",
       "added": "2026-11-28"
+    },
+    {
+      "slug": "punchperk",
+      "file": "how-many-punches-suit-younger-children",
+      "path": "/reward-punch-card-for-kids",
+      "board": "Small Business Printables",
+      "headline": "How many punches suit younger children?",
+      "sub": "Loyalty punch cards, 10 per page",
+      "points": [
+        "10 cards per page",
+        "Letter & A4",
+        "Serials & backs"
+      ],
+      "visual": "punch",
+      "desc": "For ages 4 to 6, try 5 or 6 punches so the reward arrives within a week. Older children can handle 10 or 12 for a month-long goal. A reward that arrives soon matters more than a big one that is far away. Free tool: punchcard.roohsites.com",
+      "keywords": "reward punch card for kids, punch card template, loyalty card, small business",
+      "added": "2026-11-29"
+    },
+    {
+      "slug": "streamweek",
+      "file": "how-do-discord-timestamps-work",
+      "path": "/",
+      "board": "Streamer Schedules",
+      "headline": "How do Discord timestamps work?",
+      "sub": "Weekly stream schedules with time zones",
+      "points": [
+        "Auto time zones",
+        "Discord timestamps",
+        "5 image sizes"
+      ],
+      "visual": "week",
+      "desc": "Copy for Discord writes each stream as a code such as <t:1793044800:F>. Discord replaces the code with the date and time in each reader's own time zone, and <t:…:R> shows a countdown such as “in 3 days”. See the Discord timestamp guide. Free tool: streamschedule.roohsites.com",
+      "keywords": "stream schedule template and maker with time zones, stream schedule, twitch schedule, streamer",
+      "added": "2026-11-29"
+    },
+    {
+      "slug": "gradledger",
+      "file": "does-dual-enrollment-go-on-a-homeschool-transcript",
+      "path": "/dual-enrollment-homeschool-transcript",
+      "board": "Homeschool Records",
+      "headline": "Does dual enrollment go on a homeschool transcript?",
+      "sub": "Homeschool transcripts and GPA, free",
+      "points": [
+        "Weighted GPA",
+        "Course descriptions",
+        "Hours log"
+      ],
+      "visual": "document",
+      "desc": "Yes. List each course in the year it was taken, with the grade from the college and the high school credit you award, marked as dual enrollment. Applicants usually also send the college's own transcript. Free tool: transcript.roohsites.com",
+      "keywords": "dual enrollment on a homeschool transcript, homeschool transcript, homeschool high school, gpa",
+      "added": "2026-11-29"
     }
   ]
 }

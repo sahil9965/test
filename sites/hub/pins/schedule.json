@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "boards": {
     "Raffle & Event Tickets": "Free printable raffle, 50/50, drink and meal tickets with numbered stubs for fundraisers, PTOs, schools and events.",
     "Teacher Planning & A/B Day Calendars": "Free A/B day and rotating-schedule calendars, dated lesson planners and printables for teachers.",
@@ -1456,6 +1456,36 @@
       "link": "https://invoice.roohsites.com/?utm_source=pinterest&utm_medium=social&utm_campaign=pins",
       "alt": "Do I need to sign up?: Create and download PDF invoices free. The image shows a one-page document preview, from invoice.roohsites.com.",
       "keywords": "invoice generator, invoice template, free invoice generator, small business"
+    },
+    {
+      "day": 145,
+      "title": "How many punches suit younger children?",
+      "description": "For ages 4 to 6, try 5 or 6 punches so the reward arrives within a week. Older children can handle 10 or 12 for a month-long goal. A reward that arrives soon matters more than a big one that is far away. Free tool: punchcard.roohsites.com",
+      "board": "Small Business Printables",
+      "image": "https://tools.roohsites.com/pins/how-many-punches-suit-younger-children.png",
+      "link": "https://punchcard.roohsites.com/reward-punch-card-for-kids?utm_source=pinterest&utm_medium=social&utm_campaign=pins",
+      "alt": "How many punches suit younger children?: Loyalty punch cards, 10 per page. The image shows two loyalty punch cards with ten punch circles and a free reward, from punchcard.roohsites.com.",
+      "keywords": "reward punch card for kids, punch card template, loyalty card, small business"
+    },
+    {
+      "day": 146,
+      "title": "How do Discord timestamps work?",
+      "description": "Copy for Discord writes each stream as a code such as <t:1793044800:F>. Discord replaces the code with the date and time in each reader's own time zone, and <t:…:R> shows a countdown such as “in 3 days”. See the Discord timestamp guide. Free tool: streamschedule.roohsites.com",
+      "board": "Streamer Schedules",
+      "image": "https://tools.roohsites.com/pins/how-do-discord-timestamps-work.png",
+      "link": "https://streamschedule.roohsites.com/?utm_source=pinterest&utm_medium=social&utm_campaign=pins",
+      "alt": "How do Discord timestamps work?: Weekly stream schedules with time zones. The image shows a weekly stream schedule with days, times and stream titles, from streamschedule.roohsites.com.",
+      "keywords": "stream schedule template and maker with time zones, stream schedule, twitch schedule, streamer"
+    },
+    {
+      "day": 147,
+      "title": "Does dual enrollment go on a homeschool transcript?",
+      "description": "Yes. List each course in the year it was taken, with the grade from the college and the high school credit you award, marked as dual enrollment. Applicants usually also send the college's own transcript. Free tool: transcript.roohsites.com",
+      "board": "Homeschool Records",
+      "image": "https://tools.roohsites.com/pins/does-dual-enrollment-go-on-a-homeschool-transcript.png",
+      "link": "https://transcript.roohsites.com/dual-enrollment-homeschool-transcript?utm_source=pinterest&utm_medium=social&utm_campaign=pins",
+      "alt": "Does dual enrollment go on a homeschool transcript?: Homeschool transcripts and GPA, free. The image shows a one-page document preview, from transcript.roohsites.com.",
+      "keywords": "dual enrollment on a homeschool transcript, homeschool transcript, homeschool high school, gpa"
     }
   ]
 }
