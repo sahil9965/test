@@ -2079,6 +2079,57 @@
       "desc": "Yes. List each course in the year it was taken, with the grade from the college and the high school credit you award, marked as dual enrollment. Applicants usually also send the college's own transcript. Free tool: transcript.roohsites.com",
       "keywords": "dual enrollment on a homeschool transcript, homeschool transcript, homeschool high school, gpa",
       "added": "2026-11-29"
+    },
+    {
+      "slug": "paneldex",
+      "file": "can-i-get-a-blank-panel-schedule-pdf-to-fill-in-by-hand",
+      "path": "/panel-schedule-template-pdf",
+      "board": "Electrician Printables",
+      "headline": "Can I get a blank panel schedule PDF to fill in by hand?",
+      "sub": "Panel schedules, door directories and breaker labels",
+      "points": [
+        "Excel with live formulas",
+        "PDF, door directory & labels",
+        "Split-phase & 3-phase"
+      ],
+      "visual": "panel",
+      "desc": "Yes. Start a new blank panel, set the system and number of spaces, and download the schedule without entering any circuits. Every space prints as an empty row with its number and leg, ready for a pen. Free tool: panelschedule.roohsites.com",
+      "keywords": "panel schedule template pdf, panel schedule, breaker labels, electrician",
+      "added": "2026-11-30"
+    },
+    {
+      "slug": "preplabel",
+      "file": "what-size-is-a-dymo-30334-label",
+      "path": "/dymo-30334-fnsku-labels",
+      "board": "Amazon FBA Prep Labels",
+      "headline": "What size is a DYMO 30334 label?",
+      "sub": "2-1/4 × 1-1/4 inches, about 57 × 32 mm",
+      "points": [
+        "Rollo, Zebra & DYMO",
+        "Vector PDF + ZPL",
+        "No signup"
+      ],
+      "visual": "fnsku",
+      "desc": "2-1/4 × 1-1/4 inches, about 57 × 32 mm. PrepLabel's PDF pages are exactly that size. Free tool: fnsku.roohsites.com",
+      "keywords": "dymo 30334 fnsku labels, amazon fba, fba prep, fnsku labels",
+      "added": "2026-11-30"
+    },
+    {
+      "slug": "labelfit",
+      "file": "does-vinted-give-you-a-6x4-label",
+      "path": "/vinted-label-thermal-printer",
+      "board": "Online Seller Shipping",
+      "headline": "Does Vinted give you a 6x4 label?",
+      "sub": "Turn A4 shipping labels into 6x4 thermal labels",
+      "points": [
+        "Sharp vector PDF",
+        "Phone image option",
+        "Nothing uploaded"
+      ],
+      "visual": "label",
+      "desc": "Vinted's printable labels are generally A4 PDFs meant for an ordinary printer. Options vary by carrier and change over time, so check your label screen. If you get an A4 PDF, convert it here. Free tool: labels.roohsites.com",
+      "keywords": "print a vinted label on a thermal printer, shipping label, 4x6 label, thermal printer",
+      "added": "2026-11-30"
     }
   ]
 }

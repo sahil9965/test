@@ -1341,3 +1341,30 @@ One pin a day, in this order. Cowork reads the same list from https://tools.rooh
 - **Description:** Yes. List each course in the year it was taken, with the grade from the college and the high school credit you award, marked as dual enrollment. Applicants usually also send the college's own transcript. Free tool: transcript.roohsites.com
 - **Alt text:** Does dual enrollment go on a homeschool transcript?: Homeschool transcripts and GPA, free. The image shows a one-page document preview, from transcript.roohsites.com.
 - **Keywords:** dual enrollment on a homeschool transcript, homeschool transcript, homeschool high school, gpa
+
+## Day 148: Can I get a blank panel schedule PDF to fill in by hand?
+
+- **Board:** Electrician Printables
+- **Image:** https://tools.roohsites.com/pins/can-i-get-a-blank-panel-schedule-pdf-to-fill-in-by-hand.png
+- **Link:** https://panelschedule.roohsites.com/panel-schedule-template-pdf?utm_source=pinterest&utm_medium=social&utm_campaign=pins
+- **Description:** Yes. Start a new blank panel, set the system and number of spaces, and download the schedule without entering any circuits. Every space prints as an empty row with its number and leg, ready for a pen. Free tool: panelschedule.roohsites.com
+- **Alt text:** Can I get a blank panel schedule PDF to fill in by hand?: Panel schedules, door directories and breaker labels. The image shows a two-column breaker panel schedule with numbered circuits, from panelschedule.roohsites.com.
+- **Keywords:** panel schedule template pdf, panel schedule, breaker labels, electrician
+
+## Day 149: What size is a DYMO 30334 label?
+
+- **Board:** Amazon FBA Prep Labels
+- **Image:** https://tools.roohsites.com/pins/what-size-is-a-dymo-30334-label.png
+- **Link:** https://fnsku.roohsites.com/dymo-30334-fnsku-labels?utm_source=pinterest&utm_medium=social&utm_campaign=pins
+- **Description:** 2-1/4 × 1-1/4 inches, about 57 × 32 mm. PrepLabel's PDF pages are exactly that size. Free tool: fnsku.roohsites.com
+- **Alt text:** What size is a DYMO 30334 label?: 2-1/4 × 1-1/4 inches, about 57 × 32 mm. The image shows a sheet of FNSKU barcode labels with product names, from fnsku.roohsites.com.
+- **Keywords:** dymo 30334 fnsku labels, amazon fba, fba prep, fnsku labels
+
+## Day 150: Does Vinted give you a 6x4 label?
+
+- **Board:** Online Seller Shipping
+- **Image:** https://tools.roohsites.com/pins/does-vinted-give-you-a-6x4-label.png
+- **Link:** https://labels.roohsites.com/vinted-label-thermal-printer?utm_source=pinterest&utm_medium=social&utm_campaign=pins
+- **Description:** Vinted's printable labels are generally A4 PDFs meant for an ordinary printer. Options vary by carrier and change over time, so check your label screen. If you get an A4 PDF, convert it here. Free tool: labels.roohsites.com
+- **Alt text:** Does Vinted give you a 6x4 label?: Turn A4 shipping labels into 6x4 thermal labels. The image shows an A4 label page converted into a 6 by 4 inch thermal label, from labels.roohsites.com.
+- **Keywords:** print a vinted label on a thermal printer, shipping label, 4x6 label, thermal printer
