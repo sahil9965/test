@@ -1368,3 +1368,30 @@ One pin a day, in this order. Cowork reads the same list from https://tools.rooh
 - **Description:** Vinted's printable labels are generally A4 PDFs meant for an ordinary printer. Options vary by carrier and change over time, so check your label screen. If you get an A4 PDF, convert it here. Free tool: labels.roohsites.com
 - **Alt text:** Does Vinted give you a 6x4 label?: Turn A4 shipping labels into 6x4 thermal labels. The image shows an A4 label page converted into a 6 by 4 inch thermal label, from labels.roohsites.com.
 - **Keywords:** print a vinted label on a thermal printer, shipping label, 4x6 label, thermal printer
+
+## Day 151: Should I list my license number on the invoice?
+
+- **Board:** Small Business Invoices
+- **Image:** https://tools.roohsites.com/pins/should-i-list-my-license-number-on-the-invoice.png
+- **Link:** https://invoice.roohsites.com/contractor-invoice-template?utm_source=pinterest&utm_medium=social&utm_campaign=pins
+- **Description:** Many states require licensed contractors to show their license number on invoices and estimates. Put it in the From box. Free tool: invoice.roohsites.com
+- **Alt text:** Should I list my license number on the invoice?: Create and download PDF invoices free. The image shows a one-page document preview, from invoice.roohsites.com.
+- **Keywords:** contractor invoice template, invoice template, free invoice generator, small business
+
+## Day 152: Is today an A day or B day?
+
+- **Board:** Teacher Planning & A/B Day Calendars
+- **Image:** https://tools.roohsites.com/pins/is-today-an-a-day-or-b-day.png
+- **Link:** https://abday.roohsites.com/today?utm_source=pinterest&utm_medium=social&utm_campaign=pins
+- **Description:** Is today an A day or B day? Pick one school day you're sure of and any days off, and see today's day, tomorrow's and the next two weeks. Free, no app.
+- **Alt text:** Is today an A day or B day?: A/B and rotating-day school calendars. The image shows a month calendar with school days labelled A and B, from abday.roohsites.com.
+- **Keywords:** is today an a day or b day?, a/b day calendar, teacher planner, block schedule
+
+## Day 153: Will it work with Avery business card sheets?
+
+- **Board:** Small Business Printables
+- **Image:** https://tools.roohsites.com/pins/will-it-work-with-avery-business-card-sheets.png
+- **Link:** https://punchcard.roohsites.com/?utm_source=pinterest&utm_medium=social&utm_campaign=pins
+- **Description:** PunchPerk's Letter layout is compatible with common 10-up business card sheets such as Avery 8371 and 5371 style sheets: 3.5 × 2 in cards, 0.5 in top and bottom margins and 0.75 in side margins. Check the size printed on your box before a full run. PunchPerk is not affiliated with Avery. Free tool: punchcard.roohsites.com
+- **Alt text:** Will it work with Avery business card sheets?: Loyalty punch cards, 10 per page. The image shows two loyalty punch cards with ten punch circles and a free reward, from punchcard.roohsites.com.
+- **Keywords:** printable punch card template, punch card template, loyalty card, small business
