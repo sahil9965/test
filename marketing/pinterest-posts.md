@@ -1395,3 +1395,30 @@ One pin a day, in this order. Cowork reads the same list from https://tools.rooh
 - **Description:** PunchPerk's Letter layout is compatible with common 10-up business card sheets such as Avery 8371 and 5371 style sheets: 3.5 × 2 in cards, 0.5 in top and bottom margins and 0.75 in side margins. Check the size printed on your box before a full run. PunchPerk is not affiliated with Avery. Free tool: punchcard.roohsites.com
 - **Alt text:** Will it work with Avery business card sheets?: Loyalty punch cards, 10 per page. The image shows two loyalty punch cards with ten punch circles and a free reward, from punchcard.roohsites.com.
 - **Keywords:** printable punch card template, punch card template, loyalty card, small business
+
+## Day 154: IEP Progress Monitoring Graph Maker
+
+- **Board:** ABA Data Sheets & Graphs
+- **Image:** https://tools.roohsites.com/pins/iep-progress-monitoring-graph-maker.png
+- **Link:** https://abagraph.roohsites.com/iep-progress-monitoring-graph?utm_source=pinterest&utm_medium=social&utm_campaign=pins
+- **Description:** Free IEP progress monitoring graph maker: plot probe scores by date, draw an aim line to the goal, add a trend line and write a progress note. PNG or PDF.
+- **Alt text:** IEP Progress Monitoring Graph Maker: ABA graphs and data sheets for IEP goals. The image shows a line graph with a dashed phase change line between baseline and intervention, from abagraph.roohsites.com.
+- **Keywords:** iep progress monitoring graph maker, aba graph, data sheet, special education
+
+## Day 155: How are the circuits numbered?
+
+- **Board:** Electrician Printables
+- **Image:** https://tools.roohsites.com/pins/how-are-the-circuits-numbered.png
+- **Link:** https://panelschedule.roohsites.com/?utm_source=pinterest&utm_medium=social&utm_campaign=pins
+- **Description:** The standard way for North American panels: odd numbers down the left side (1, 3, 5…) and even numbers down the right (2, 4, 6…), so spaces 1 and 2 sit side by side on the top row. If the numbers printed on your panel follow a different pattern, go by what's printed on it. Free tool: panelschedule.roohsites.com
+- **Alt text:** How are the circuits numbered?: Panel schedules, door directories and breaker labels. The image shows a two-column breaker panel schedule with numbered circuits, from panelschedule.roohsites.com.
+- **Keywords:** electrical panel schedule template (excel & pdf), panel schedule, breaker labels, electrician
+
+## Day 156: What date format does Amazon FBA require?
+
+- **Board:** Amazon FBA Prep Labels
+- **Image:** https://tools.roohsites.com/pins/what-date-format-does-amazon-fba-require.png
+- **Link:** https://fnsku.roohsites.com/expiration-date-label?utm_source=pinterest&utm_medium=social&utm_campaign=pins
+- **Description:** Amazon's guidance for US expiration-dated products asks for MM-DD-YYYY or MM-YYYY. Medical devices use YYYY-MM-DD. Check Seller Central for other marketplaces. Free tool: fnsku.roohsites.com
+- **Alt text:** What date format does Amazon FBA require?: FNSKU, suffocation and set labels for FBA prep. The image shows a one-page document preview, from fnsku.roohsites.com.
+- **Keywords:** fba expiration date labels, amazon fba, fba prep, fnsku labels
