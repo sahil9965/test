@@ -1,44 +1,28 @@
 {
- "_note": "Search Console clean-up decided 12 Nov 2026 (Sahil: 'go ahead as per table'). Google dropped many pages after a site-wide quality review. Hidden tools stay live for visitors but are noindex and out of the sitemaps; in the middle tools, pages with 0 impressions (8 Oct-10 Nov) are noindex; the footer links 2 related tools instead of all 19. Apply: node tools/index-plan.mjs. Undo: empty a list and run it again.",
+ "_note": "3 Dec 2026 (Sahil, FINAL, via Assistant): kept = the five tools in 'keep'; every other tool is hidden completely: noindex,nofollow,noarchive (meta + X-Robots-Tag), no sitemap, robots.txt disallows AI crawlers (Googlebot and Bingbot stay allowed only so they can read the noindex; full Disallow later, only when Sahil says), and no links to hidden tools from kept tools or the hub. Tools stay usable by direct link. Earlier clean-up (12 Nov): noindex_pages on kept tools stays as is for now. Apply: node tools/index-plan.mjs. Undo: empty 'hidden' and run it again.",
  "keep": [
   "goaltally",
-  "bellbook",
-  "ticketrun",
   "paneldex",
-  "preplabel"
+  "ticketrun",
+  "preplabel",
+  "labelfit"
  ],
  "hidden": [
-  "quotewell",
-  "priceboard",
-  "scorenight",
+  "invoicekit",
+  "gradledger",
+  "roomproof",
+  "collabrate",
+  "bellbook",
+  "giftstub",
+  "streamweek",
+  "punchperk",
   "lineupfair",
   "glancesheet",
-  "giftstub",
-  "collabrate",
-  "roomproof"
+  "priceboard",
+  "scorenight",
+  "quotewell"
  ],
  "noindex_pages": {
-  "invoicekit": [
-   "about.html",
-   "bill-of-supply-format.html",
-   "export-invoice-without-igst-under-lut.html",
-   "invoice-format-without-gst.html",
-   "invoice-templates.html"
-  ],
-  "streamweek": [
-   "about.html",
-   "stream-schedule-for-discord.html",
-   "stream-schedule-time-zones.html",
-   "twitch-schedule-template.html",
-   "vtuber-schedule-template.html",
-   "youtube-live-schedule-template.html"
-  ],
-  "gradledger": [
-   "about.html",
-   "homeschool-course-description-generator.html",
-   "homeschool-credit-hours-calculator.html",
-   "homeschool-hours-tracker.html"
-  ],
   "labelfit": [
    "ebay-half-sheet-label-to-4x6.html",
    "evri-label-6x4.html",
@@ -46,83 +30,73 @@
    "print-shipping-label-from-phone.html",
    "royal-mail-label-6x4.html",
    "split-shipping-label-and-packing-slip.html"
-  ],
-  "punchperk": [
-   "salon-loyalty-card-template.html"
   ]
  },
  "related": {
-  "goaltally": [
-   "bellbook",
-   "gradledger"
-  ],
-  "bellbook": [
-   "goaltally",
-   "gradledger"
-  ],
-  "ticketrun": [
-   "punchperk",
+  "goaltally": [],
+  "paneldex": [
    "labelfit"
   ],
-  "paneldex": [
-   "labelfit",
-   "invoicekit"
+  "ticketrun": [
+   "labelfit"
   ],
   "preplabel": [
-   "labelfit",
-   "invoicekit"
+   "labelfit"
+  ],
+  "labelfit": [
+   "preplabel"
   ],
   "invoicekit": [
-   "preplabel",
-   "punchperk"
+   "ticketrun",
+   "labelfit"
+  ],
+  "gradledger": [
+   "ticketrun",
+   "labelfit"
+  ],
+  "roomproof": [
+   "ticketrun",
+   "labelfit"
+  ],
+  "collabrate": [
+   "ticketrun",
+   "labelfit"
+  ],
+  "bellbook": [
+   "ticketrun",
+   "labelfit"
+  ],
+  "giftstub": [
+   "ticketrun",
+   "labelfit"
   ],
   "streamweek": [
    "ticketrun",
    "labelfit"
   ],
-  "gradledger": [
-   "bellbook",
-   "goaltally"
-  ],
-  "labelfit": [
-   "preplabel",
-   "invoicekit"
-  ],
   "punchperk": [
    "ticketrun",
-   "invoicekit"
-  ],
-  "quotewell": [
-   "invoicekit",
-   "paneldex"
-  ],
-  "priceboard": [
-   "punchperk",
-   "invoicekit"
-  ],
-  "scorenight": [
-   "ticketrun",
-   "punchperk"
+   "labelfit"
   ],
   "lineupfair": [
    "ticketrun",
-   "bellbook"
+   "labelfit"
   ],
   "glancesheet": [
-   "goaltally",
-   "gradledger"
+   "ticketrun",
+   "labelfit"
   ],
-  "giftstub": [
-   "punchperk",
-   "ticketrun"
+  "priceboard": [
+   "ticketrun",
+   "labelfit"
   ],
-  "collabrate": [
-   "invoicekit",
-   "streamweek"
+  "scorenight": [
+   "ticketrun",
+   "labelfit"
   ],
-  "roomproof": [
-   "invoicekit",
-   "paneldex"
+  "quotewell": [
+   "ticketrun",
+   "labelfit"
   ]
  }
 }

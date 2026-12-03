@@ -72,7 +72,19 @@ for (const file of walk(dir)) {
   const min = rel === "index.html" ? 700 : /privacy|about|pricing/.test(rel) ? 120 : 450;
   if (words < min) warn(rel, `thin content: ${words} words (aim ${min}+)`);
 }
-const required = ["robots.txt", "sitemap.xml", "llms.txt", "indexnow-key.txt", "og.png", "favicon.svg", "config.js", "base.css", "vercel.json", "api/indexnow.js"];
+// Hidden tools (tools/index-plan.json, 3 Dec 2026): no sitemap, robots.txt disallows AI crawlers, every page noindex,nofollow,noarchive, X-Robots-Tag header.
+const hiddenTool = existsSync(join(dir, "robots.txt")) && readFileSync(join(dir, "robots.txt"), "utf8").startsWith("# HIDDEN TOOL");
+if (hiddenTool) {
+  if (existsSync(join(dir, "sitemap.xml"))) err("sitemap.xml", "hidden tool must not have a sitemap");
+  for (const f of readdirSync(dir, { recursive: true }).map(String).filter(f => f.endsWith(".html") && !/^(api|node_modules)\//.test(f) && f !== "404.html")) {
+    const html = readFileSync(join(dir, f), "utf8");
+    if (!/<meta[^>]+name=["']robots["'][^>]+noindex,nofollow,noarchive/i.test(html)) err(f, "hidden tool page must be noindex,nofollow,noarchive");
+  }
+  const vj = JSON.parse(readFileSync(join(dir, "vercel.json"), "utf8"));
+  if (!JSON.stringify(vj.headers || []).includes("noarchive")) err("vercel.json", "hidden tool must send X-Robots-Tag: noindex, nofollow, noarchive");
+  if (!/User-agent: GPTBot\n[\s\S]*Disallow: \//.test(readFileSync(join(dir, "robots.txt"), "utf8"))) err("robots.txt", "hidden tool must disallow AI crawlers");
+}
+const required = ["robots.txt", ...(hiddenTool ? [] : ["sitemap.xml"]), "llms.txt", "indexnow-key.txt", "og.png", "favicon.svg", "config.js", "base.css", "vercel.json", "api/indexnow.js"];
 // Tool sites also ship the shared Pro module and license check; a hub page without a tool doesn't.
 if (existsSync(join(dir, "app.js"))) required.push("pro.js", "api/verify.js");
 for (const f of required) if (!existsSync(join(dir, f))) err(f, "missing");
@@ -80,7 +92,7 @@ if (existsSync(join(dir, "sitemap.xml"))) {
   const sm = readFileSync(join(dir, "sitemap.xml"), "utf8");
   for (const c of canon) if (!sm.includes(`<loc>${c}</loc>`)) err("sitemap.xml", `missing ${c}`);
 }
-if (existsSync(join(dir, "robots.txt")) && !readFileSync(join(dir, "robots.txt"), "utf8").includes(`${siteUrl}/sitemap.xml`)) err("robots.txt", "Sitemap line must point at site URL");
+if (!hiddenTool && existsSync(join(dir, "robots.txt")) && !readFileSync(join(dir, "robots.txt"), "utf8").includes(`${siteUrl}/sitemap.xml`)) err("robots.txt", "Sitemap line must point at site URL");
 
 console.log(`SEO check ${dir}: ${canon.length} indexable pages, ${errors.length} errors, ${warns.length} warnings`);
 errors.forEach(e => console.log("  ERROR " + e));

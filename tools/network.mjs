@@ -21,7 +21,6 @@ const walk = d => readdirSync(d).flatMap(f => {
 let n = 0;
 for (const s of sites) {
   const others = (plan.related[s.slug] || []).map(slug => sites.find(o => o.slug === slug)).filter(o => o && o.slug !== s.slug && !plan.hidden.includes(o.slug));
-  if (!others.length) throw new Error(`index-plan.json: no related tools for ${s.slug}`);
   const block = `<!--NETWORK:START--><ul>${others.map(o => `<li><a href="${esc(o.url)}/" title="${esc(o.tagline)}">${esc(o.label)}</a></li>`).join("")}` +
     `<li><a href="${HUB}/">All free tools →</a></li></ul>` +
     `<p class="small">Made by <a href="${AGENCY}/?utm_source=${s.slug}&amp;utm_medium=footer&amp;utm_campaign=tools">Rooh Sites</a></p><!--NETWORK:END-->`;

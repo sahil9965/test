@@ -2,215 +2,203 @@
   "_comment": "Cross-tool links injected by tools/toollinks.mjs before each page's FAQ. Per site: '*' applies to every page except about/privacy; a page path overrides it ([] = no block).",
   "invoicekit": {
     "*": [
-      ["https://giftcert.roohsites.com/", "Numbered gift certificate maker", "sell gift certificates with matching numbered stubs"],
-      ["https://labels.roohsites.com/", "A4 to 6x4 shipping label converter", "print carrier labels on a thermal printer"],
-      ["https://ugcrates.roohsites.com/", "UGC rate calculator", "work out a fair price before you invoice a brand"]
+      [
+        "https://labels.roohsites.com/",
+        "A4 to 6x4 shipping label converter",
+        "print carrier labels on a thermal printer"
+      ]
     ],
-    "/photography-invoice-template": [
-      ["https://giftcert.roohsites.com/photography-gift-certificate-template", "Photography gift certificate template", "sell session vouchers with numbered stubs"],
-      ["https://ugcrates.roohsites.com/ugc-usage-rights-calculator", "Usage rights calculator", "price licensing for photos and video you make for brands"]
-    ],
+    "/photography-invoice-template": [],
     "/contractor-invoice-template": [
-      ["https://estimate.roohsites.com/contractor-estimate-template", "Contractor estimate template", "send an estimate before the job, then invoice the finished work"],
-      ["https://photoreport.roohsites.com/punch-list-with-photos", "Punch list with photos", "document the finished job before you bill it"],
-      ["https://panelschedule.roohsites.com/", "Electrical panel schedule maker", "hand over a labelled panel with your invoice"]
+      [
+        "https://panelschedule.roohsites.com/",
+        "Electrical panel schedule maker",
+        "hand over a labelled panel with your invoice"
+      ]
     ],
-    "/freelance-invoice-template": [
-      ["https://ugcrates.roohsites.com/how-much-to-charge-for-ugc", "How much to charge for UGC", "set your rates before you invoice"],
-      ["https://giftcert.roohsites.com/", "Numbered gift certificate maker", "sell prepaid sessions as gift certificates"]
-    ],
+    "/freelance-invoice-template": [],
     "/invoice-format-without-gst": [
-      ["https://raffle.roohsites.com/lucky-draw-coupon-generator", "Lucky draw coupon generator", "numbered coupons for a customer or society event"],
-      ["https://ugcrates.roohsites.com/", "UGC rate calculator", "work out your rate before you invoice a brand"]
+      [
+        "https://raffle.roohsites.com/lucky-draw-coupon-generator",
+        "Lucky draw coupon generator",
+        "numbered coupons for a customer or society event"
+      ]
     ],
     "/bill-of-supply-format": [
-      ["https://raffle.roohsites.com/lucky-draw-coupon-generator", "Lucky draw coupon generator", "numbered coupons for a customer or society event"],
-      ["https://ugcrates.roohsites.com/", "UGC rate calculator", "work out your rate before you invoice a brand"]
+      [
+        "https://raffle.roohsites.com/lucky-draw-coupon-generator",
+        "Lucky draw coupon generator",
+        "numbered coupons for a customer or society event"
+      ]
     ],
     "/export-invoice-without-igst-under-lut": [
-      ["https://raffle.roohsites.com/lucky-draw-coupon-generator", "Lucky draw coupon generator", "numbered coupons for a customer or society event"],
-      ["https://ugcrates.roohsites.com/", "UGC rate calculator", "work out your rate before you invoice a brand"]
+      [
+        "https://raffle.roohsites.com/lucky-draw-coupon-generator",
+        "Lucky draw coupon generator",
+        "numbered coupons for a customer or society event"
+      ]
     ]
   },
   "giftstub": {
     "*": [
-      ["https://invoice.roohsites.com/", "Free invoice generator", "bill clients for your services and keep a copy"],
-      ["https://raffle.roohsites.com/", "Numbered raffle ticket generator", "the same numbered-stub printing, for fundraisers and events"],
-      ["https://punchcard.roohsites.com/", "Printable punch card maker", "bring customers back with numbered loyalty cards"]
+      [
+        "https://raffle.roohsites.com/",
+        "Numbered raffle ticket generator",
+        "the same numbered-stub printing, for fundraisers and events"
+      ]
     ],
     "/photography-gift-certificate-template": [
-      ["https://invoice.roohsites.com/photography-invoice-template", "Photography invoice template", "bill the session when a certificate is redeemed"],
-      ["https://raffle.roohsites.com/", "Numbered raffle ticket generator", "the same numbered-stub printing, for fundraisers and events"]
+      [
+        "https://raffle.roohsites.com/",
+        "Numbered raffle ticket generator",
+        "the same numbered-stub printing, for fundraisers and events"
+      ]
     ],
-    "/salon-gift-voucher-format": [
-      ["https://punchcard.roohsites.com/salon-loyalty-card-template", "Salon loyalty punch card", "bring customers back after they use a voucher"],
-      ["https://invoice.roohsites.com/invoice-format-without-gst", "Invoice format without GST", "simple rupee invoices if you are not GST-registered"]
-    ],
+    "/salon-gift-voucher-format": [],
     "/diwali-gift-voucher": [
-      ["https://raffle.roohsites.com/diwali-lucky-draw-coupons", "Diwali lucky draw coupons", "numbered coupons for a festive customer draw"],
-      ["https://punchcard.roohsites.com/", "Printable punch card maker", "reward repeat customers after the festive rush"]
+      [
+        "https://raffle.roohsites.com/diwali-lucky-draw-coupons",
+        "Diwali lucky draw coupons",
+        "numbered coupons for a festive customer draw"
+      ]
     ]
   },
   "ticketrun": {
-    "*": [
-      ["https://giftcert.roohsites.com/gift-certificate-template-with-stub", "Gift certificate template with stub", "numbered certificates for donated prizes or sales"],
-      ["https://invoice.roohsites.com/", "Free invoice generator", "bill sponsors and vendors for your event"],
-      ["https://lineup.roohsites.com/", "Baseball fielding rotation generator", "rotate positions fairly for your youth team"],
-      ["https://scoresheet.roohsites.com/", "Printable game score sheets", "score sheets for a family game night fundraiser"]
-    ],
-    "/lucky-draw-coupon-generator": [
-      ["https://invoice.roohsites.com/gst-invoice-generator", "GST invoice generator", "bill sponsors and stall holders with a GST invoice"],
-      ["https://giftcert.roohsites.com/", "Numbered gift voucher maker", "print numbered gift vouchers to give as prizes"]
-    ],
-    "/lucky-draw-coupons-1-to-1000": [
-      ["https://invoice.roohsites.com/gst-invoice-generator", "GST invoice generator", "bill sponsors and stall holders with a GST invoice"],
-      ["https://giftcert.roohsites.com/", "Numbered gift voucher maker", "print numbered gift vouchers to give as prizes"]
-    ],
-    "/diwali-lucky-draw-coupons": [
-      ["https://invoice.roohsites.com/gst-invoice-generator", "GST invoice generator", "bill sponsors and stall holders with a GST invoice"],
-      ["https://giftcert.roohsites.com/", "Numbered gift voucher maker", "print numbered gift vouchers to give as prizes"]
-    ]
+    "*": [],
+    "/lucky-draw-coupon-generator": [],
+    "/lucky-draw-coupons-1-to-1000": [],
+    "/diwali-lucky-draw-coupons": []
   },
   "labelfit": {
     "*": [
-      ["https://fnsku.roohsites.com/", "FNSKU label generator", "Amazon FBA prep labels on the same thermal printer"],
-      ["https://invoice.roohsites.com/", "Free invoice generator", "add an invoice or receipt to your orders"]
+      [
+        "https://fnsku.roohsites.com/",
+        "FNSKU label generator",
+        "Amazon FBA prep labels on the same thermal printer"
+      ]
     ],
-    "/meesho-label-crop-4x6": [
-      ["https://invoice.roohsites.com/invoice-format-without-gst", "Invoice format without GST", "simple rupee invoices for buyers who ask for one"],
-      ["https://giftcert.roohsites.com/gift-voucher-template", "Gift voucher template", "numbered vouchers to slip into festive orders"]
-    ],
-    "/flipkart-label-crop-4x6": [
-      ["https://invoice.roohsites.com/invoice-format-without-gst", "Invoice format without GST", "simple rupee invoices for buyers who ask for one"],
-      ["https://giftcert.roohsites.com/gift-voucher-template", "Gift voucher template", "numbered vouchers to slip into festive orders"]
-    ]
+    "/meesho-label-crop-4x6": [],
+    "/flipkart-label-crop-4x6": []
   },
   "preplabel": {
     "*": [
-      ["https://labels.roohsites.com/", "A4 to 6x4 shipping label converter", "crop carrier labels for the same thermal printer"],
-      ["https://invoice.roohsites.com/", "Free invoice generator", "invoice prep clients or wholesale buyers"]
+      [
+        "https://labels.roohsites.com/",
+        "A4 to 6x4 shipping label converter",
+        "crop carrier labels for the same thermal printer"
+      ]
     ]
   },
   "gradledger": {
-    "*": [
-      ["https://abday.roohsites.com/dated-lesson-plan-book", "Dated lesson plan book", "plan each week's lessons on real calendar dates"],
-      ["https://abday.roohsites.com/teacher-planner-2027-2028", "Printable teacher planner 2027–2028", "a dated year planner that works for homeschool too"]
-    ]
+    "*": []
   },
   "bellbook": {
     "*": [
-      ["https://abagraph.roohsites.com/iep-progress-monitoring-graph", "IEP progress monitoring graph", "graph IEP goal data for progress reports"],
-      ["https://raffle.roohsites.com/", "Numbered raffle ticket generator", "print tickets for PTO and class fundraisers"],
-      ["https://iepglance.roohsites.com/student-at-a-glance-template", "Student at a glance template", "a one-page sheet for subs and paras"]
+      [
+        "https://abagraph.roohsites.com/iep-progress-monitoring-graph",
+        "IEP progress monitoring graph",
+        "graph IEP goal data for progress reports"
+      ],
+      [
+        "https://raffle.roohsites.com/",
+        "Numbered raffle ticket generator",
+        "print tickets for PTO and class fundraisers"
+      ]
     ],
     "/today": []
   },
   "goaltally": {
-    "*": [
-      ["https://abday.roohsites.com/", "A/B day calendar generator", "plan sessions around a rotating school schedule"],
-      ["https://abday.roohsites.com/teacher-planner-2027-2028", "Printable teacher planner 2027–2028", "dated planner pages for the school year"],
-      ["https://iepglance.roohsites.com/", "IEP at a Glance template", "give gen-ed teachers a one-page summary of each student's supports"]
-    ]
+    "*": []
   },
   "roomproof": {
     "*": [
-      ["https://panelschedule.roohsites.com/circuit-breaker-directory-printable", "Printable circuit breaker directory", "label the electrical panel for the next tenant or owner"],
-      ["https://invoice.roohsites.com/contractor-invoice-template", "Contractor invoice template", "bill the job you just documented"]
+      [
+        "https://panelschedule.roohsites.com/circuit-breaker-directory-printable",
+        "Printable circuit breaker directory",
+        "label the electrical panel for the next tenant or owner"
+      ]
     ]
   },
   "paneldex": {
-    "*": [
-      ["https://estimate.roohsites.com/electrician-estimate-template", "Electrician estimate template", "quote the job before you start the panel work"],
-      ["https://photoreport.roohsites.com/before-and-after-photo-report", "Before and after photo report", "show your panel work with dated photos"],
-      ["https://invoice.roohsites.com/contractor-invoice-template", "Contractor invoice template", "invoice the job once the schedule is done"]
-    ]
+    "*": []
   },
   "collabrate": {
-    "*": [
-      ["https://streamschedule.roohsites.com/", "Stream schedule maker", "post your weekly streams with viewer time zones"],
-      ["https://invoice.roohsites.com/freelance-invoice-template", "Freelance invoice template", "invoice brands once the quote is accepted"]
-    ],
-    "/ugc-rate-card-india": [
-      ["https://streamschedule.roohsites.com/", "Stream schedule maker", "post your weekly streams with viewer time zones"],
-      ["https://invoice.roohsites.com/invoice-format-without-gst", "Invoice format without GST", "bill brands in rupees when you are not GST-registered"]
-    ],
-    "/influencer-rate-card-india": [
-      ["https://streamschedule.roohsites.com/", "Stream schedule maker", "post your weekly streams with viewer time zones"],
-      ["https://invoice.roohsites.com/invoice-format-without-gst", "Invoice format without GST", "bill brands in rupees when you are not GST-registered"]
-    ]
+    "*": [],
+    "/ugc-rate-card-india": [],
+    "/influencer-rate-card-india": []
   },
   "streamweek": {
-    "*": [
-      ["https://ugcrates.roohsites.com/", "UGC rate calculator", "price sponsored streams and brand deals"],
-      ["https://invoice.roohsites.com/freelance-invoice-template", "Freelance invoice template", "bill sponsors and brands"]
-    ]
+    "*": []
   },
   "punchperk": {
-    "*": [
-      ["https://giftcert.roohsites.com/", "Numbered gift certificate maker", "sell gift certificates with matching numbered stubs"],
-      ["https://invoice.roohsites.com/", "Free invoice generator", "bill clients and keep a copy of every sale"]
-    ],
-    "/salon-loyalty-card-template": [
-      ["https://giftcert.roohsites.com/salon-gift-certificate-template", "Salon gift certificate template", "numbered certificates with stubs for salon services"],
-      ["https://pricelist.roohsites.com/hair-salon-price-list-template", "Salon price list template", "print your service menu or post it on Instagram"],
-      ["https://invoice.roohsites.com/", "Free invoice generator", "bill clients and keep a copy of every sale"]
-    ],
+    "*": [],
+    "/salon-loyalty-card-template": [],
     "/behavior-punch-card-printable": [
-      ["https://abagraph.roohsites.com/frequency-data-sheet", "Frequency data sheet", "count target behaviors alongside your punch card system"],
-      ["https://raffle.roohsites.com/", "Numbered raffle ticket generator", "print classroom reward tickets"]
+      [
+        "https://abagraph.roohsites.com/frequency-data-sheet",
+        "Frequency data sheet",
+        "count target behaviors alongside your punch card system"
+      ],
+      [
+        "https://raffle.roohsites.com/",
+        "Numbered raffle ticket generator",
+        "print classroom reward tickets"
+      ]
     ],
     "/reward-punch-card-for-kids": [
-      ["https://abday.roohsites.com/", "A/B day calendar generator", "plan the school year around a rotating schedule"],
-      ["https://raffle.roohsites.com/", "Numbered raffle ticket generator", "print reward tickets for home or class"]
+      [
+        "https://raffle.roohsites.com/",
+        "Numbered raffle ticket generator",
+        "print reward tickets for home or class"
+      ]
     ]
   },
   "lineupfair": {
     "*": [
-      ["https://raffle.roohsites.com/", "Numbered raffle ticket generator", "print tickets for team fundraisers"],
-      ["https://punchcard.roohsites.com/reward-punch-card-for-kids", "Reward punch cards for kids", "track practice goals with a printable punch card"],
-      ["https://scoresheet.roohsites.com/", "Printable score sheets for game night", "Yahtzee, Farkle and card game sheets with names printed on"]
+      [
+        "https://raffle.roohsites.com/",
+        "Numbered raffle ticket generator",
+        "print tickets for team fundraisers"
+      ]
     ]
   },
   "priceboard": {
-    "*": [
-      ["https://giftcert.roohsites.com/salon-gift-certificate-template", "Salon gift certificate template", "sell numbered gift certificates for your services"],
-      ["https://punchcard.roohsites.com/salon-loyalty-card-template", "Salon loyalty punch card", "bring clients back with a printable punch card"],
-      ["https://invoice.roohsites.com/", "Free invoice generator", "bill clients and keep a copy of every sale"]
-    ],
-    "/spa-menu-template": [
-      ["https://giftcert.roohsites.com/massage-gift-certificate-template", "Massage gift certificate template", "numbered spa and massage gift certificates with stubs"],
-      ["https://punchcard.roohsites.com/salon-loyalty-card-template", "Salon and spa loyalty punch card", "bring clients back with a printable punch card"]
-    ],
-    "/barber-price-list-template": [
-      ["https://punchcard.roohsites.com/salon-loyalty-card-template", "Barber loyalty punch card", "buy 7 cuts, get the 8th free, with scissors punches"],
-      ["https://giftcert.roohsites.com/", "Numbered gift certificate maker", "sell haircut gift certificates with matching stubs"]
-    ],
-    "/how-to-price-salon-services": [
-      ["https://invoice.roohsites.com/", "Free invoice generator", "bill clients and keep a copy of every sale"],
-      ["https://giftcert.roohsites.com/salon-gift-certificate-template", "Salon gift certificate template", "sell numbered gift certificates for your services"]
-    ]
+    "*": [],
+    "/spa-menu-template": [],
+    "/barber-price-list-template": [],
+    "/how-to-price-salon-services": []
   },
   "glancesheet": {
     "*": [
-      ["https://abagraph.roohsites.com/iep-data-sheet-generator", "IEP data sheet generator", "collect data on the goals in each student's IEP"],
-      ["https://abagraph.roohsites.com/iep-progress-monitoring-graph", "IEP progress monitoring graph", "graph goal progress for progress reports"]
+      [
+        "https://abagraph.roohsites.com/iep-data-sheet-generator",
+        "IEP data sheet generator",
+        "collect data on the goals in each student's IEP"
+      ],
+      [
+        "https://abagraph.roohsites.com/iep-progress-monitoring-graph",
+        "IEP progress monitoring graph",
+        "graph goal progress for progress reports"
+      ]
     ]
   },
   "scorenight": {
     "*": [
-      ["https://raffle.roohsites.com/", "Numbered raffle ticket generator", "print tickets for a game night or fundraiser raffle"],
-      ["https://punchcard.roohsites.com/reward-punch-card-for-kids", "Reward punch cards for kids", "a punch for every family game night"],
-      ["https://lineup.roohsites.com/", "Baseball fielding rotation generator", "fair positions for a youth team"]
+      [
+        "https://raffle.roohsites.com/",
+        "Numbered raffle ticket generator",
+        "print tickets for a game night or fundraiser raffle"
+      ]
     ]
   },
   "quotewell": {
-    "*": [
-      ["https://invoice.roohsites.com/contractor-invoice-template", "Contractor invoice template", "invoice the job once the work is done"],
-      ["https://photoreport.roohsites.com/punch-list-with-photos", "Punch list with photos", "list and photograph the finishing touches before you bill"],
-      ["https://pricelist.roohsites.com/", "Price list maker", "print a menu of your standard services and prices"]
-    ],
+    "*": [],
     "/electrician-estimate-template": [
-      ["https://panelschedule.roohsites.com/", "Electrical panel schedule maker", "label the panel when the job is done"]
+      [
+        "https://panelschedule.roohsites.com/",
+        "Electrical panel schedule maker",
+        "label the panel when the job is done"
+      ]
     ]
   }
 }

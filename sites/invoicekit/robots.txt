@@ -1,24 +1,21 @@
+# HIDDEN TOOL: tools/index-plan.mjs. Googlebot and Bingbot stay allowed so they can read the noindex; AI crawlers are blocked.
 User-agent: *
 Allow: /
 Disallow: /api/
 
-# Search and AI-answer crawlers are explicitly welcome
-User-agent: Googlebot
-User-agent: Bingbot
-User-agent: Google-Extended
 User-agent: GPTBot
 User-agent: OAI-SearchBot
 User-agent: ChatGPT-User
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: Google-Extended
 User-agent: ClaudeBot
 User-agent: Claude-SearchBot
 User-agent: Claude-User
-User-agent: PerplexityBot
-User-agent: Perplexity-User
-User-agent: Applebot
+User-agent: anthropic-ai
+User-agent: CCBot
+User-agent: Bytespider
 User-agent: Applebot-Extended
-User-agent: DuckDuckBot
-User-agent: YandexBot
-Allow: /
-Disallow: /api/
-
-Sitemap: https://invoice.roohsites.com/sitemap.xml
+User-agent: Meta-ExternalAgent
+User-agent: Amazonbot
+Disallow: /
