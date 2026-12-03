@@ -34,7 +34,7 @@ Internal links: the hub and labelfit link to the home; no hidden tool links in o
 | T8 | not validated | |
 | C1 | partial | one query per page not written down |
 | C2 | pass | quick-answer block on every content page |
-| C3 | partial | examples on 5 of 7 content pages; directory and calculator pages lack an example image |
+| C3 | partial | every content page has an image or a table; the directory and calculator pages have a table but no filled-in example image |
 | C4 | pass | max overlap 11% |
 | C5 | pass | the electrical limits line is on every page; no invented claims |
 | C6 | pass | |
