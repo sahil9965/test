@@ -1,6 +1,7 @@
 // Build sitemap.xml from every indexable .html page's canonical URL.  Usage: node tools/sitemap.mjs sites/<slug> [YYYY-MM-DD]
-// lastmod = the date of the last commit that changed that page (git), so unchanged pages keep their old date.
-// Commit page edits BEFORE running this. An explicit date argument overrides the git date for every page; no git history falls back to today.
+// lastmod = the page's own "Last updated" date (<time datetime>), which is bumped only for real content changes; if a page has none,
+// the date of the last commit that touched it (git), else today. Boilerplate-only edits (footer links) therefore do not move lastmod.
+// An explicit date argument overrides all of this for every page.
 import { readdirSync, readFileSync, writeFileSync, statSync } from "node:fs";
 import { join, relative } from "node:path";
 import { execFileSync } from "node:child_process";
@@ -22,7 +23,7 @@ for (const file of walk(dir)) {
   if (!m) { console.error(`no canonical: ${relative(dir, file)}`); process.exitCode = 1; continue; }
   const loc = m[1];
   const isHome = /^https?:\/\/[^/]+\/?$/.test(loc);
-  entries.push({ loc, priority: isHome ? "1.0" : "0.8", date: forced || gitDate(file) || today });
+  entries.push({ loc, priority: isHome ? "1.0" : "0.8", date: forced || (html.match(/Last updated\s*<time[^>]+datetime="(\d{4}-\d{2}-\d{2})"/i) || [])[1] || gitDate(file) || today });
 }
 entries.sort((a, b) => b.priority.localeCompare(a.priority) || a.loc.localeCompare(b.loc));
 const xml = `<?xml version="1.0" encoding="UTF-8"?>
