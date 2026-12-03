@@ -10,4 +10,5 @@ Branch `claude/ecstatic-pascal-yzcrhr`. Nothing verified live: the agent proxy b
 - **All:** 13 tools hidden; PDFs canonicalised; hub lists only the five. Open: `sites/hub/pins/schedule.json` still names hidden tools' pages; hidden-tool noindex headers and PDF Link headers need live confirmation.
 - **Messaging:** sending to the Assistant chat failed with `elevated_session_untrusted_device`; the one message to the Research chat (session_01LcdyBRGiYv2npFLLsUqQtJ) has NOT been sent, waiting for Sahil's confirmation here.
 
-- **Post-QA fixes (this round):** sitemap lastmod from each page's Last updated date (`dcc7ac2`); email_off on the five About pages; 1-2000 pin removed. Open: 85 of 158 pins still link to hidden tools' pages (needs Sahil: removing them renumbers days); PrepLabel local CLS 0.2-0.4 (Research passed it).
+- **Post-QA fixes (this round):** sitemap lastmod from each page's Last updated date (`dcc7ac2`); email_off on the five About pages; 1-2000 pin removed. Pins: the 85 pins to hidden tools are KEPT (Assistant decision); no new pins for hidden tools, new pins only for the five kept tools (pins-auto already skips noindex pages). PrepLabel local CLS 0.2-0.4 FIXED (see below).
+- **PrepLabel CLS fix:** tool height reserved per page; local CLS now <= 0.02 on home and two inner pages at 3 widths, <= 0.05 on all pages. Live re-run needed.

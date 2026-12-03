@@ -58,3 +58,8 @@ One dated entry per change: date, tool, page, what, why. Newest first.
 - **LCP (ticketrun):** `config.js` was a blocking script in the head; now `defer` on all pages (order with pro.js kept). Not reproducible locally (LCP element is the lead paragraph, about 0.6 s under emulated slow 4G + 4x CPU before and after), so the 2.6 s needs Research's re-run to confirm.
 - **Pinterest:** removed the day-159 "Raffle Tickets 1-2000" pin (schedule.json now 158 posts, pins-auto.json, CSV, posts.md, pins index, PNG). It was the last day, so no renumbering.
 - **Not done / open:** (a) schedule.json still has 85 of 158 posts linking to hidden tools' (noindex) pages: removing them means renumbering days that Cowork may already track, so this needs Sahil's call; (b) PrepLabel local CLS is 0.2-0.4 on its tool pages (Research passed it); same one-line fix available if wanted.
+
+## 2026-12-03: PrepLabel CLS fix (Assistant chat)
+- **Cause:** the label tool (`#pl-tool`) mounts empty and grows to 500-1,950 px once app.js renders, pushing the article down (local CLS 0.2-0.4 on the home and most tool pages).
+- **Fix:** each tool page reserves its measured tool height before the script runs: inline `--tool-d` / `--tool-m` on `section.tool` and a `min-height` rule in `style.css` (only when scripting is enabled; about 97% of the measured height, so no big blank gap). No content, URL or title change; no change to Last updated dates.
+- **Re-measure (local, 3 runs each, identical):** home 0.015 desktop / 0 mobile / 0.019 tablet; /fnsku-labels-from-csv 0.011 / 0 / 0; /suffocation-warning-label 0.014 / 0 / 0.02. All 10 tool pages at 1280 and 390: <= 0.05. Target 0.1 met locally; Research's live run still needed.

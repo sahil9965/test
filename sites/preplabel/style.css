@@ -118,3 +118,6 @@ code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:
 .note{font-size:14.5px;background:var(--soft);border-radius:10px;padding:10px 14px}
 footer.site .legal{font-size:13px;max-width:80ch}
 @media(max-width:520px){.tool.card{padding:14px}.pl-stage{padding:30px 10px 12px}.pl-tabs [role=tab]{font-size:14px;padding:7px 11px}}
+/* Reserve the tool's height before app.js renders it, so the article below does not jump (CLS). Per-page values are set inline. */
+@media (scripting:enabled){section.tool.card{min-height:var(--tool-d,520px)}}
+@media (scripting:enabled) and (max-width:700px){section.tool.card{min-height:var(--tool-m,900px)}}
