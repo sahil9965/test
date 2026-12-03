@@ -36,8 +36,8 @@ Internal links: every page has the same sitewide footer (each page has 17 inboun
 | T7 trust | partial | about/privacy exist, no named owner/contact yet |
 | T8 structured data | not validated | JSON-LD present; Rich Results Test not run; FAQ/HowTo no longer a ranking tactic |
 | C1 intent fit | partial | one query per page not written down for all 18 |
-| C2 answer first | pass | quick-answer block on 15 of 18 pages (not about/privacy) |
-| C3 original value | partial | worked examples on 17 pages; the home lacks a shown output |
+| C2 answer first | pass | quick-answer block on 16 of 18 pages (not about/privacy) |
+| C3 original value | partial | examples (table, image or worked text) on the 16 content pages; the home lacks a shown output |
 | C4 unique | pass | max overlap 18% (<30%) |
 | C5 honest | pass | no invented stats; dates are the real last edit |
 | C6 depth | pass | 16 of 18 pages 570+ words; about/privacy short by design |

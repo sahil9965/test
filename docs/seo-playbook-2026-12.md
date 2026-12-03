@@ -3,7 +3,7 @@
 Scope: goaltally, paneldex, ticketrun, preplabel, labelfit. Free traffic only. Honest framing: no invented stats, reviews or credentials. Work flow and gates live in sahil9965/roohsites `docs/plans/seo-checklist-2026-12.md`; this file is the evidence behind how we apply them.
 
 ## Sources checked (11)
-Outside (6 web searches, 17 pages opened in results, only Google and web.dev pages treated as primary):
+Outside (6 web searches; I read the search tool's result summaries, not the full pages; only Google and web.dev pages treated as primary):
 1. Google, [Creating helpful, reliable, people-first content](https://developers.google.com/search/docs/fundamentals/creating-helpful-content): self-assessment questions (original value, effort, expertise, "would someone leave satisfied"). The search tool returned only fragments, so the exact wording is unverified; re-read the page before quoting.
 2. Google, [Consolidate duplicate URLs / rel=canonical](https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls): the `Link: <url>; rel="canonical"` HTTP header works for non-HTML files such as PDFs; absolute URLs; do not give conflicting canonicals. Web search only.
 3. Google, [March 2024 core update and spam policies](https://developers.google.com/search/blog/2024/03/core-update-spam-policies): scaled content abuse is judged by intent (many pages made mainly to rank), not by how pages are made. Secondary 2026 commentary on spam updates is unverified.
