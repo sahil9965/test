@@ -213,6 +213,8 @@ const PINS = [
 const AUTO_FILE = join(ROOT, "tools/pins-auto.json");
 const AUTO = existsSync(AUTO_FILE) ? JSON.parse(readFileSync(AUTO_FILE, "utf8")).pins || [] : [];
 const ALL = PINS.concat(AUTO);
+// Pins for tools hidden in tools/index-plan.json (noindex, 3 Dec 2026) are left out of the schedule; the pin definitions stay, so unhiding a tool brings them back.
+const HIDDEN = new Set(JSON.parse(readFileSync(join(ROOT, "tools/index-plan.json"), "utf8")).hidden);
 const oi = process.argv.indexOf("--only");
 const ONLY = oi > 0 ? new Set(String(process.argv[oi + 1] || "").split(",").filter(Boolean)) : null;
 
@@ -373,6 +375,7 @@ const b = await chromium.launch();
 const page = await b.newPage({ viewport: { width: 1000, height: 1500 } });
 const rows = [["Title", "Media URL", "Pinterest board", "Thumbnail", "Description", "Link", "Publish date", "Keywords"]];
 for (const p of ALL) {
+  if (HIDDEN.has(p.slug)) continue; // hidden tools get no pin image, CSV row or schedule entry
   if (!ONLY || ONLY.has(p.file)) {
     await page.setContent(pinHtml(p));
     // If a long headline pushes the footer off the 1500 px image, shrink the headline (and then the picture) until it fits.
@@ -427,7 +430,7 @@ const VISUAL_ALT = { tickets: "a sheet of numbered raffle tickets with matching 
   menu: "a salon price list with services, dot leaders and prices",
   scores: "a dice score card with three players' scores and the 35-point bonus" };
 const byFile = Object.fromEntries(ALL.map(p => [p.file, p]));
-const schedule = ORDER.concat(AUTO.map(p => p.file)).map((f, i) => {
+const schedule = ORDER.concat(AUTO.map(p => p.file)).filter(f => !HIDDEN.has(byFile[f].slug)).map((f, i) => {
   const p = byFile[f], s = sites[p.slug];
   return { day: i + 1, title: p.headline, description: p.desc, board: p.board, image: `${PIN_BASE}/${p.file}.png`,
     link: `${s.url}${p.path}?${UTM}`, alt: `${p.headline}: ${p.sub}. The image shows ${VISUAL_ALT[p.visual]}, from ${new URL(s.url).host}.`,

@@ -29,16 +29,6 @@
     },
     {
       "day": 2,
-      "title": "A/B Day Calendar Generator",
-      "description": "Make an A/B day calendar for your school year in minutes. It skips holidays, re-flows after snow days and exports a printable PDF and a calendar file.",
-      "board": "Teacher Planning & A/B Day Calendars",
-      "image": "https://tools.roohsites.com/pins/ab-day-calendar-generator.png",
-      "link": "https://abday.roohsites.com/?utm_source=pinterest&utm_medium=social&utm_campaign=pins",
-      "alt": "A/B Day Calendar Generator: Skips holidays, handles snow days. The image shows a month calendar with school days labelled A and B, from abday.roohsites.com.",
-      "keywords": "a/b day calendar, ab day schedule, block schedule calendar, teacher planner, rotating schedule"
-    },
-    {
-      "day": 3,
       "title": "Free ABA Graph Maker",
       "description": "Make ABA single-case graphs with proper phase change lines, condition labels, aim lines and trend lines. Free, runs in your browser, no Excel needed.",
       "board": "ABA Data Sheets & Graphs",
@@ -48,17 +38,7 @@
       "keywords": "aba graph, aba graphing, phase change line graph, bcba, behavior analysis, iep progress monitoring"
     },
     {
-      "day": 4,
-      "title": "Homeschool Transcript Template",
-      "description": "Make a free homeschool high school transcript with exact weighted and unweighted GPA, credits by subject and a one-page PDF. No signup.",
-      "board": "Homeschool Records",
-      "image": "https://tools.roohsites.com/pins/homeschool-transcript-template.png",
-      "link": "https://transcript.roohsites.com/homeschool-transcript-template?utm_source=pinterest&utm_medium=social&utm_campaign=pins",
-      "alt": "Homeschool Transcript Template: With weighted and unweighted GPA. The image shows a one-page document preview, from transcript.roohsites.com.",
-      "keywords": "homeschool transcript, homeschool transcript template, homeschool gpa, high school homeschool, college applications"
-    },
-    {
-      "day": 5,
+      "day": 3,
       "title": "Free 50/50 Raffle Tickets",
       "description": "Printable 50/50 raffle tickets with numbered stubs for school games, galas and fundraisers. Add your price deals, print on Letter or A4 and draw a winner fairly.",
       "board": "Raffle & Event Tickets",
@@ -68,7 +48,7 @@
       "keywords": "50/50 raffle tickets, 50 50 raffle, printable raffle tickets, fundraiser ideas, PTO fundraiser"
     },
     {
-      "day": 6,
+      "day": 4,
       "title": "Trial-by-Trial Data Sheet",
       "description": "Free printable trial-by-trial (discrete trial) data sheet with + / – codes, up to 40 trials and a % correct row. Print it or score on a tablet.",
       "board": "ABA Data Sheets & Graphs",
@@ -78,17 +58,7 @@
       "keywords": "trial by trial data sheet, discrete trial data sheet, dtt data sheet, aba data sheet, rbt"
     },
     {
-      "day": 7,
-      "title": "Move-In Checklist with Photos",
-      "description": "Make a move-in inspection checklist with dated photos, captions and condition ratings, room by room, then download a PDF. Photos stay on your phone.",
-      "board": "Landlord & Tenant Checklists",
-      "image": "https://tools.roohsites.com/pins/move-in-checklist-with-photos.png",
-      "link": "https://photoreport.roohsites.com/move-in-inspection-checklist-with-photos?utm_source=pinterest&utm_medium=social&utm_campaign=pins",
-      "alt": "Move-In Checklist with Photos: Dated photo report as a PDF. The image shows four dated room photos with condition ratings, from photoreport.roohsites.com.",
-      "keywords": "move in checklist, move in inspection, rental inspection checklist, tenant tips, security deposit"
-    },
-    {
-      "day": 8,
+      "day": 5,
       "title": "Vinted Labels on a Thermal Printer",
       "description": "Convert A4 Vinted, Evri and Royal Mail labels into crisp 6x4 thermal labels. It finds the label, crops and rotates it, all in your browser.",
       "board": "Online Seller Shipping",
@@ -98,17 +68,7 @@
       "keywords": "vinted label, thermal printer, 6x4 label, shipping label converter, reseller tips"
     },
     {
-      "day": 9,
-      "title": "Dated A/B Day Lesson Planner",
-      "description": "A free dated lesson planner that follows your school's A/B rotation, so each page is already labelled with the right day. Print it or save as PDF.",
-      "board": "Teacher Planning & A/B Day Calendars",
-      "image": "https://tools.roohsites.com/pins/ab-day-lesson-planner.png",
-      "link": "https://abday.roohsites.com/ab-day-lesson-planner?utm_source=pinterest&utm_medium=social&utm_campaign=pins",
-      "alt": "Dated A/B Day Lesson Planner: Every page already follows your rotation. The image shows a month calendar with school days labelled A and B, from abday.roohsites.com.",
-      "keywords": "lesson planner, a/b day lesson planner, teacher planner printable, dated planner, block schedule"
-    },
-    {
-      "day": 10,
+      "day": 6,
       "title": "Printable Drink Tickets",
       "description": "Print numbered drink tickets for weddings, parties, galas and fundraisers: 20 per page with your event name and date. Free PDF, no signup.",
       "board": "Raffle & Event Tickets",
@@ -118,7 +78,7 @@
       "keywords": "drink tickets, printable drink tickets, wedding drink tickets, event tickets, party tickets"
     },
     {
-      "day": 11,
+      "day": 7,
       "title": "Task Analysis Data Sheet Template",
       "description": "Free task analysis data sheet template: list each step, score prompt levels each session and track the percent of steps done independently.",
       "board": "ABA Data Sheets & Graphs",
@@ -128,17 +88,7 @@
       "keywords": "task analysis template, task analysis data sheet, chaining, aba data sheet, special education"
     },
     {
-      "day": 12,
-      "title": "Free Invoice Generator",
-      "description": "Create a professional invoice with tax, VAT or GST, your logo and saved clients, then download a PDF. Free, no signup, nothing uploaded.",
-      "board": "Small Business Invoices",
-      "image": "https://tools.roohsites.com/pins/free-invoice-generator.png",
-      "link": "https://invoice.roohsites.com/?utm_source=pinterest&utm_medium=social&utm_campaign=pins",
-      "alt": "Free Invoice Generator: PDF invoices with no signup. The image shows a one-page document preview, from invoice.roohsites.com.",
-      "keywords": "invoice template, free invoice generator, freelance invoice, small business, gst invoice"
-    },
-    {
-      "day": 13,
+      "day": 8,
       "title": "Raffle Tickets 1–500 with Stubs",
       "description": "Printable raffle tickets numbered 1 to 500 with matching stubs and cut marks. Cut-and-stack order keeps numbers in sequence after cutting. Free PDF.",
       "board": "Raffle & Event Tickets",
@@ -148,7 +98,7 @@
       "keywords": "raffle tickets 1-500, numbered raffle tickets, printable raffle tickets pdf, raffle ticket sheet"
     },
     {
-      "day": 14,
+      "day": 9,
       "title": "ABC Data Sheet",
       "description": "Free printable ABC data sheet for recording antecedents, behaviors and consequences. Choose a checklist or narrative layout and print or save as PDF.",
       "board": "ABA Data Sheets & Graphs",
@@ -158,7 +108,7 @@
       "keywords": "abc data sheet, abc data collection, behavior data sheet, aba, special education teacher"
     },
     {
-      "day": 15,
+      "day": 10,
       "title": "Turkey Raffle Tickets",
       "description": "Free printable turkey raffle tickets for Thanksgiving fundraisers: numbered tickets with matching stubs, the draw date and a pickup line, 10 per page on Letter or A4. No signup.",
       "board": "Raffle & Event Tickets",
@@ -168,7 +118,7 @@
       "keywords": "turkey raffle tickets, thanksgiving raffle, thanksgiving fundraiser, printable raffle tickets, numbered tickets"
     },
     {
-      "day": 16,
+      "day": 11,
       "title": "Christmas Raffle Tickets",
       "description": "Free printable Christmas raffle tickets with matching numbered stubs for holiday fairs, school and church raffles and office parties. 10 per page on Letter or A4. No signup.",
       "board": "Raffle & Event Tickets",
@@ -178,17 +128,7 @@
       "keywords": "christmas raffle tickets, holiday raffle, christmas fundraiser, printable raffle tickets, pto fundraiser"
     },
     {
-      "day": 17,
-      "title": "Christmas Gift Certificate Template",
-      "description": "Free Christmas gift certificate template with holiday wording and numbered stubs, 3 per page on Letter or A4. Print a batch for the season or email a PNG to a last-minute shopper. No signup.",
-      "board": "Small Business Printables",
-      "image": "https://tools.roohsites.com/pins/christmas-gift-certificate-template.png",
-      "link": "https://giftcert.roohsites.com/christmas-gift-certificate-template?utm_source=pinterest&utm_medium=social&utm_campaign=pins",
-      "alt": "Christmas Gift Certificate Template: Holiday wording, numbered stubs, free PDF. The image shows a gift certificate with a numbered tear-off stub, from giftcert.roohsites.com.",
-      "keywords": "christmas gift certificate template, holiday gift certificate, printable gift certificate, gift certificate with stub, small business holiday"
-    },
-    {
-      "day": 18,
+      "day": 12,
       "title": "USPS Label to 4x6",
       "description": "Turn a USPS.com Click-N-Ship 8.5x11 label into a 4x6 PDF for your thermal printer. It crops, rotates and keeps the barcode sharp, right in your browser. Free.",
       "board": "Online Seller Shipping",
@@ -198,17 +138,7 @@
       "keywords": "usps label 4x6, click n ship thermal printer, 4x6 shipping label, thermal label printer, holiday shipping"
     },
     {
-      "day": 19,
-      "title": "Coffee Punch Card Template",
-      "description": "Free coffee punch card template for cafés, carts and trucks: coffee cup punches, a free-drink reward, optional serial numbers and a QR menu on the back. 10 cards per page.",
-      "board": "Small Business Printables",
-      "image": "https://tools.roohsites.com/pins/coffee-punch-card-template.png",
-      "link": "https://punchcard.roohsites.com/coffee-punch-card-template?utm_source=pinterest&utm_medium=social&utm_campaign=pins",
-      "alt": "Coffee Punch Card Template: Free printable loyalty cards for cafés. The image shows two loyalty punch cards with ten punch circles and a free reward, from punchcard.roohsites.com.",
-      "keywords": "coffee punch card template, coffee loyalty card, printable punch card, cafe loyalty program, buy 9 get 1 free"
-    },
-    {
-      "day": 20,
+      "day": 13,
       "title": "Printable Door Prize Tickets",
       "description": "Printable numbered door prize tickets with stubs for holiday parties, staff events and fundraisers: guests keep one half and drop the stub in the box. Letter or A4 PDF plus a random number picker. Free.",
       "board": "Raffle & Event Tickets",
@@ -218,37 +148,7 @@
       "keywords": "door prize tickets, printable door prize tickets, holiday party raffle, christmas party games, numbered tickets"
     },
     {
-      "day": 21,
-      "title": "Salon Gift Certificate Template",
-      "description": "Free printable salon gift certificate template with numbered stubs. Add your salon name, logo, a dollar amount or service and booking notes. 3 per page, Letter or A4.",
-      "board": "Small Business Printables",
-      "image": "https://tools.roohsites.com/pins/salon-gift-certificate-template.png",
-      "link": "https://giftcert.roohsites.com/salon-gift-certificate-template?utm_source=pinterest&utm_medium=social&utm_campaign=pins",
-      "alt": "Salon Gift Certificate Template: Sell gift certificates this holiday season. The image shows a gift certificate with a numbered tear-off stub, from giftcert.roohsites.com.",
-      "keywords": "salon gift certificate template, hair salon gift certificate, printable gift certificate, salon holiday gift, gift certificate with stub"
-    },
-    {
-      "day": 22,
-      "title": "Contractor Invoice Template",
-      "description": "Free contractor invoice template with labor, materials and disposal lines, for builders, handymen, electricians and plumbers. Download a PDF, no signup.",
-      "board": "Small Business Invoices",
-      "image": "https://tools.roohsites.com/pins/contractor-invoice-template.png",
-      "link": "https://invoice.roohsites.com/contractor-invoice-template?utm_source=pinterest&utm_medium=social&utm_campaign=pins",
-      "alt": "Contractor Invoice Template: Labor, materials and disposal lines. The image shows a one-page document preview, from invoice.roohsites.com.",
-      "keywords": "contractor invoice template, handyman invoice, construction invoice template, free invoice generator, electrician invoice"
-    },
-    {
-      "day": 23,
-      "title": "Salon Loyalty Card Template",
-      "description": "Free salon and barber loyalty card template: scissors punches, a free-service reward and a QR code to your booking page. 10 cards per page, Letter or A4.",
-      "board": "Small Business Printables",
-      "image": "https://tools.roohsites.com/pins/salon-loyalty-card-template.png",
-      "link": "https://punchcard.roohsites.com/salon-loyalty-card-template?utm_source=pinterest&utm_medium=social&utm_campaign=pins",
-      "alt": "Salon Loyalty Card Template: Punch cards for salons and barbers. The image shows two loyalty punch cards with ten punch circles and a free reward, from punchcard.roohsites.com.",
-      "keywords": "salon loyalty card, barber punch card, salon punch card template, loyalty card template, salon rewards"
-    },
-    {
-      "day": 24,
+      "day": 14,
       "title": "Raffle Tickets 1–100 with Stubs",
       "description": "Print raffle tickets 1–100 with matching numbered stubs for holiday fairs, PTO fundraisers and office parties: 10 per page on Letter or A4. Edit the text and download a free PDF, no signup.",
       "board": "Raffle & Event Tickets",
@@ -258,17 +158,7 @@
       "keywords": "raffle tickets 1-100, holiday raffle tickets, christmas raffle, printable raffle tickets, PTO fundraiser"
     },
     {
-      "day": 25,
-      "title": "Massage Gift Certificate Template",
-      "description": "Free massage gift certificate template for therapists and spas: session length, cancellation policy and booking line, with numbered stubs, 3 per page as a PDF.",
-      "board": "Small Business Printables",
-      "image": "https://tools.roohsites.com/pins/massage-gift-certificate-template.png",
-      "link": "https://giftcert.roohsites.com/massage-gift-certificate-template?utm_source=pinterest&utm_medium=social&utm_campaign=pins",
-      "alt": "Massage Gift Certificate Template: For massage therapists and spas. The image shows a gift certificate with a numbered tear-off stub, from giftcert.roohsites.com.",
-      "keywords": "massage gift certificate template, spa gift certificate, printable spa gift card, massage therapist, holiday gift certificate"
-    },
-    {
-      "day": 26,
+      "day": 15,
       "title": "eBay Half-Sheet Label to 4x6",
       "description": "Turn an eBay half-sheet (8.5x11) shipping label into a 4x6 thermal label, or put two labels on one half-sheet page. Free, private and it works in your browser.",
       "board": "Online Seller Shipping",
@@ -278,7 +168,7 @@
       "keywords": "ebay shipping label 4x6, ebay half sheet label, thermal label printer, ebay seller tips, 4x6 label"
     },
     {
-      "day": 27,
+      "day": 16,
       "title": "Free FNSKU Label Generator",
       "description": "Make FNSKU labels for Amazon FBA in your browser: paste your X00 codes or import a CSV, pick 2 × 1 in thermal rolls, DYMO 30334 or 30-up Letter sheets, and download a PDF to print at 100%.",
       "board": "Amazon FBA Prep Labels",
@@ -288,17 +178,7 @@
       "keywords": "fnsku label generator, fnsku labels, amazon fba labels, fba prep, thermal label printer"
     },
     {
-      "day": 28,
-      "title": "Punch Cards, 10 per Page",
-      "description": "Print 10 loyalty punch cards per page on business card sheets: 3.5 × 2 in on Letter or 85 × 55 mm on A4, with an alignment test and matching backs. Free PDF from your browser.",
-      "board": "Small Business Printables",
-      "image": "https://tools.roohsites.com/pins/punch-card-template-10-per-sheet.png",
-      "link": "https://punchcard.roohsites.com/punch-card-template-10-per-sheet?utm_source=pinterest&utm_medium=social&utm_campaign=pins",
-      "alt": "Punch Cards, 10 per Page: A template sized for business card sheets. The image shows two loyalty punch cards with ten punch circles and a free reward, from punchcard.roohsites.com.",
-      "keywords": "punch card template, punch card 10 per page, business card punch card, loyalty card template, printable punch cards"
-    },
-    {
-      "day": 29,
+      "day": 17,
       "title": "Electrical Panel Schedule Template",
       "description": "Fill in a panel schedule that looks like the panel: odd circuits down the left, even down the right, with amps, wire size, AFCI/GFCI and load per leg. Download a PDF, Excel, a door directory or labels.",
       "board": "Electrician Printables",
@@ -308,17 +188,7 @@
       "keywords": "panel schedule template, electrical panel schedule, breaker panel directory, electrician printables, circuit directory"
     },
     {
-      "day": 30,
-      "title": "IEP at a Glance Template",
-      "description": "Make a one-page IEP at a glance for the teachers, subs and paras who don't read the full IEP: strengths, what helps, what to watch for and accommodations. Batch a whole caseload as one PDF.",
-      "board": "ABA Data Sheets & Graphs",
-      "image": "https://tools.roohsites.com/pins/iep-at-a-glance-template.png",
-      "link": "https://iepglance.roohsites.com/?utm_source=pinterest&utm_medium=social&utm_campaign=pins",
-      "alt": "IEP at a Glance Template: One page per student for subs and paras. The image shows a one-page document preview, from iepglance.roohsites.com.",
-      "keywords": "iep at a glance, iep at a glance template, special education printables, 504 plan, sub plans"
-    },
-    {
-      "day": 31,
+      "day": 18,
       "title": "Split Label and Packing Slip",
       "description": "Got a PDF with the shipping label and packing slip on one page? Split it into two 4 × 6 in (100 × 150 mm) pages for your thermal printer, or drop the slip. Free and it runs in your browser.",
       "board": "Online Seller Shipping",
@@ -328,17 +198,7 @@
       "keywords": "split shipping label, packing slip, 4x6 label, thermal printer, shipping label pdf"
     },
     {
-      "day": 32,
-      "title": "Photography Gift Certificate Template",
-      "description": "A free gift certificate template for photographers: session type, edited images, booking window and a numbered stub. Print 3 per page, or save one as a PNG to email to the buyer.",
-      "board": "Small Business Printables",
-      "image": "https://tools.roohsites.com/pins/photography-gift-certificate-template.png",
-      "link": "https://giftcert.roohsites.com/photography-gift-certificate-template?utm_source=pinterest&utm_medium=social&utm_campaign=pins",
-      "alt": "Photography Gift Certificate Template: Sell portrait sessions as gifts. The image shows a gift certificate with a numbered tear-off stub, from giftcert.roohsites.com.",
-      "keywords": "photography gift certificate, photo session gift card, photographer gift certificate template, mini session, holiday photos"
-    },
-    {
-      "day": 33,
+      "day": 19,
       "title": "Breaker Box Label Template",
       "description": "Print one small label per breaker with its circuit number and a short name, 4 across with cut lines on Letter or A4. Cut them out and stick each one beside its breaker. Free, no signup.",
       "board": "Electrician Printables",
@@ -348,7 +208,7 @@
       "keywords": "breaker box labels, circuit breaker labels, breaker label template, electrical panel labels, label maker"
     },
     {
-      "day": 34,
+      "day": 20,
       "title": "DYMO 30334 FNSKU Labels",
       "description": "Print FNSKU labels on DYMO 30334 rolls (2-1/4 × 1-1/4 in) with a LabelWriter: the PDF is cut to the exact label size with 300 dpi barcodes and two title lines. Free, no signup.",
       "board": "Amazon FBA Prep Labels",
@@ -358,17 +218,7 @@
       "keywords": "dymo 30334, dymo fnsku labels, labelwriter fnsku, amazon fba labels, 2.25 x 1.25 labels"
     },
     {
-      "day": 35,
-      "title": "Gift Certificate Template with Stub",
-      "description": "Keep track of every gift certificate you sell: each one has a stub with the same number and lines for issued to, date, amount and redeemed. 3 per Letter or A4 page, free PDF.",
-      "board": "Small Business Printables",
-      "image": "https://tools.roohsites.com/pins/gift-certificate-template-with-stub.png",
-      "link": "https://giftcert.roohsites.com/gift-certificate-template-with-stub?utm_source=pinterest&utm_medium=social&utm_campaign=pins",
-      "alt": "Gift Certificate Template with Stub: Numbered stubs so you can track every one. The image shows a gift certificate with a numbered tear-off stub, from giftcert.roohsites.com.",
-      "keywords": "gift certificate template with stub, numbered gift certificates, gift certificate tracking, small business, printable gift certificate"
-    },
-    {
-      "day": 36,
+      "day": 21,
       "title": "Print a Shipping Label from Your Phone",
       "description": "Selling from your phone? Turn the label PDF into a 4 × 6 in image at 203 or 300 dpi and share it to your Bluetooth printer app. Works on iPhone and Android, free.",
       "board": "Online Seller Shipping",
@@ -378,77 +228,7 @@
       "keywords": "print shipping label from phone, bluetooth thermal printer, 4x6 label, iphone shipping label, poshmark label"
     },
     {
-      "day": 37,
-      "title": "UGC Rate Calculator",
-      "description": "Free UGC rate calculator. Price videos, hooks, paid usage rights, whitelisting and exclusivity, then download a brand quote PDF or rate card. No signup.",
-      "board": "Creator Rate Cards",
-      "image": "https://tools.roohsites.com/pins/ugc-rate-calculator.png",
-      "link": "https://ugcrates.roohsites.com/?utm_source=pinterest&utm_medium=social&utm_campaign=pins",
-      "alt": "UGC Rate Calculator: Price UGC with usage rights and whitelisting. The image shows a one-page document preview, from ugcrates.roohsites.com.",
-      "keywords": "ugc rate calculator, ugc rates, ugc creator, influencer rate card"
-    },
-    {
-      "day": 38,
-      "title": "Baseball Fielding Rotation Generator",
-      "description": "Free baseball fielding rotation generator for youth coaches: fair bench time, position variety, batting order and a dugout card PDF. No login, in-browser.",
-      "board": "Youth Baseball & Softball",
-      "image": "https://tools.roohsites.com/pins/baseball-fielding-rotation-generator.png",
-      "link": "https://lineup.roohsites.com/?utm_source=pinterest&utm_medium=social&utm_campaign=pins",
-      "alt": "Baseball Fielding Rotation Generator: Build an inning-by-inning defensive chart in seconds. The image shows a fielding rotation chart with positions for each inning and bench turns, from lineup.roohsites.com.",
-      "keywords": "baseball fielding rotation generator, baseball lineup, fielding rotation, youth baseball coach"
-    },
-    {
-      "day": 39,
-      "title": "Stream Schedule Maker with Time Zones",
-      "description": "Free stream schedule maker: type your week once and get PNG images, Discord timestamps, X text and an .ics file, with times converted for viewers' time zones.",
-      "board": "Streamer Schedules",
-      "image": "https://tools.roohsites.com/pins/stream-schedule-maker-with-time-zones.png",
-      "link": "https://streamschedule.roohsites.com/?utm_source=pinterest&utm_medium=social&utm_campaign=pins",
-      "alt": "Stream Schedule Maker with Time Zones: Weekly stream schedules with time zones. The image shows a weekly stream schedule with days, times and stream titles, from streamschedule.roohsites.com.",
-      "keywords": "stream schedule maker with time zones, stream schedule, twitch schedule, streamer"
-    },
-    {
-      "day": 40,
-      "title": "Free Homeschool Transcript Generator",
-      "description": "Free homeschool transcript generator with weighted GPA, credits, course descriptions and an hours log. Download a PDF. No signup; data stays in your browser.",
-      "board": "Homeschool Records",
-      "image": "https://tools.roohsites.com/pins/free-homeschool-transcript-generator.png",
-      "link": "https://transcript.roohsites.com/?utm_source=pinterest&utm_medium=social&utm_campaign=pins",
-      "alt": "Free Homeschool Transcript Generator: Homeschool transcripts and GPA, free. The image shows a one-page document preview, from transcript.roohsites.com.",
-      "keywords": "homeschool transcript generator, homeschool transcript, homeschool high school, gpa"
-    },
-    {
-      "day": 41,
-      "title": "Photo Report Generator",
-      "description": "Free photo report generator and template: date-stamped photos, captions, condition ratings and signatures, room by room, as a PDF. No signup, no uploads.",
-      "board": "Landlord & Tenant Checklists",
-      "image": "https://tools.roohsites.com/pins/photo-report-generator.png",
-      "link": "https://photoreport.roohsites.com/?utm_source=pinterest&utm_medium=social&utm_campaign=pins",
-      "alt": "Photo Report Generator: Captioned, timestamped photo reports as PDF. The image shows four dated room photos with condition ratings, from photoreport.roohsites.com.",
-      "keywords": "photo report generator, move in checklist, rental inspection, landlord"
-    },
-    {
-      "day": 42,
-      "title": "6-Day Rotation Calendar (Day 1–6 Cycle)",
-      "description": "Make a 6 day rotation calendar for your school year. Day 1–6 labels skip weekends and holidays, re-flow after snow days, and print as PDF or export to Google.",
-      "board": "Teacher Planning & A/B Day Calendars",
-      "image": "https://tools.roohsites.com/pins/6-day-cycle-calendar.png",
-      "link": "https://abday.roohsites.com/6-day-cycle-calendar?utm_source=pinterest&utm_medium=social&utm_campaign=pins",
-      "alt": "6-Day Rotation Calendar (Day 1–6 Cycle): A/B and rotating-day school calendars. The image shows a month calendar with school days labelled A and B, from abday.roohsites.com.",
-      "keywords": "6-day rotation calendar (day 1–6 cycle), a/b day calendar, teacher planner, block schedule"
-    },
-    {
-      "day": 43,
-      "title": "Freelance Invoice Template",
-      "description": "Free freelance invoice template for designers, writers, developers and consultants. Bill hourly or per project, add deposits and download a PDF. No signup.",
-      "board": "Small Business Invoices",
-      "image": "https://tools.roohsites.com/pins/freelance-invoice-template.png",
-      "link": "https://invoice.roohsites.com/freelance-invoice-template?utm_source=pinterest&utm_medium=social&utm_campaign=pins",
-      "alt": "Freelance Invoice Template: Create and download PDF invoices free. The image shows a one-page document preview, from invoice.roohsites.com.",
-      "keywords": "freelance invoice template, invoice template, free invoice generator, small business"
-    },
-    {
-      "day": 44,
+      "day": 22,
       "title": "ABA Graph Template for Excel",
       "description": "Free ABA graph template for Excel and Google Sheets (CSV), step-by-step Excel graphing steps, or paste your columns here for an instant phase change graph.",
       "board": "ABA Data Sheets & Graphs",
@@ -458,17 +238,7 @@
       "keywords": "aba graph template for excel, aba graph, data sheet, special education"
     },
     {
-      "day": 45,
-      "title": "Printable Punch Card Template",
-      "description": "Free printable punch card template: 10 business-card-size loyalty cards per page, with your logo, icons, serial numbers and matching backs. No login.",
-      "board": "Small Business Printables",
-      "image": "https://tools.roohsites.com/pins/printable-punch-card-template.png",
-      "link": "https://punchcard.roohsites.com/?utm_source=pinterest&utm_medium=social&utm_campaign=pins",
-      "alt": "Printable Punch Card Template: Loyalty punch cards, 10 per page. The image shows two loyalty punch cards with ten punch circles and a free reward, from punchcard.roohsites.com.",
-      "keywords": "printable punch card template, punch card template, loyalty card, small business"
-    },
-    {
-      "day": 46,
+      "day": 23,
       "title": "3 Phase Panel Schedule Template",
       "description": "Free 3 phase panel schedule template for 120/208 V and 277/480 V panels: phases A, B, C by row, 2- and 3-pole breakers, VA per phase, PDF and Excel.",
       "board": "Electrician Printables",
@@ -478,7 +248,7 @@
       "keywords": "3 phase panel schedule template, panel schedule, breaker labels, electrician"
     },
     {
-      "day": 47,
+      "day": 24,
       "title": "Printable Coat Check Tickets, Numbered",
       "description": "Printable numbered coat check tickets in two parts: one half for the hanger, one for the guest, each with the same big number. Letter or A4, free PDF.",
       "board": "Raffle & Event Tickets",
@@ -488,7 +258,7 @@
       "keywords": "printable coat check tickets, numbered, raffle tickets, fundraiser, printable tickets"
     },
     {
-      "day": 48,
+      "day": 25,
       "title": "Printable Bin Location Labels",
       "description": "Make printable bin and shelf location labels with QR codes or Code 128 barcodes. Number ranges like A-01-01 to A-01-24, any label size. Free, no signup.",
       "board": "Amazon FBA Prep Labels",
@@ -498,27 +268,7 @@
       "keywords": "printable bin location labels, amazon fba, fba prep, fnsku labels"
     },
     {
-      "day": 49,
-      "title": "Salon Price List Template",
-      "description": "Free salon and spa price list maker: pick a sample menu, type your services and prices, and download a print-ready PDF or an Instagram image. No login.",
-      "board": "Small Business Printables",
-      "image": "https://tools.roohsites.com/pins/salon-price-list-template.png",
-      "link": "https://pricelist.roohsites.com/?utm_source=pinterest&utm_medium=social&utm_campaign=pins",
-      "alt": "Salon Price List Template: Salon and spa price lists for print and Instagram. The image shows a salon price list with services, dot leaders and prices, from pricelist.roohsites.com.",
-      "keywords": "salon price list template, salon price list, salon menu, beauty business"
-    },
-    {
-      "day": 50,
-      "title": "Printable Gift Certificates with Numbers",
-      "description": "Make printable gift certificates with matching numbered stubs, 3 per page on Letter or A4. Free PDF, PNG for email and an issue log. No signup, no uploads.",
-      "board": "Small Business Printables",
-      "image": "https://tools.roohsites.com/pins/printable-gift-certificates-with-numbers.png",
-      "link": "https://giftcert.roohsites.com/?utm_source=pinterest&utm_medium=social&utm_campaign=pins",
-      "alt": "Printable Gift Certificates with Numbers: Printable gift certificates with numbered stubs. The image shows a gift certificate with a numbered tear-off stub, from giftcert.roohsites.com.",
-      "keywords": "printable gift certificates with numbers, gift certificate template, printable gift certificate, small business"
-    },
-    {
-      "day": 51,
+      "day": 26,
       "title": "A4 to 6x4 Label Converter",
       "description": "Convert A4 or letter shipping label PDFs to 6x4 (100x150 mm or 4x6 in) for thermal printers. Free, and nothing is uploaded: labels stay on your device.",
       "board": "Online Seller Shipping",
@@ -528,57 +278,7 @@
       "keywords": "a4 to 6x4 label converter, shipping label, 4x6 label, thermal printer"
     },
     {
-      "day": 52,
-      "title": "504 Plan at a Glance Template",
-      "description": "Free 504 plan at a glance template: a one-page summary of a student's 504 accommodations for teachers. Editable, printable, and private in your browser.",
-      "board": "ABA Data Sheets & Graphs",
-      "image": "https://tools.roohsites.com/pins/504-plan-at-a-glance-template.png",
-      "link": "https://iepglance.roohsites.com/504-plan-at-a-glance-template?utm_source=pinterest&utm_medium=social&utm_campaign=pins",
-      "alt": "504 Plan at a Glance Template: One-page IEP and 504 summaries for teachers. The image shows a one-page document preview, from iepglance.roohsites.com.",
-      "keywords": "504 plan at a glance template, iep at a glance, special education, 504 plan"
-    },
-    {
-      "day": 53,
-      "title": "GST Invoice Generator (India)",
-      "description": "Free GST invoice generator for India. Add GSTIN, HSN/SAC codes and CGST + SGST or IGST, in rupees. Download a tax invoice PDF, no login needed.",
-      "board": "Small Business Invoices",
-      "image": "https://tools.roohsites.com/pins/gst-invoice-generator-india.png",
-      "link": "https://invoice.roohsites.com/gst-invoice-generator?utm_source=pinterest&utm_medium=social&utm_campaign=pins",
-      "alt": "GST Invoice Generator (India): Create and download PDF invoices free. The image shows a one-page document preview, from invoice.roohsites.com.",
-      "keywords": "gst invoice generator (india), invoice template, free invoice generator, small business"
-    },
-    {
-      "day": 54,
-      "title": "Behavior Punch Card Printable",
-      "description": "Free behavior punch card printable for teachers: star punches, a prize at the end, a name line and 10 cards per page. Print for a whole class in minutes.",
-      "board": "Small Business Printables",
-      "image": "https://tools.roohsites.com/pins/behavior-punch-card-printable.png",
-      "link": "https://punchcard.roohsites.com/behavior-punch-card-printable?utm_source=pinterest&utm_medium=social&utm_campaign=pins",
-      "alt": "Behavior Punch Card Printable: Loyalty punch cards, 10 per page. The image shows two loyalty punch cards with ten punch circles and a free reward, from punchcard.roohsites.com.",
-      "keywords": "behavior punch card printable, punch card template, loyalty card, small business"
-    },
-    {
-      "day": 55,
-      "title": "Free Printable Score Sheets for Game Night",
-      "description": "Free printable score sheets for Yahtzee, Farkle, Mexican Train and any card game, with names printed on, large print and a phone score keeper. No login.",
-      "board": "Family Game Night",
-      "image": "https://tools.roohsites.com/pins/free-printable-score-sheets-for-game-night.png",
-      "link": "https://scoresheet.roohsites.com/?utm_source=pinterest&utm_medium=social&utm_campaign=pins",
-      "alt": "Free Printable Score Sheets for Game Night: Score sheets for Yahtzee, Farkle and game night. The image shows a dice score card with three players' scores and the 35-point bonus, from scoresheet.roohsites.com.",
-      "keywords": "printable score sheets for game night, yahtzee score sheet, farkle, game night printables"
-    },
-    {
-      "day": 56,
-      "title": "Beginner UGC Rate Card (No Followers Needed)",
-      "description": "Make a beginner UGC rate card with no followers or portfolio needed. Starting rates, “from” prices, usage rights and a free PNG or PDF rate card download.",
-      "board": "Creator Rate Cards",
-      "image": "https://tools.roohsites.com/pins/beginner-ugc-rate-card-no-followers-needed.png",
-      "link": "https://ugcrates.roohsites.com/beginner-ugc-rate-card?utm_source=pinterest&utm_medium=social&utm_campaign=pins",
-      "alt": "Beginner UGC Rate Card (No Followers Needed): You don't need an audience to charge for UGC. The image shows a one-page document preview, from ugcrates.roohsites.com.",
-      "keywords": "beginner ugc rate card (no followers needed), ugc rates, ugc creator, influencer rate card"
-    },
-    {
-      "day": 57,
+      "day": 27,
       "title": "42 Circuit Panel Schedule Template",
       "description": "Free 42 circuit panel schedule template: circuits 1–41 down the left, 2–42 down the right, legs or phases per row, with PDF, Excel, directory and labels.",
       "board": "Electrician Printables",
@@ -588,17 +288,7 @@
       "keywords": "42 circuit panel schedule template, panel schedule, breaker labels, electrician"
     },
     {
-      "day": 58,
-      "title": "Coach Pitch Lineup Generator for Fair Rotations",
-      "description": "Free coach pitch lineup generator with fair fielding rotations. Choose a player at pitcher beside the coach or no pitcher, set innings, print the dugout card.",
-      "board": "Youth Baseball & Softball",
-      "image": "https://tools.roohsites.com/pins/coach-pitch-lineup-generator-for-fair-rotations.png",
-      "link": "https://lineup.roohsites.com/coach-pitch-lineup-generator?utm_source=pinterest&utm_medium=social&utm_campaign=pins",
-      "alt": "Coach Pitch Lineup Generator for Fair Rotations: Fair fielding rotations for youth baseball. The image shows a fielding rotation chart with positions for each inning and bench turns, from lineup.roohsites.com.",
-      "keywords": "coach pitch lineup generator for fair rotations, baseball lineup, fielding rotation, youth baseball coach"
-    },
-    {
-      "day": 59,
+      "day": 28,
       "title": "FBA Expiration Date Labels",
       "description": "Print FBA expiration date labels in MM-DD-YYYY or MM-YYYY with optional lot numbers. Large text sized to your label, thermal or sheet PDF. Free, no signup.",
       "board": "Amazon FBA Prep Labels",
@@ -608,67 +298,7 @@
       "keywords": "fba expiration date labels, amazon fba, fba prep, fnsku labels"
     },
     {
-      "day": 60,
-      "title": "Stream Schedule for Discord with Timestamps",
-      "description": "Post your stream schedule in Discord with timestamps that show in every member's own time zone. Copy the <t:…> codes for your week and add the image too.",
-      "board": "Streamer Schedules",
-      "image": "https://tools.roohsites.com/pins/stream-schedule-for-discord-with-timestamps.png",
-      "link": "https://streamschedule.roohsites.com/stream-schedule-for-discord?utm_source=pinterest&utm_medium=social&utm_campaign=pins",
-      "alt": "Stream Schedule for Discord with Timestamps: Weekly stream schedules with time zones. The image shows a weekly stream schedule with days, times and stream titles, from streamschedule.roohsites.com.",
-      "keywords": "stream schedule for discord with timestamps, stream schedule, twitch schedule, streamer"
-    },
-    {
-      "day": 61,
-      "title": "Dual Enrollment on a Homeschool Transcript",
-      "description": "How to list dual enrollment on a homeschool transcript: course names, credit conversion, weighting and notes, plus a free generator that formats it for you.",
-      "board": "Homeschool Records",
-      "image": "https://tools.roohsites.com/pins/dual-enrollment-on-a-homeschool-transcript.png",
-      "link": "https://transcript.roohsites.com/dual-enrollment-homeschool-transcript?utm_source=pinterest&utm_medium=social&utm_campaign=pins",
-      "alt": "Dual Enrollment on a Homeschool Transcript: Homeschool transcripts and GPA, free. The image shows a one-page document preview, from transcript.roohsites.com.",
-      "keywords": "dual enrollment on a homeschool transcript, homeschool transcript, homeschool high school, gpa"
-    },
-    {
-      "day": 62,
-      "title": "Barber Price List Template",
-      "description": "Free barber price list template with haircuts, beard and shave services and extras. Print a poster for the wall or post it on Instagram. No login.",
-      "board": "Small Business Printables",
-      "image": "https://tools.roohsites.com/pins/barber-price-list-template.png",
-      "link": "https://pricelist.roohsites.com/barber-price-list-template?utm_source=pinterest&utm_medium=social&utm_campaign=pins",
-      "alt": "Barber Price List Template: Salon and spa price lists for print and Instagram. The image shows a salon price list with services, dot leaders and prices, from pricelist.roohsites.com.",
-      "keywords": "barber price list template, salon price list, salon menu, beauty business"
-    },
-    {
-      "day": 63,
-      "title": "Gift Voucher Template",
-      "description": "Free printable gift voucher template with numbers and tear-off stubs. Edit the wording, use ₹ or £ amounts, print 3 per A4 page and download a PDF. No signup.",
-      "board": "Small Business Printables",
-      "image": "https://tools.roohsites.com/pins/gift-voucher-template.png",
-      "link": "https://giftcert.roohsites.com/gift-voucher-template?utm_source=pinterest&utm_medium=social&utm_campaign=pins",
-      "alt": "Gift Voucher Template: Printable gift certificates with numbered stubs. The image shows a gift certificate with a numbered tear-off stub, from giftcert.roohsites.com.",
-      "keywords": "gift voucher template: free, printable and numbered, gift certificate template, printable gift certificate, small business"
-    },
-    {
-      "day": 64,
-      "title": "Airbnb Turnover Checklist with Photos",
-      "description": "Free Airbnb turnover checklist with photos for cleaners and hosts: room tasks, restock checks, damage and missing items, and a dated PDF. No app needed.",
-      "board": "Landlord & Tenant Checklists",
-      "image": "https://tools.roohsites.com/pins/airbnb-turnover-checklist-with-photos.png",
-      "link": "https://photoreport.roohsites.com/airbnb-turnover-checklist-with-photos?utm_source=pinterest&utm_medium=social&utm_campaign=pins",
-      "alt": "Airbnb Turnover Checklist with Photos: Captioned, timestamped photo reports as PDF. The image shows four dated room photos with condition ratings, from photoreport.roohsites.com.",
-      "keywords": "airbnb turnover checklist with photos, move in checklist, rental inspection, landlord"
-    },
-    {
-      "day": 65,
-      "title": "Block Schedule Calendar Template",
-      "description": "Free block schedule calendar template with A/B block days and an optional all-classes Monday. Skips holidays and re-flows after snow days. Print a PDF.",
-      "board": "Teacher Planning & A/B Day Calendars",
-      "image": "https://tools.roohsites.com/pins/block-schedule-calendar-template.png",
-      "link": "https://abday.roohsites.com/block-schedule-calendar?utm_source=pinterest&utm_medium=social&utm_campaign=pins",
-      "alt": "Block Schedule Calendar Template: A/B and rotating-day school calendars. The image shows a month calendar with school days labelled A and B, from abday.roohsites.com.",
-      "keywords": "block schedule calendar template, a/b day calendar, teacher planner, block schedule"
-    },
-    {
-      "day": 66,
+      "day": 29,
       "title": "Evri Label 6x4 for Thermal Printers",
       "description": "Turn an A4 Evri label into a 6x4 (100x150 mm) label for your thermal printer. Crops and rotates in your browser, keeps the barcode sharp. Free, no upload.",
       "board": "Online Seller Shipping",
@@ -678,7 +308,7 @@
       "keywords": "evri label 6x4 for thermal printers, shipping label, 4x6 label, thermal printer"
     },
     {
-      "day": 67,
+      "day": 30,
       "title": "Cold Probe Data Sheet",
       "description": "Free cold probe data sheet: list targets, mark Y or N on the first trial each day, and track date introduced and date mastered. Print, PDF or score on screen.",
       "board": "ABA Data Sheets & Graphs",
@@ -688,37 +318,7 @@
       "keywords": "cold probe data sheet, aba graph, data sheet, special education"
     },
     {
-      "day": 68,
-      "title": "Free Invoice Templates",
-      "description": "Browse free invoice templates for freelancers, photographers, contractors, GST in India and VAT in the UK. Edit online and download a PDF with no signup.",
-      "board": "Small Business Invoices",
-      "image": "https://tools.roohsites.com/pins/free-invoice-templates.png",
-      "link": "https://invoice.roohsites.com/invoice-templates?utm_source=pinterest&utm_medium=social&utm_campaign=pins",
-      "alt": "Free Invoice Templates: Pick the template closest to your work. The image shows a one-page document preview, from invoice.roohsites.com.",
-      "keywords": "invoice templates, invoice template, free invoice generator, small business"
-    },
-    {
-      "day": 69,
-      "title": "Editable Punch Card Template: No Canva, No Login",
-      "description": "Editable punch card template you edit right on the page: change the text, punches, icons and colours, add a logo and print 10 per page. No Canva, no login.",
-      "board": "Small Business Printables",
-      "image": "https://tools.roohsites.com/pins/editable-punch-card-template-no-canva-no-login.png",
-      "link": "https://punchcard.roohsites.com/editable-punch-card-template?utm_source=pinterest&utm_medium=social&utm_campaign=pins",
-      "alt": "Editable Punch Card Template: No Canva, No Login: Loyalty punch cards, 10 per page. The image shows two loyalty punch cards with ten punch circles and a free reward, from punchcard.roohsites.com.",
-      "keywords": "editable punch card template (no canva, no login), punch card template, loyalty card, small business"
-    },
-    {
-      "day": 70,
-      "title": "Farkle Score Sheet",
-      "description": "Free printable Farkle score sheet with player names, Score and Total columns, your house rules and the scoring chart on the page. Phone scorer included.",
-      "board": "Family Game Night",
-      "image": "https://tools.roohsites.com/pins/farkle-score-sheet.png",
-      "link": "https://scoresheet.roohsites.com/farkle-score-sheet?utm_source=pinterest&utm_medium=social&utm_campaign=pins",
-      "alt": "Farkle Score Sheet: Score sheets for Yahtzee, Farkle and game night. The image shows a dice score card with three players' scores and the 35-point bonus, from scoresheet.roohsites.com.",
-      "keywords": "farkle score sheet, yahtzee score sheet, farkle, game night printables"
-    },
-    {
-      "day": 71,
+      "day": 31,
       "title": "How to Number Raffle Tickets in Word",
       "description": "Number raffle tickets in Microsoft Word with SEQ fields or mail merge, keep each stub matching its ticket, and see why a Word template numbers only one page.",
       "board": "Raffle & Event Tickets",
@@ -728,7 +328,7 @@
       "keywords": "how to number raffle tickets in word, raffle tickets, fundraiser, printable tickets"
     },
     {
-      "day": 72,
+      "day": 32,
       "title": "Circuit Breaker Directory Printable",
       "description": "Printable circuit breaker directory for the inside of the panel door: large text in the panel's own two-column order, on Letter, half letter or a custom size.",
       "board": "Electrician Printables",
@@ -738,7 +338,7 @@
       "keywords": "circuit breaker directory printable, panel schedule, breaker labels, electrician"
     },
     {
-      "day": 73,
+      "day": 33,
       "title": "FNSKU Labels for 2x1 Thermal Printers",
       "description": "Make FNSKU labels sized for 2x1 inch thermal rolls on Rollo, Zebra and Munbyn printers. Bars snapped to 203 or 300 dpi, one label per page. Free.",
       "board": "Amazon FBA Prep Labels",
@@ -748,47 +348,7 @@
       "keywords": "fnsku labels for 2x1 thermal printers, amazon fba, fba prep, fnsku labels"
     },
     {
-      "day": 74,
-      "title": "Accommodations Matrix Template for Teachers",
-      "description": "Free accommodations matrix template: students down the side, accommodations across the top, check marks, a numbered key and a landscape PDF for one class.",
-      "board": "ABA Data Sheets & Graphs",
-      "image": "https://tools.roohsites.com/pins/accommodations-matrix-template-for-teachers.png",
-      "link": "https://iepglance.roohsites.com/accommodations-matrix-template?utm_source=pinterest&utm_medium=social&utm_campaign=pins",
-      "alt": "Accommodations Matrix Template for Teachers: One-page IEP and 504 summaries for teachers. The image shows a one-page document preview, from iepglance.roohsites.com.",
-      "keywords": "accommodations matrix template for teachers, iep at a glance, special education, 504 plan"
-    },
-    {
-      "day": 75,
-      "title": "Esthetician & Waxing Price List Template",
-      "description": "Free esthetician price list template with facials, peels and a waxing menu, plus prep notes and a booking QR code. Print it or post it. No login.",
-      "board": "Small Business Printables",
-      "image": "https://tools.roohsites.com/pins/esthetician-waxing-price-list-template.png",
-      "link": "https://pricelist.roohsites.com/esthetician-price-list-template?utm_source=pinterest&utm_medium=social&utm_campaign=pins",
-      "alt": "Esthetician & Waxing Price List Template: Salon and spa price lists for print and Instagram. The image shows a salon price list with services, dot leaders and prices, from pricelist.roohsites.com.",
-      "keywords": "esthetician & waxing price list template, salon price list, salon menu, beauty business"
-    },
-    {
-      "day": 76,
-      "title": "How to Track Gift Certificates",
-      "description": "How to track gift certificates in a small business: number them, log each sale, mark redemptions and reconcile monthly. Free issue and redeem log with CSV.",
-      "board": "Small Business Printables",
-      "image": "https://tools.roohsites.com/pins/how-to-track-gift-certificates.png",
-      "link": "https://giftcert.roohsites.com/how-to-track-gift-certificates?utm_source=pinterest&utm_medium=social&utm_campaign=pins",
-      "alt": "How to Track Gift Certificates: Printable gift certificates with numbered stubs. The image shows a gift certificate with a numbered tear-off stub, from giftcert.roohsites.com.",
-      "keywords": "how to track gift certificates, gift certificate template, printable gift certificate, small business"
-    },
-    {
-      "day": 77,
-      "title": "How Much to Charge for UGC Videos",
-      "description": "How much to charge for UGC videos: starting rates by experience, a transparent formula for usage rights and add-ons, worked examples and a free calculator.",
-      "board": "Creator Rate Cards",
-      "image": "https://tools.roohsites.com/pins/how-much-to-charge-for-ugc-videos.png",
-      "link": "https://ugcrates.roohsites.com/how-much-to-charge-for-ugc?utm_source=pinterest&utm_medium=social&utm_campaign=pins",
-      "alt": "How Much to Charge for UGC Videos: Price UGC with usage rights and whitelisting. The image shows a one-page document preview, from ugcrates.roohsites.com.",
-      "keywords": "how much to charge for ugc videos, ugc rates, ugc creator, influencer rate card"
-    },
-    {
-      "day": 78,
+      "day": 34,
       "title": "Royal Mail Label 6x4 Converter",
       "description": "Convert A4 Royal Mail labels (1, 2 or 4 per sheet) into 6x4 thermal labels. Keeps CN22 forms as their own page. Free, runs in your browser, no upload.",
       "board": "Online Seller Shipping",
@@ -798,67 +358,7 @@
       "keywords": "royal mail label 6x4 converter, shipping label, 4x6 label, thermal printer"
     },
     {
-      "day": 79,
-      "title": "Fair Playing Time Baseball Lineup Generator",
-      "description": "Free fair playing time baseball lineup generator. Even bench innings, no back-to-back sits, infield time for all, and a clear note when a rule can't be met.",
-      "board": "Youth Baseball & Softball",
-      "image": "https://tools.roohsites.com/pins/fair-playing-time-baseball-lineup-generator.png",
-      "link": "https://lineup.roohsites.com/fair-playing-time-lineup-generator?utm_source=pinterest&utm_medium=social&utm_campaign=pins",
-      "alt": "Fair Playing Time Baseball Lineup Generator: Fair fielding rotations for youth baseball. The image shows a fielding rotation chart with positions for each inning and bench turns, from lineup.roohsites.com.",
-      "keywords": "fair playing time baseball lineup generator, baseball lineup, fielding rotation, youth baseball coach"
-    },
-    {
-      "day": 80,
-      "title": "Photography Invoice Template",
-      "description": "Free photography invoice template for wedding, portrait and event photographers. Session fees, image packages, travel and deposits included. Download a PDF.",
-      "board": "Small Business Invoices",
-      "image": "https://tools.roohsites.com/pins/photography-invoice-template.png",
-      "link": "https://invoice.roohsites.com/photography-invoice-template?utm_source=pinterest&utm_medium=social&utm_campaign=pins",
-      "alt": "Photography Invoice Template: Create and download PDF invoices free. The image shows a one-page document preview, from invoice.roohsites.com.",
-      "keywords": "photography invoice template, invoice template, free invoice generator, small business"
-    },
-    {
-      "day": 81,
-      "title": "How to Run a Punch Card Loyalty Program",
-      "description": "How to run a punch card loyalty program: size the reward, set stamp rules, choose expiry, track cards with serial numbers and handle lost cards.",
-      "board": "Small Business Printables",
-      "image": "https://tools.roohsites.com/pins/how-to-run-a-punch-card-loyalty-program.png",
-      "link": "https://punchcard.roohsites.com/how-to-run-a-punch-card-loyalty-program?utm_source=pinterest&utm_medium=social&utm_campaign=pins",
-      "alt": "How to Run a Punch Card Loyalty Program: Loyalty punch cards, 10 per page. The image shows two loyalty punch cards with ten punch circles and a free reward, from punchcard.roohsites.com.",
-      "keywords": "how to run a punch card loyalty program, punch card template, loyalty card, small business"
-    },
-    {
-      "day": 82,
-      "title": "Stream Schedule with Time Zones",
-      "description": "Make a stream schedule with time zones that converts automatically, including weeks when Europe and the US change clocks on different dates. Free, in-browser.",
-      "board": "Streamer Schedules",
-      "image": "https://tools.roohsites.com/pins/stream-schedule-with-time-zones.png",
-      "link": "https://streamschedule.roohsites.com/stream-schedule-time-zones?utm_source=pinterest&utm_medium=social&utm_campaign=pins",
-      "alt": "Stream Schedule with Time Zones: Type your times once. The image shows a weekly stream schedule with days, times and stream titles, from streamschedule.roohsites.com.",
-      "keywords": "stream schedule with time zones, stream schedule, twitch schedule, streamer"
-    },
-    {
-      "day": 83,
-      "title": "Homeschool Course Description Generator",
-      "description": "Write homeschool course descriptions for college applications in minutes. Free generator with typical topics for 44 courses. Copy or download a PDF.",
-      "board": "Homeschool Records",
-      "image": "https://tools.roohsites.com/pins/homeschool-course-description-generator.png",
-      "link": "https://transcript.roohsites.com/homeschool-course-description-generator?utm_source=pinterest&utm_medium=social&utm_campaign=pins",
-      "alt": "Homeschool Course Description Generator: Homeschool transcripts and GPA, free. The image shows a one-page document preview, from transcript.roohsites.com.",
-      "keywords": "homeschool course description generator, homeschool transcript, homeschool high school, gpa"
-    },
-    {
-      "day": 84,
-      "title": "Farkle Scoring Chart",
-      "description": "Farkle scoring chart: points for 1s, 5s, three of a kind, straights, three pairs and six of a kind, common house rules and a printable sheet with the chart.",
-      "board": "Family Game Night",
-      "image": "https://tools.roohsites.com/pins/farkle-scoring-chart.png",
-      "link": "https://scoresheet.roohsites.com/farkle-scoring-chart?utm_source=pinterest&utm_medium=social&utm_campaign=pins",
-      "alt": "Farkle Scoring Chart: Score sheets for Yahtzee, Farkle and game night. The image shows a dice score card with three players' scores and the 35-point bonus, from scoresheet.roohsites.com.",
-      "keywords": "farkle scoring chart, yahtzee score sheet, farkle, game night printables"
-    },
-    {
-      "day": 85,
+      "day": 35,
       "title": "Panel Load Balancing Calculator",
       "description": "Add up the loads on each leg or phase of a panel: VA, approximate amps and an imbalance percentage. Plain totals, not a code load calculation. Free.",
       "board": "Electrician Printables",
@@ -868,7 +368,7 @@
       "keywords": "panel load balancing calculator, panel schedule, breaker labels, electrician"
     },
     {
-      "day": 86,
+      "day": 36,
       "title": "FNSKU Labeling Requirements (2026)",
       "description": "What changed for FNSKU labels in 2026: the end of the Amazon US prep and label service and of commingling, plus label size, printing and placement rules.",
       "board": "Amazon FBA Prep Labels",
@@ -878,47 +378,7 @@
       "keywords": "fnsku labeling requirements (2026), amazon fba, fba prep, fnsku labels"
     },
     {
-      "day": 87,
-      "title": "Before and After Photo Report Template",
-      "description": "Free before and after photo report template. Put matching before and after photos side by side with dates, captions and notes, then download a client PDF.",
-      "board": "Landlord & Tenant Checklists",
-      "image": "https://tools.roohsites.com/pins/before-and-after-photo-report-template.png",
-      "link": "https://photoreport.roohsites.com/before-and-after-photo-report?utm_source=pinterest&utm_medium=social&utm_campaign=pins",
-      "alt": "Before and After Photo Report Template: Captioned, timestamped photo reports as PDF. The image shows four dated room photos with condition ratings, from photoreport.roohsites.com.",
-      "keywords": "before and after photo report template, move in checklist, rental inspection, landlord"
-    },
-    {
-      "day": 88,
-      "title": "Dated Lesson Plan Book",
-      "description": "Free dated lesson plan book printable: weekly pages with real dates, holidays and 1–10 periods (7-period layout included). Made for your school year as a PDF.",
-      "board": "Teacher Planning & A/B Day Calendars",
-      "image": "https://tools.roohsites.com/pins/dated-lesson-plan-book.png",
-      "link": "https://abday.roohsites.com/dated-lesson-plan-book?utm_source=pinterest&utm_medium=social&utm_campaign=pins",
-      "alt": "Dated Lesson Plan Book: A/B and rotating-day school calendars. The image shows a month calendar with school days labelled A and B, from abday.roohsites.com.",
-      "keywords": "dated lesson plan book, a/b day calendar, teacher planner, block schedule"
-    },
-    {
-      "day": 89,
-      "title": "Hair Salon Price List Template",
-      "description": "Free hair salon price list template: cuts, color and treatments with starting prices, notes and a booking QR code. Print it or post it. No login.",
-      "board": "Small Business Printables",
-      "image": "https://tools.roohsites.com/pins/hair-salon-price-list-template.png",
-      "link": "https://pricelist.roohsites.com/hair-salon-price-list-template?utm_source=pinterest&utm_medium=social&utm_campaign=pins",
-      "alt": "Hair Salon Price List Template: Salon and spa price lists for print and Instagram. The image shows a salon price list with services, dot leaders and prices, from pricelist.roohsites.com.",
-      "keywords": "hair salon price list template, salon price list, salon menu, beauty business"
-    },
-    {
-      "day": 90,
-      "title": "How many gift certificates can I make at once?",
-      "description": "Up to 500 in one PDF, which is 167 sheets at 3 per page. For more, make a second batch that starts where the first one ended, for example at 501. Free tool: giftcert.roohsites.com",
-      "board": "Small Business Printables",
-      "image": "https://tools.roohsites.com/pins/how-many-gift-certificates-can-i-make-at-once.png",
-      "link": "https://giftcert.roohsites.com/?utm_source=pinterest&utm_medium=social&utm_campaign=pins",
-      "alt": "How many gift certificates can I make at once?: Up to 500 in one PDF, which is 167 sheets at 3 per page. The image shows a gift certificate with a numbered tear-off stub, from giftcert.roohsites.com.",
-      "keywords": "printable gift certificates with numbers, gift certificate template, printable gift certificate, small business"
-    },
-    {
-      "day": 91,
+      "day": 37,
       "title": "ABC Data Sheet Checklist",
       "description": "Free printable ABC data sheet checklist: tick the antecedent and consequence, write the behavior, tick a possible function. Letter and A4 PDF, no signup.",
       "board": "ABA Data Sheets & Graphs",
@@ -928,7 +388,7 @@
       "keywords": "abc data sheet checklist, aba graph, data sheet, special education"
     },
     {
-      "day": 92,
+      "day": 38,
       "title": "Will the barcode still scan after converting?",
       "description": "LabelFit copies the label into the new PDF as vector graphics, so bars and text stay as sharp as in the original. It shows the print scale for every label and warns you if a label would be shrunk below 80%. Print one test label and check the barcode is crisp and nothing is cut off. Free tool: labels.roohsites.com",
       "board": "Online Seller Shipping",
@@ -938,17 +398,7 @@
       "keywords": "a4 to 6x4 label converter, shipping label, 4x6 label, thermal printer"
     },
     {
-      "day": 93,
-      "title": "UK VAT Invoice Template",
-      "description": "Free UK VAT invoice template. Add your VAT number, 20% VAT and pound totals, then download a PDF. Works for sole traders and limited companies, no signup.",
-      "board": "Small Business Invoices",
-      "image": "https://tools.roohsites.com/pins/uk-vat-invoice-template.png",
-      "link": "https://invoice.roohsites.com/vat-invoice-template-uk?utm_source=pinterest&utm_medium=social&utm_campaign=pins",
-      "alt": "UK VAT Invoice Template: A VAT invoice in pounds with 20% VAT already set. The image shows a one-page document preview, from invoice.roohsites.com.",
-      "keywords": "uk vat invoice template, invoice template, free invoice generator, small business"
-    },
-    {
-      "day": 94,
+      "day": 39,
       "title": "Printable Meal Tickets",
       "description": "Printable numbered meal tickets for pancake breakfasts, spaghetti dinners, conferences and galas. Print names, tables and meal choices from a CSV. Free PDF.",
       "board": "Raffle & Event Tickets",
@@ -958,17 +408,7 @@
       "keywords": "printable meal tickets, raffle tickets, fundraiser, printable tickets"
     },
     {
-      "day": 95,
-      "title": "Reward Punch Card for Kids",
-      "description": "Free reward punch card for kids: reading nights, chores and good habits, with book icons, a prize spot and 10 cards per page for parents and teachers.",
-      "board": "Small Business Printables",
-      "image": "https://tools.roohsites.com/pins/reward-punch-card-for-kids.png",
-      "link": "https://punchcard.roohsites.com/reward-punch-card-for-kids?utm_source=pinterest&utm_medium=social&utm_campaign=pins",
-      "alt": "Reward Punch Card for Kids: Loyalty punch cards, 10 per page. The image shows two loyalty punch cards with ten punch circles and a free reward, from punchcard.roohsites.com.",
-      "keywords": "reward punch card for kids, punch card template, loyalty card, small business"
-    },
-    {
-      "day": 96,
+      "day": 40,
       "title": "Panel Schedule Template PDF",
       "description": "Free panel schedule template PDF that comes out filled in: header block, circuits in panel order with breaker, wire, AFCI/GFCI and VA, then load totals.",
       "board": "Electrician Printables",
@@ -978,7 +418,7 @@
       "keywords": "panel schedule template pdf, panel schedule, breaker labels, electrician"
     },
     {
-      "day": 97,
+      "day": 41,
       "title": "Bulk FNSKU Labels from a CSV or Excel File",
       "description": "Print FNSKU labels in bulk from a CSV or Excel file with a quantity per SKU. Works with Seller Central inventory reports. Thermal or sheet PDF, free.",
       "board": "Amazon FBA Prep Labels",
@@ -988,27 +428,7 @@
       "keywords": "bulk fnsku labels from a csv or excel file, amazon fba, fba prep, fnsku labels"
     },
     {
-      "day": 98,
-      "title": "Stream Schedule Template & Maker with Time Zones",
-      "description": "Free stream schedule maker: type your week once and get PNG images, Discord timestamps, X text and an .ics file, with times converted for viewers' time zones.",
-      "board": "Streamer Schedules",
-      "image": "https://tools.roohsites.com/pins/stream-schedule-template-maker-with-time-zones.png",
-      "link": "https://streamschedule.roohsites.com/?utm_source=pinterest&utm_medium=social&utm_campaign=pins",
-      "alt": "Stream Schedule Template & Maker with Time Zones: Weekly stream schedules with time zones. The image shows a weekly stream schedule with days, times and stream titles, from streamschedule.roohsites.com.",
-      "keywords": "stream schedule template and maker with time zones, stream schedule, twitch schedule, streamer"
-    },
-    {
-      "day": 99,
-      "title": "Homeschool GPA Calculator",
-      "description": "Free homeschool GPA calculator for high school. Weighted and unweighted GPA with honors, AP and dual-enrollment weights, and every step of the math shown.",
-      "board": "Homeschool Records",
-      "image": "https://tools.roohsites.com/pins/homeschool-gpa-calculator.png",
-      "link": "https://transcript.roohsites.com/homeschool-gpa-calculator?utm_source=pinterest&utm_medium=social&utm_campaign=pins",
-      "alt": "Homeschool GPA Calculator: Homeschool transcripts and GPA, free. The image shows a one-page document preview, from transcript.roohsites.com.",
-      "keywords": "homeschool gpa calculator, homeschool transcript, homeschool high school, gpa"
-    },
-    {
-      "day": 100,
+      "day": 42,
       "title": "Convert a USPS.com Label to 4x6",
       "description": "Convert a USPS.com Click-N-Ship 8.5x11 label into a 4x6 PDF for your thermal printer. Crops, rotates and keeps the barcode sharp. Free and private.",
       "board": "Online Seller Shipping",
@@ -1018,27 +438,7 @@
       "keywords": "convert a usps.com label to 4x6, shipping label, 4x6 label, thermal printer"
     },
     {
-      "day": 101,
-      "title": "Is this invoice generator really free?",
-      "description": "Yes, completely. Every feature is free: unlimited invoices, your logo, saved clients, invoice history and all three designs. There's no account and no paid tier. Free tool: invoice.roohsites.com",
-      "board": "Small Business Invoices",
-      "image": "https://tools.roohsites.com/pins/is-this-invoice-generator-really-free.png",
-      "link": "https://invoice.roohsites.com/?utm_source=pinterest&utm_medium=social&utm_campaign=pins",
-      "alt": "Is this invoice generator really free?: Yes, completely. The image shows a one-page document preview, from invoice.roohsites.com.",
-      "keywords": "invoice generator, invoice template, free invoice generator, small business"
-    },
-    {
-      "day": 102,
-      "title": "What size are the punch cards and how many fit on a page?",
-      "description": "On US Letter each card is 3.5 × 2 in and 10 fit on a page, 2 across and 5 down. On A4 each card is 85 × 55 mm, also 10 per page. The plain-paper layouts put 8 cards on a page with 1/8 in (about 3 mm) gaps and crop marks, so you can cut them by hand. Free tool: punchcard.roohsites.com",
-      "board": "Small Business Printables",
-      "image": "https://tools.roohsites.com/pins/what-size-are-the-punch-cards-and-how-many-fit-on-a-page.png",
-      "link": "https://punchcard.roohsites.com/?utm_source=pinterest&utm_medium=social&utm_campaign=pins",
-      "alt": "What size are the punch cards and how many fit on a page?: Loyalty punch cards, 10 per page. The image shows two loyalty punch cards with ten punch circles and a free reward, from punchcard.roohsites.com.",
-      "keywords": "printable punch card template, punch card template, loyalty card, small business"
-    },
-    {
-      "day": 103,
+      "day": 43,
       "title": "Electrical Panel Schedule Template (Excel & PDF)",
       "description": "Free electrical panel schedule template laid out like a real panel. Enter breakers, see load per leg, then download Excel, a PDF, a door directory and labels.",
       "board": "Electrician Printables",
@@ -1048,17 +448,7 @@
       "keywords": "electrical panel schedule template (excel & pdf), panel schedule, breaker labels, electrician"
     },
     {
-      "day": 104,
-      "title": "Rotating Schedule Calendar Maker",
-      "description": "Free rotating schedule calendar maker for schools. Day 1–N cycles, A/B/C days and custom labels that skip holidays and re-flow after snow days. Print as PDF.",
-      "board": "Teacher Planning & A/B Day Calendars",
-      "image": "https://tools.roohsites.com/pins/rotating-schedule-calendar-maker.png",
-      "link": "https://abday.roohsites.com/rotating-schedule-calendar-maker?utm_source=pinterest&utm_medium=social&utm_campaign=pins",
-      "alt": "Rotating Schedule Calendar Maker: A/B and rotating-day school calendars. The image shows a month calendar with school days labelled A and B, from abday.roohsites.com.",
-      "keywords": "rotating schedule calendar maker, a/b day calendar, teacher planner, block schedule"
-    },
-    {
-      "day": 105,
+      "day": 44,
       "title": "Convert an FNSKU Label PDF to Thermal Labels",
       "description": "Turn a Seller Central FNSKU label sheet PDF into 2x1 in or DYMO 30334 thermal labels, one per page. Barcodes stay vector. Free, and the PDF is never uploaded.",
       "board": "Amazon FBA Prep Labels",
@@ -1068,7 +458,7 @@
       "keywords": "convert an fnsku label pdf to thermal labels, amazon fba, fba prep, fnsku labels"
     },
     {
-      "day": 106,
+      "day": 45,
       "title": "Duration Recording Data Sheet",
       "description": "Free duration recording data sheet: log each episode's start and stop, total duration and % of time observed. Includes a latency sheet. Print or get a PDF.",
       "board": "ABA Data Sheets & Graphs",
@@ -1078,7 +468,7 @@
       "keywords": "duration recording data sheet, aba graph, data sheet, special education"
     },
     {
-      "day": 107,
+      "day": 46,
       "title": "Print a Vinted Label on a Thermal Printer",
       "description": "Print Vinted labels on a 6x4 thermal printer. Crop the A4 Evri, InPost, Royal Mail or DPD label to 100x150 mm in your browser. Free, nothing uploaded.",
       "board": "Online Seller Shipping",
@@ -1088,27 +478,7 @@
       "keywords": "print a vinted label on a thermal printer, shipping label, 4x6 label, thermal printer"
     },
     {
-      "day": 108,
-      "title": "Do contractors charge sales tax on labor?",
-      "description": "It depends on the state or country. Many US states tax materials but not labor on repairs. Others tax both. Check your local rules or ask an accountant. Free tool: invoice.roohsites.com",
-      "board": "Small Business Invoices",
-      "image": "https://tools.roohsites.com/pins/do-contractors-charge-sales-tax-on-labor.png",
-      "link": "https://invoice.roohsites.com/contractor-invoice-template?utm_source=pinterest&utm_medium=social&utm_campaign=pins",
-      "alt": "Do contractors charge sales tax on labor?: It depends on the state or country. The image shows a one-page document preview, from invoice.roohsites.com.",
-      "keywords": "contractor invoice template, invoice template, free invoice generator, small business"
-    },
-    {
-      "day": 109,
-      "title": "How many punches should a classroom behavior card have?",
-      "description": "Ten works for a month-long goal; five or six suits younger children or a weekly goal. A card that can be completed within a week gives students a reachable target, and teachers who want a longer goal can run a second card. Free tool: punchcard.roohsites.com",
-      "board": "Small Business Printables",
-      "image": "https://tools.roohsites.com/pins/how-many-punches-should-a-classroom-behavior-card-have.png",
-      "link": "https://punchcard.roohsites.com/behavior-punch-card-printable?utm_source=pinterest&utm_medium=social&utm_campaign=pins",
-      "alt": "How many punches should a classroom behavior card have?: Loyalty punch cards, 10 per page. The image shows two loyalty punch cards with ten punch circles and a free reward, from punchcard.roohsites.com.",
-      "keywords": "behavior punch card printable, punch card template, loyalty card, small business"
-    },
-    {
-      "day": 110,
+      "day": 47,
       "title": "How are phases assigned in a 3 phase panel schedule?",
       "description": "By row. Circuits 1 and 2 are on phase A, 3 and 4 on B, 5 and 6 on C, then 7 and 8 back on A, and so on down the panel. Both circuits in a row share the same phase. Free tool: panelschedule.roohsites.com",
       "board": "Electrician Printables",
@@ -1118,7 +488,7 @@
       "keywords": "3 phase panel schedule template, panel schedule, breaker labels, electrician"
     },
     {
-      "day": 111,
+      "day": 48,
       "title": "Online Raffle Ticket Generator",
       "description": "Free online raffle ticket generator: the same sequential number on each ticket and stub, prefixes, zero padding and cut-and-stack order. Download a PDF.",
       "board": "Raffle & Event Tickets",
@@ -1128,7 +498,7 @@
       "keywords": "online raffle ticket generator, raffle tickets, fundraiser, printable tickets"
     },
     {
-      "day": 112,
+      "day": 49,
       "title": "FNSKU Label ZPL for Zebra Printers",
       "description": "Export FNSKU labels as ZPL for Zebra thermal printers: Code 128 barcode, title and condition, ^PQ quantities, 203 or 300 dpi. Free, nothing to install.",
       "board": "Amazon FBA Prep Labels",
@@ -1138,7 +508,7 @@
       "keywords": "fnsku label zpl for zebra printers, amazon fba, fba prep, fnsku labels"
     },
     {
-      "day": 113,
+      "day": 50,
       "title": "Should I choose 4 × 6 in or 100 × 150 mm?",
       "description": "Pick the size printed on your label roll and set your printer to the same size. UK and EU “6x4” rolls are usually 100 × 150 mm; US rolls are 4 × 6 in (101.6 × 152.4 mm). The two differ by less than 2.5 mm, so either works as long as the PDF and the printer setting match. Free tool: labels.roohsites.com",
       "board": "Online Seller Shipping",
@@ -1148,47 +518,7 @@
       "keywords": "a4 to 6x4 label converter, shipping label, 4x6 label, thermal printer"
     },
     {
-      "day": 114,
-      "title": "What does +1 or −1 next to a time mean?",
-      "description": "It means that time falls on the next day (+1) or the previous day (−1) for viewers in that zone, compared with the day in your schedule. A Monday 8:00 PM stream in London is 5:00 AM JST +1, which is Tuesday morning in Japan. Free tool: streamschedule.roohsites.com",
-      "board": "Streamer Schedules",
-      "image": "https://tools.roohsites.com/pins/what-does-1-or-1-next-to-a-time-mean.png",
-      "link": "https://streamschedule.roohsites.com/?utm_source=pinterest&utm_medium=social&utm_campaign=pins",
-      "alt": "What does +1 or −1 next to a time mean?: Weekly stream schedules with time zones. The image shows a weekly stream schedule with days, times and stream titles, from streamschedule.roohsites.com.",
-      "keywords": "stream schedule template and maker with time zones, stream schedule, twitch schedule, streamer"
-    },
-    {
-      "day": 115,
-      "title": "Homeschool Report Card Template",
-      "description": "Homeschool report card template: grades, credits, GPA, attendance and comments for each school year, made from your records. Free PDF download, no signup.",
-      "board": "Homeschool Records",
-      "image": "https://tools.roohsites.com/pins/homeschool-report-card-template.png",
-      "link": "https://transcript.roohsites.com/homeschool-report-card-template?utm_source=pinterest&utm_medium=social&utm_campaign=pins",
-      "alt": "Homeschool Report Card Template: Homeschool transcripts and GPA, free. The image shows a one-page document preview, from transcript.roohsites.com.",
-      "keywords": "homeschool report card template, homeschool transcript, homeschool high school, gpa"
-    },
-    {
-      "day": 116,
-      "title": "Do freelancers need to charge tax on invoices?",
-      "description": "It depends on your country and income. In the UK you charge VAT only if you're VAT-registered. In the EU and India rules depend on thresholds. In the US most services aren't subject to sales tax. Check with a local accountant. Free tool: invoice.roohsites.com",
-      "board": "Small Business Invoices",
-      "image": "https://tools.roohsites.com/pins/do-freelancers-need-to-charge-tax-on-invoices.png",
-      "link": "https://invoice.roohsites.com/freelance-invoice-template?utm_source=pinterest&utm_medium=social&utm_campaign=pins",
-      "alt": "Do freelancers need to charge tax on invoices?: It depends on your country and income. The image shows a one-page document preview, from invoice.roohsites.com.",
-      "keywords": "freelance invoice template, invoice template, free invoice generator, small business"
-    },
-    {
-      "day": 117,
-      "title": "How many punches should a coffee card have?",
-      "description": "Ten is the usual choice: nine paid drinks and the tenth free, which is what the Coffee preset prints. If your drinks are cheap and customers come in daily, 8 punches reaches the reward in under two weeks. If most customers visit once or twice a week, 10 or more may feel too far away to bother with. Free tool: punchcard.roohsites.com",
-      "board": "Small Business Printables",
-      "image": "https://tools.roohsites.com/pins/how-many-punches-should-a-coffee-card-have.png",
-      "link": "https://punchcard.roohsites.com/coffee-punch-card-template?utm_source=pinterest&utm_medium=social&utm_campaign=pins",
-      "alt": "How many punches should a coffee card have?: Loyalty punch cards, 10 per page. The image shows two loyalty punch cards with ten punch circles and a free reward, from punchcard.roohsites.com.",
-      "keywords": "coffee punch card template, punch card template, loyalty card, small business"
-    },
-    {
-      "day": 118,
+      "day": 51,
       "title": "How many rows does a 42 circuit panel schedule have?",
       "description": "21 rows of two spaces each: 1 and 2 on the top row down to 41 and 42 on the bottom. Odd numbers run down the left, even numbers down the right. Free tool: panelschedule.roohsites.com",
       "board": "Electrician Printables",
@@ -1198,7 +528,7 @@
       "keywords": "42 circuit panel schedule template, panel schedule, breaker labels, electrician"
     },
     {
-      "day": 119,
+      "day": 52,
       "title": "Sold as Set / Do Not Separate Labels",
       "description": "Print “Sold as set / Do not separate” and “This is a set” labels for FBA bundles on thermal rolls or Avery-size sheets. Big bold text, free PDF, no signup.",
       "board": "Amazon FBA Prep Labels",
@@ -1208,17 +538,7 @@
       "keywords": "sold as set / do not separate labels, amazon fba, fba prep, fnsku labels"
     },
     {
-      "day": 120,
-      "title": "Second Semester Lesson Planner",
-      "description": "Free printable second semester lesson planner for January to June 2027. Dated weekly pages with your periods, A/B days, holidays and breaks. Letter or A4 PDF.",
-      "board": "Teacher Planning & A/B Day Calendars",
-      "image": "https://tools.roohsites.com/pins/second-semester-lesson-planner.png",
-      "link": "https://abday.roohsites.com/second-semester-lesson-planner?utm_source=pinterest&utm_medium=social&utm_campaign=pins",
-      "alt": "Second Semester Lesson Planner: A/B and rotating-day school calendars. The image shows a month calendar with school days labelled A and B, from abday.roohsites.com.",
-      "keywords": "second semester lesson planner, a/b day calendar, teacher planner, block schedule"
-    },
-    {
-      "day": 121,
+      "day": 53,
       "title": "USPS.com Label to 4x6",
       "description": "Convert a USPS.com Click-N-Ship 8.5x11 label into a 4x6 PDF for your thermal printer. Crops, rotates and keeps the barcode sharp. Free and private.",
       "board": "Online Seller Shipping",
@@ -1228,7 +548,7 @@
       "keywords": "convert a usps.com label to 4x6, shipping label, 4x6 label, thermal printer"
     },
     {
-      "day": 122,
+      "day": 54,
       "title": "Frequency Data Sheet",
       "description": "Free frequency data sheet: tally each occurrence, total it and convert it to a rate per hour or minute. Up to 3 behaviors. Print, PDF or count on a tablet.",
       "board": "ABA Data Sheets & Graphs",
@@ -1238,27 +558,7 @@
       "keywords": "frequency data sheet, aba graph, data sheet, special education"
     },
     {
-      "day": 123,
-      "title": "GST Invoice Generator",
-      "description": "Free GST invoice generator for India. Add GSTIN, HSN/SAC codes and CGST + SGST or IGST, in rupees. Download a tax invoice PDF, no login needed.",
-      "board": "Small Business Invoices",
-      "image": "https://tools.roohsites.com/pins/gst-invoice-generator.png",
-      "link": "https://invoice.roohsites.com/gst-invoice-generator?utm_source=pinterest&utm_medium=social&utm_campaign=pins",
-      "alt": "GST Invoice Generator: Create and download PDF invoices free. The image shows a one-page document preview, from invoice.roohsites.com.",
-      "keywords": "gst invoice generator (india), invoice template, free invoice generator, small business"
-    },
-    {
-      "day": 124,
-      "title": "Do I need Canva, Word or any software?",
-      "description": "No. The template is edited in your browser on this page. You don't need an account, an app or a download. The PDF it produces opens in any PDF viewer and prints from any printer. Free tool: punchcard.roohsites.com",
-      "board": "Small Business Printables",
-      "image": "https://tools.roohsites.com/pins/do-i-need-canva-word-or-any-software.png",
-      "link": "https://punchcard.roohsites.com/editable-punch-card-template?utm_source=pinterest&utm_medium=social&utm_campaign=pins",
-      "alt": "Do I need Canva, Word or any software?: Loyalty punch cards, 10 per page. The image shows two loyalty punch cards with ten punch circles and a free reward, from punchcard.roohsites.com.",
-      "keywords": "editable punch card template (no canva, no login), punch card template, loyalty card, small business"
-    },
-    {
-      "day": 125,
+      "day": 55,
       "title": "What size are the breaker labels?",
       "description": "On US Letter each label is 1.875 × 0.563 in, 64 to a page. On A4 they're 46 × 14 mm, 72 to a page. They're 4 across with dashed cut lines. Free tool: panelschedule.roohsites.com",
       "board": "Electrician Printables",
@@ -1268,7 +568,7 @@
       "keywords": "breaker box label template, panel schedule, breaker labels, electrician"
     },
     {
-      "day": 126,
+      "day": 56,
       "title": "Printable Suffocation Warning Labels",
       "description": "Printable suffocation warning labels with the font size picked from your poly bag size. English, French, German, Spanish, Italian and Dutch. Free PDF.",
       "board": "Amazon FBA Prep Labels",
@@ -1278,7 +578,7 @@
       "keywords": "printable suffocation warning labels, amazon fba, fba prep, fnsku labels"
     },
     {
-      "day": 127,
+      "day": 57,
       "title": "Raffle Ticket Template, 8 per Page",
       "description": "A raffle ticket template with 8 tickets per Letter or A4 page, stubs and crop marks, already numbered. Edit the text and download a free PDF, no Word needed.",
       "board": "Raffle & Event Tickets",
@@ -1288,7 +588,7 @@
       "keywords": "raffle ticket template, 8 per page, raffle tickets, fundraiser, printable tickets"
     },
     {
-      "day": 128,
+      "day": 58,
       "title": "Vinted Label on a Thermal Printer",
       "description": "Print Vinted labels on a 6x4 thermal printer. Crop the A4 Evri, InPost, Royal Mail or DPD label to 100x150 mm in your browser. Free, nothing uploaded.",
       "board": "Online Seller Shipping",
@@ -1298,47 +598,7 @@
       "keywords": "print a vinted label on a thermal printer, shipping label, 4x6 label, thermal printer"
     },
     {
-      "day": 129,
-      "title": "When should a photographer send the invoice?",
-      "description": "Send a deposit or retainer invoice at booking, and the balance invoice before delivering the final gallery. For events, many photographers require full payment before the event date. Free tool: invoice.roohsites.com",
-      "board": "Small Business Invoices",
-      "image": "https://tools.roohsites.com/pins/when-should-a-photographer-send-the-invoice.png",
-      "link": "https://invoice.roohsites.com/photography-invoice-template?utm_source=pinterest&utm_medium=social&utm_campaign=pins",
-      "alt": "When should a photographer send the invoice?: Create and download PDF invoices free. The image shows a one-page document preview, from invoice.roohsites.com.",
-      "keywords": "photography invoice template, invoice template, free invoice generator, small business"
-    },
-    {
-      "day": 130,
-      "title": "What happens if I type a time that doesn't exist?",
-      "description": "On the night the clocks go forward, one hour is skipped. If a start time falls in that gap, StreamWeek moves it forward by the size of the gap, the way your phone's clock would, and shows a warning under the preview so you can check it. Free tool: streamschedule.roohsites.com",
-      "board": "Streamer Schedules",
-      "image": "https://tools.roohsites.com/pins/what-happens-if-i-type-a-time-that-doesn-t-exist.png",
-      "link": "https://streamschedule.roohsites.com/?utm_source=pinterest&utm_medium=social&utm_campaign=pins",
-      "alt": "What happens if I type a time that doesn't exist?: On the night the clocks go forward, one hour is skipped. The image shows a weekly stream schedule with days, times and stream titles, from streamschedule.roohsites.com.",
-      "keywords": "stream schedule template and maker with time zones, stream schedule, twitch schedule, streamer"
-    },
-    {
-      "day": 131,
-      "title": "Is this homeschool transcript generator really free?",
-      "description": "Yes. Every feature is free, with no account and no paid tier: unlimited students, weighted GPA, course descriptions, report cards, the hours log and all three designs. Each PDF has one small \"Prepared with GradLedger\" line at the bottom. Free tool: transcript.roohsites.com",
-      "board": "Homeschool Records",
-      "image": "https://tools.roohsites.com/pins/is-this-homeschool-transcript-generator-really-free.png",
-      "link": "https://transcript.roohsites.com/?utm_source=pinterest&utm_medium=social&utm_campaign=pins",
-      "alt": "Is this homeschool transcript generator really free?: Homeschool transcripts and GPA, free. The image shows a one-page document preview, from transcript.roohsites.com.",
-      "keywords": "homeschool transcript generator, homeschool transcript, homeschool high school, gpa"
-    },
-    {
-      "day": 132,
-      "title": "What is a good reward for a punch card?",
-      "description": "Pick something that costs you less than it feels like it is worth to the customer. A free item you make cheaply, a small discount or an add-on often works better than a large discount. Keep the reward easy to say in one line on the card. Free tool: punchcard.roohsites.com",
-      "board": "Small Business Printables",
-      "image": "https://tools.roohsites.com/pins/what-is-a-good-reward-for-a-punch-card.png",
-      "link": "https://punchcard.roohsites.com/how-to-run-a-punch-card-loyalty-program?utm_source=pinterest&utm_medium=social&utm_campaign=pins",
-      "alt": "What is a good reward for a punch card?: Loyalty punch cards, 10 per page. The image shows two loyalty punch cards with ten punch circles and a free reward, from punchcard.roohsites.com.",
-      "keywords": "how to run a punch card loyalty program, punch card template, loyalty card, small business"
-    },
-    {
-      "day": 133,
+      "day": 59,
       "title": "What size should a breaker panel directory be?",
       "description": "Measure the inside of the panel door, or the card holder if it has one, and enter that as a custom size. If there's room for it, half letter (5.5 × 8.5 in) fits many residential panel doors, and Letter suits larger doors. Free tool: panelschedule.roohsites.com",
       "board": "Electrician Printables",
@@ -1348,7 +608,7 @@
       "keywords": "circuit breaker directory printable, panel schedule, breaker labels, electrician"
     },
     {
-      "day": 134,
+      "day": 60,
       "title": "FNSKU Label Generator",
       "description": "Free FNSKU label generator for 2x1 thermal rolls, DYMO 30334 and Avery 5160 sheets. Import CSV, convert Seller Central PDFs, print prep labels. No signup.",
       "board": "Amazon FBA Prep Labels",
@@ -1358,7 +618,7 @@
       "keywords": "fnsku label generator, amazon fba, fba prep, fnsku labels"
     },
     {
-      "day": 135,
+      "day": 61,
       "title": "Why does my label print tiny or in a corner?",
       "description": "Usually the printer is still set to A4 or Letter paper, or the print dialog is set to Fit to page, which shrinks the whole sheet. Convert the label to 6x4 here, set the paper size to 4 × 6 in or 100 × 150 mm, and print at Actual size or 100%. Free tool: labels.roohsites.com",
       "board": "Online Seller Shipping",
@@ -1368,27 +628,7 @@
       "keywords": "a4 to 6x4 label converter, shipping label, 4x6 label, thermal printer"
     },
     {
-      "day": 136,
-      "title": "Teacher Planner 2027–2028",
-      "description": "Free printable teacher planner for 2027–2028: dated weekly lesson pages, monthly calendars, federal holidays and your A/B or rotation days. Letter or A4.",
-      "board": "Teacher Planning & A/B Day Calendars",
-      "image": "https://tools.roohsites.com/pins/teacher-planner-2027-2028.png",
-      "link": "https://abday.roohsites.com/teacher-planner-2027-2028?utm_source=pinterest&utm_medium=social&utm_campaign=pins",
-      "alt": "Teacher Planner 2027–2028: A/B and rotating-day school calendars. The image shows a month calendar with school days labelled A and B, from abday.roohsites.com.",
-      "keywords": "teacher planner 2027–2028, a/b day calendar, teacher planner, block schedule"
-    },
-    {
-      "day": 137,
-      "title": "Do I need to show my VAT number?",
-      "description": "Yes, if you're VAT-registered. Put it in the From box under your address. Free tool: invoice.roohsites.com",
-      "board": "Small Business Invoices",
-      "image": "https://tools.roohsites.com/pins/do-i-need-to-show-my-vat-number.png",
-      "link": "https://invoice.roohsites.com/vat-invoice-template-uk?utm_source=pinterest&utm_medium=social&utm_campaign=pins",
-      "alt": "Do I need to show my VAT number?: Yes, if you're VAT-registered. The image shows a one-page document preview, from invoice.roohsites.com.",
-      "keywords": "uk vat invoice template, invoice template, free invoice generator, small business"
-    },
-    {
-      "day": 138,
+      "day": 62,
       "title": "IEP Data Sheet Generator",
       "description": "Printable data sheets for any IEP goal: trial-by-trial, prompt level, cold probe, task analysis, frequency, duration, interval or ABC. Free PDF, no signup.",
       "board": "ABA Data Sheets & Graphs",
@@ -1398,17 +638,7 @@
       "keywords": "iep data sheet generator, aba graph, data sheet, special education"
     },
     {
-      "day": 139,
-      "title": "Is this compatible with Avery 8371 and 5371 sheets?",
-      "description": "The Letter layout matches the standard 10-up business card sheet geometry used by Avery 8371 and 5371 style sheets: 3.5 × 2 in cards, 2 across and 5 down, 0.5 in top and bottom margins and 0.75 in side margins with no gutter. Always compare with the size printed on your own box. PunchPerk is not affiliated with Avery. Free tool: punchcard.roohsites.com",
-      "board": "Small Business Printables",
-      "image": "https://tools.roohsites.com/pins/is-this-compatible-with-avery-8371-and-5371-sheets.png",
-      "link": "https://punchcard.roohsites.com/punch-card-template-10-per-sheet?utm_source=pinterest&utm_medium=social&utm_campaign=pins",
-      "alt": "Is this compatible with Avery 8371 and 5371 sheets?: Loyalty punch cards, 10 per page. The image shows two loyalty punch cards with ten punch circles and a free reward, from punchcard.roohsites.com.",
-      "keywords": "punch card template, 10 per page (business card sheets), punch card template, loyalty card, small business"
-    },
-    {
-      "day": 140,
+      "day": 63,
       "title": "Is this a load calculation for sizing my service?",
       "description": "No. It adds up the numbers you type. Sizing a service, feeder or panel uses an NEC Article 220 load calculation, which has its own rules and demand factors; a licensed electrician does that. Labelling tool only. Turn power off and follow local code; have a licensed electrician do electrical work. Free tool: panelschedule.roohsites.com",
       "board": "Electrician Printables",
@@ -1418,7 +648,7 @@
       "keywords": "panel load balancing calculator, panel schedule, breaker labels, electrician"
     },
     {
-      "day": 141,
+      "day": 64,
       "title": "Printable Bin Location Labels with QR Codes",
       "description": "Make printable bin and shelf location labels with QR codes or Code 128 barcodes. Number ranges like A-01-01 to A-01-24, any label size. Free, no signup.",
       "board": "Amazon FBA Prep Labels",
@@ -1428,7 +658,7 @@
       "keywords": "printable bin location labels, amazon fba, fba prep, fnsku labels"
     },
     {
-      "day": 142,
+      "day": 65,
       "title": "Can USPS.com print 4x6 labels directly?",
       "description": "It depends on the print options USPS.com shows you, and they have changed over time. Printer makers such as Arkscan describe Click-N-Ship labels as 8.5 × 11 in pages, which is why many sellers crop them for 4 × 6 thermal printers. If you see a 4 × 6 label option when printing, use it; otherwise convert the letter-size PDF here. Free tool: labels.roohsites.com",
       "board": "Online Seller Shipping",
@@ -1438,7 +668,7 @@
       "keywords": "convert a usps.com label to 4x6, shipping label, 4x6 label, thermal printer"
     },
     {
-      "day": 143,
+      "day": 66,
       "title": "Raffle Tickets 1-1000, Printable with Stubs",
       "description": "Printable raffle tickets 1-1000 with matching numbered stubs: 100 sheets, four-digit numbers 0001-1000, cut-and-stack piles of 100, seller log. Free.",
       "board": "Raffle & Event Tickets",
@@ -1448,47 +678,7 @@
       "keywords": "raffle tickets 1-1000, printable with stubs, raffle tickets, fundraiser, printable tickets"
     },
     {
-      "day": 144,
-      "title": "Do I need to sign up?",
-      "description": "No. InvoiceKit works without an account. Your drafts are saved in your own browser on this device. Free tool: invoice.roohsites.com",
-      "board": "Small Business Invoices",
-      "image": "https://tools.roohsites.com/pins/do-i-need-to-sign-up.png",
-      "link": "https://invoice.roohsites.com/?utm_source=pinterest&utm_medium=social&utm_campaign=pins",
-      "alt": "Do I need to sign up?: Create and download PDF invoices free. The image shows a one-page document preview, from invoice.roohsites.com.",
-      "keywords": "invoice generator, invoice template, free invoice generator, small business"
-    },
-    {
-      "day": 145,
-      "title": "How many punches suit younger children?",
-      "description": "For ages 4 to 6, try 5 or 6 punches so the reward arrives within a week. Older children can handle 10 or 12 for a month-long goal. A reward that arrives soon matters more than a big one that is far away. Free tool: punchcard.roohsites.com",
-      "board": "Small Business Printables",
-      "image": "https://tools.roohsites.com/pins/how-many-punches-suit-younger-children.png",
-      "link": "https://punchcard.roohsites.com/reward-punch-card-for-kids?utm_source=pinterest&utm_medium=social&utm_campaign=pins",
-      "alt": "How many punches suit younger children?: Loyalty punch cards, 10 per page. The image shows two loyalty punch cards with ten punch circles and a free reward, from punchcard.roohsites.com.",
-      "keywords": "reward punch card for kids, punch card template, loyalty card, small business"
-    },
-    {
-      "day": 146,
-      "title": "How do Discord timestamps work?",
-      "description": "Copy for Discord writes each stream as a code such as <t:1793044800:F>. Discord replaces the code with the date and time in each reader's own time zone, and <t:…:R> shows a countdown such as “in 3 days”. See the Discord timestamp guide. Free tool: streamschedule.roohsites.com",
-      "board": "Streamer Schedules",
-      "image": "https://tools.roohsites.com/pins/how-do-discord-timestamps-work.png",
-      "link": "https://streamschedule.roohsites.com/?utm_source=pinterest&utm_medium=social&utm_campaign=pins",
-      "alt": "How do Discord timestamps work?: Weekly stream schedules with time zones. The image shows a weekly stream schedule with days, times and stream titles, from streamschedule.roohsites.com.",
-      "keywords": "stream schedule template and maker with time zones, stream schedule, twitch schedule, streamer"
-    },
-    {
-      "day": 147,
-      "title": "Does dual enrollment go on a homeschool transcript?",
-      "description": "Yes. List each course in the year it was taken, with the grade from the college and the high school credit you award, marked as dual enrollment. Applicants usually also send the college's own transcript. Free tool: transcript.roohsites.com",
-      "board": "Homeschool Records",
-      "image": "https://tools.roohsites.com/pins/does-dual-enrollment-go-on-a-homeschool-transcript.png",
-      "link": "https://transcript.roohsites.com/dual-enrollment-homeschool-transcript?utm_source=pinterest&utm_medium=social&utm_campaign=pins",
-      "alt": "Does dual enrollment go on a homeschool transcript?: Homeschool transcripts and GPA, free. The image shows a one-page document preview, from transcript.roohsites.com.",
-      "keywords": "dual enrollment on a homeschool transcript, homeschool transcript, homeschool high school, gpa"
-    },
-    {
-      "day": 148,
+      "day": 67,
       "title": "Can I get a blank panel schedule PDF to fill in by hand?",
       "description": "Yes. Start a new blank panel, set the system and number of spaces, and download the schedule without entering any circuits. Every space prints as an empty row with its number and leg, ready for a pen. Free tool: panelschedule.roohsites.com",
       "board": "Electrician Printables",
@@ -1498,7 +688,7 @@
       "keywords": "panel schedule template pdf, panel schedule, breaker labels, electrician"
     },
     {
-      "day": 149,
+      "day": 68,
       "title": "What size is a DYMO 30334 label?",
       "description": "2-1/4 × 1-1/4 inches, about 57 × 32 mm. PrepLabel's PDF pages are exactly that size. Free tool: fnsku.roohsites.com",
       "board": "Amazon FBA Prep Labels",
@@ -1508,7 +698,7 @@
       "keywords": "dymo 30334 fnsku labels, amazon fba, fba prep, fnsku labels"
     },
     {
-      "day": 150,
+      "day": 69,
       "title": "Does Vinted give you a 6x4 label?",
       "description": "Vinted's printable labels are generally A4 PDFs meant for an ordinary printer. Options vary by carrier and change over time, so check your label screen. If you get an A4 PDF, convert it here. Free tool: labels.roohsites.com",
       "board": "Online Seller Shipping",
@@ -1518,37 +708,7 @@
       "keywords": "print a vinted label on a thermal printer, shipping label, 4x6 label, thermal printer"
     },
     {
-      "day": 151,
-      "title": "Should I list my license number on the invoice?",
-      "description": "Many states require licensed contractors to show their license number on invoices and estimates. Put it in the From box. Free tool: invoice.roohsites.com",
-      "board": "Small Business Invoices",
-      "image": "https://tools.roohsites.com/pins/should-i-list-my-license-number-on-the-invoice.png",
-      "link": "https://invoice.roohsites.com/contractor-invoice-template?utm_source=pinterest&utm_medium=social&utm_campaign=pins",
-      "alt": "Should I list my license number on the invoice?: Create and download PDF invoices free. The image shows a one-page document preview, from invoice.roohsites.com.",
-      "keywords": "contractor invoice template, invoice template, free invoice generator, small business"
-    },
-    {
-      "day": 152,
-      "title": "Is today an A day or B day?",
-      "description": "Is today an A day or B day? Pick one school day you're sure of and any days off, and see today's day, tomorrow's and the next two weeks. Free, no app.",
-      "board": "Teacher Planning & A/B Day Calendars",
-      "image": "https://tools.roohsites.com/pins/is-today-an-a-day-or-b-day.png",
-      "link": "https://abday.roohsites.com/today?utm_source=pinterest&utm_medium=social&utm_campaign=pins",
-      "alt": "Is today an A day or B day?: A/B and rotating-day school calendars. The image shows a month calendar with school days labelled A and B, from abday.roohsites.com.",
-      "keywords": "is today an a day or b day?, a/b day calendar, teacher planner, block schedule"
-    },
-    {
-      "day": 153,
-      "title": "Will it work with Avery business card sheets?",
-      "description": "PunchPerk's Letter layout is compatible with common 10-up business card sheets such as Avery 8371 and 5371 style sheets: 3.5 × 2 in cards, 0.5 in top and bottom margins and 0.75 in side margins. Check the size printed on your box before a full run. PunchPerk is not affiliated with Avery. Free tool: punchcard.roohsites.com",
-      "board": "Small Business Printables",
-      "image": "https://tools.roohsites.com/pins/will-it-work-with-avery-business-card-sheets.png",
-      "link": "https://punchcard.roohsites.com/?utm_source=pinterest&utm_medium=social&utm_campaign=pins",
-      "alt": "Will it work with Avery business card sheets?: Loyalty punch cards, 10 per page. The image shows two loyalty punch cards with ten punch circles and a free reward, from punchcard.roohsites.com.",
-      "keywords": "printable punch card template, punch card template, loyalty card, small business"
-    },
-    {
-      "day": 154,
+      "day": 70,
       "title": "IEP Progress Monitoring Graph Maker",
       "description": "Free IEP progress monitoring graph maker: plot probe scores by date, draw an aim line to the goal, add a trend line and write a progress note. PNG or PDF.",
       "board": "ABA Data Sheets & Graphs",
@@ -1558,7 +718,7 @@
       "keywords": "iep progress monitoring graph maker, aba graph, data sheet, special education"
     },
     {
-      "day": 155,
+      "day": 71,
       "title": "How are the circuits numbered?",
       "description": "The standard way for North American panels: odd numbers down the left side (1, 3, 5…) and even numbers down the right (2, 4, 6…), so spaces 1 and 2 sit side by side on the top row. If the numbers printed on your panel follow a different pattern, go by what's printed on it. Free tool: panelschedule.roohsites.com",
       "board": "Electrician Printables",
@@ -1568,7 +728,7 @@
       "keywords": "electrical panel schedule template (excel & pdf), panel schedule, breaker labels, electrician"
     },
     {
-      "day": 156,
+      "day": 72,
       "title": "What date format does Amazon FBA require?",
       "description": "Amazon's guidance for US expiration-dated products asks for MM-DD-YYYY or MM-YYYY. Medical devices use YYYY-MM-DD. Check Seller Central for other marketplaces. Free tool: fnsku.roohsites.com",
       "board": "Amazon FBA Prep Labels",
@@ -1578,7 +738,7 @@
       "keywords": "fba expiration date labels, amazon fba, fba prep, fnsku labels"
     },
     {
-      "day": 157,
+      "day": 73,
       "title": "Can I convert several labels at once?",
       "description": "Yes. Drop several PDFs, a multi-page PDF or an A4 sheet with 2 or 4 labels. Every label becomes its own 6x4 page in one PDF, or one image each in a ZIP when you choose Image. Free tool: labels.roohsites.com",
       "board": "Online Seller Shipping",
@@ -1586,16 +746,6 @@
       "link": "https://labels.roohsites.com/?utm_source=pinterest&utm_medium=social&utm_campaign=pins",
       "alt": "Can I convert several labels at once?: Turn A4 shipping labels into 6x4 thermal labels. The image shows an A4 label page converted into a 6 by 4 inch thermal label, from labels.roohsites.com.",
       "keywords": "a4 to 6x4 label converter, shipping label, 4x6 label, thermal printer"
-    },
-    {
-      "day": 158,
-      "title": "Should I invoice hourly or per project?",
-      "description": "Per project is easier to sell and to approve. Hourly is fairer when the scope is unclear. Many freelancers quote per project and track hours internally. Free tool: invoice.roohsites.com",
-      "board": "Small Business Invoices",
-      "image": "https://tools.roohsites.com/pins/should-i-invoice-hourly-or-per-project.png",
-      "link": "https://invoice.roohsites.com/freelance-invoice-template?utm_source=pinterest&utm_medium=social&utm_campaign=pins",
-      "alt": "Should I invoice hourly or per project?: Per project is easier to sell and to approve. The image shows a one-page document preview, from invoice.roohsites.com.",
-      "keywords": "freelance invoice template, invoice template, free invoice generator, small business"
     }
   ]
 }
