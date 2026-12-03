@@ -1422,3 +1422,30 @@ One pin a day, in this order. Cowork reads the same list from https://tools.rooh
 - **Description:** Amazon's guidance for US expiration-dated products asks for MM-DD-YYYY or MM-YYYY. Medical devices use YYYY-MM-DD. Check Seller Central for other marketplaces. Free tool: fnsku.roohsites.com
 - **Alt text:** What date format does Amazon FBA require?: FNSKU, suffocation and set labels for FBA prep. The image shows a one-page document preview, from fnsku.roohsites.com.
 - **Keywords:** fba expiration date labels, amazon fba, fba prep, fnsku labels
+
+## Day 157: Can I convert several labels at once?
+
+- **Board:** Online Seller Shipping
+- **Image:** https://tools.roohsites.com/pins/can-i-convert-several-labels-at-once.png
+- **Link:** https://labels.roohsites.com/?utm_source=pinterest&utm_medium=social&utm_campaign=pins
+- **Description:** Yes. Drop several PDFs, a multi-page PDF or an A4 sheet with 2 or 4 labels. Every label becomes its own 6x4 page in one PDF, or one image each in a ZIP when you choose Image. Free tool: labels.roohsites.com
+- **Alt text:** Can I convert several labels at once?: Turn A4 shipping labels into 6x4 thermal labels. The image shows an A4 label page converted into a 6 by 4 inch thermal label, from labels.roohsites.com.
+- **Keywords:** a4 to 6x4 label converter, shipping label, 4x6 label, thermal printer
+
+## Day 158: Should I invoice hourly or per project?
+
+- **Board:** Small Business Invoices
+- **Image:** https://tools.roohsites.com/pins/should-i-invoice-hourly-or-per-project.png
+- **Link:** https://invoice.roohsites.com/freelance-invoice-template?utm_source=pinterest&utm_medium=social&utm_campaign=pins
+- **Description:** Per project is easier to sell and to approve. Hourly is fairer when the scope is unclear. Many freelancers quote per project and track hours internally. Free tool: invoice.roohsites.com
+- **Alt text:** Should I invoice hourly or per project?: Per project is easier to sell and to approve. The image shows a one-page document preview, from invoice.roohsites.com.
+- **Keywords:** freelance invoice template, invoice template, free invoice generator, small business
+
+## Day 159: Raffle Tickets 1-2000, Printable with Stubs
+
+- **Board:** Raffle & Event Tickets
+- **Image:** https://tools.roohsites.com/pins/raffle-tickets-1-2000-printable-with-stubs.png
+- **Link:** https://raffle.roohsites.com/raffle-tickets-1-2000?utm_source=pinterest&utm_medium=social&utm_campaign=pins
+- **Description:** Print raffle tickets 1-2000 with matching stubs on 200 sheets: four-digit numbers, cut-and-stack piles of 200, seller books and log. Free PDF, no signup.
+- **Alt text:** Raffle Tickets 1-2000, Printable with Stubs: Printable numbered raffle tickets with stubs. The image shows a sheet of numbered raffle tickets with matching stubs, from raffle.roohsites.com.
+- **Keywords:** raffle tickets 1-2000, printable with stubs, raffle tickets, fundraiser, printable tickets

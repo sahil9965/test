@@ -2232,6 +2232,57 @@
       "desc": "Amazon's guidance for US expiration-dated products asks for MM-DD-YYYY or MM-YYYY. Medical devices use YYYY-MM-DD. Check Seller Central for other marketplaces. Free tool: fnsku.roohsites.com",
       "keywords": "fba expiration date labels, amazon fba, fba prep, fnsku labels",
       "added": "2026-12-02"
+    },
+    {
+      "slug": "labelfit",
+      "file": "can-i-convert-several-labels-at-once",
+      "path": "/",
+      "board": "Online Seller Shipping",
+      "headline": "Can I convert several labels at once?",
+      "sub": "Turn A4 shipping labels into 6x4 thermal labels",
+      "points": [
+        "Sharp vector PDF",
+        "Phone image option",
+        "Nothing uploaded"
+      ],
+      "visual": "label",
+      "desc": "Yes. Drop several PDFs, a multi-page PDF or an A4 sheet with 2 or 4 labels. Every label becomes its own 6x4 page in one PDF, or one image each in a ZIP when you choose Image. Free tool: labels.roohsites.com",
+      "keywords": "a4 to 6x4 label converter, shipping label, 4x6 label, thermal printer",
+      "added": "2026-12-03"
+    },
+    {
+      "slug": "invoicekit",
+      "file": "should-i-invoice-hourly-or-per-project",
+      "path": "/freelance-invoice-template",
+      "board": "Small Business Invoices",
+      "headline": "Should I invoice hourly or per project?",
+      "sub": "Per project is easier to sell and to approve",
+      "points": [
+        "Any currency",
+        "Tax, VAT & GST",
+        "Download a clean PDF"
+      ],
+      "visual": "document",
+      "desc": "Per project is easier to sell and to approve. Hourly is fairer when the scope is unclear. Many freelancers quote per project and track hours internally. Free tool: invoice.roohsites.com",
+      "keywords": "freelance invoice template, invoice template, free invoice generator, small business",
+      "added": "2026-12-03"
+    },
+    {
+      "slug": "ticketrun",
+      "file": "raffle-tickets-1-2000-printable-with-stubs",
+      "path": "/raffle-tickets-1-2000",
+      "board": "Raffle & Event Tickets",
+      "headline": "Raffle Tickets 1-2000, Printable with Stubs",
+      "sub": "Printable numbered raffle tickets with stubs",
+      "points": [
+        "Up to 20,000 tickets",
+        "Matching stubs",
+        "Letter & A4"
+      ],
+      "visual": "tickets",
+      "desc": "Print raffle tickets 1-2000 with matching stubs on 200 sheets: four-digit numbers, cut-and-stack piles of 200, seller books and log. Free PDF, no signup.",
+      "keywords": "raffle tickets 1-2000, printable with stubs, raffle tickets, fundraiser, printable tickets",
+      "added": "2026-12-03"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "boards": {
     "Raffle & Event Tickets": "Free printable raffle, 50/50, drink and meal tickets with numbered stubs for fundraisers, PTOs, schools and events.",
     "Teacher Planning & A/B Day Calendars": "Free A/B day and rotating-schedule calendars, dated lesson planners and printables for teachers.",
@@ -1576,6 +1576,36 @@
       "link": "https://fnsku.roohsites.com/expiration-date-label?utm_source=pinterest&utm_medium=social&utm_campaign=pins",
       "alt": "What date format does Amazon FBA require?: FNSKU, suffocation and set labels for FBA prep. The image shows a one-page document preview, from fnsku.roohsites.com.",
       "keywords": "fba expiration date labels, amazon fba, fba prep, fnsku labels"
+    },
+    {
+      "day": 157,
+      "title": "Can I convert several labels at once?",
+      "description": "Yes. Drop several PDFs, a multi-page PDF or an A4 sheet with 2 or 4 labels. Every label becomes its own 6x4 page in one PDF, or one image each in a ZIP when you choose Image. Free tool: labels.roohsites.com",
+      "board": "Online Seller Shipping",
+      "image": "https://tools.roohsites.com/pins/can-i-convert-several-labels-at-once.png",
+      "link": "https://labels.roohsites.com/?utm_source=pinterest&utm_medium=social&utm_campaign=pins",
+      "alt": "Can I convert several labels at once?: Turn A4 shipping labels into 6x4 thermal labels. The image shows an A4 label page converted into a 6 by 4 inch thermal label, from labels.roohsites.com.",
+      "keywords": "a4 to 6x4 label converter, shipping label, 4x6 label, thermal printer"
+    },
+    {
+      "day": 158,
+      "title": "Should I invoice hourly or per project?",
+      "description": "Per project is easier to sell and to approve. Hourly is fairer when the scope is unclear. Many freelancers quote per project and track hours internally. Free tool: invoice.roohsites.com",
+      "board": "Small Business Invoices",
+      "image": "https://tools.roohsites.com/pins/should-i-invoice-hourly-or-per-project.png",
+      "link": "https://invoice.roohsites.com/freelance-invoice-template?utm_source=pinterest&utm_medium=social&utm_campaign=pins",
+      "alt": "Should I invoice hourly or per project?: Per project is easier to sell and to approve. The image shows a one-page document preview, from invoice.roohsites.com.",
+      "keywords": "freelance invoice template, invoice template, free invoice generator, small business"
+    },
+    {
+      "day": 159,
+      "title": "Raffle Tickets 1-2000, Printable with Stubs",
+      "description": "Print raffle tickets 1-2000 with matching stubs on 200 sheets: four-digit numbers, cut-and-stack piles of 200, seller books and log. Free PDF, no signup.",
+      "board": "Raffle & Event Tickets",
+      "image": "https://tools.roohsites.com/pins/raffle-tickets-1-2000-printable-with-stubs.png",
+      "link": "https://raffle.roohsites.com/raffle-tickets-1-2000?utm_source=pinterest&utm_medium=social&utm_campaign=pins",
+      "alt": "Raffle Tickets 1-2000, Printable with Stubs: Printable numbered raffle tickets with stubs. The image shows a sheet of numbered raffle tickets with matching stubs, from raffle.roohsites.com.",
+      "keywords": "raffle tickets 1-2000, printable with stubs, raffle tickets, fundraiser, printable tickets"
     }
   ]
 }
