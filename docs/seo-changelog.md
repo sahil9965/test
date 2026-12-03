@@ -2,6 +2,15 @@
 
 One dated entry per change: date, tool, page, what, why. Newest first.
 
+## 2026-12-03: PaneldEx home downloads line, directory example (page map docs/seo-pagemaps/paneldex.md)
+- **/ (home):** a "Downloads" line in the first screen naming the PDF, Excel (.xlsx, live per-leg totals), CSV (importable), door directory and label sheet, with a link to the editor. Last-updated 3 Dec.
+- **/circuit-breaker-directory-printable:** real example image of the directory PDF made by the tool from its built-in example (img/door-directory-example.png, 605 x 935), with a short explanation. Last-updated 3 Dec.
+- **/3-phase-panel-schedule-template:** the one-line Excel mention requested already exists in the quick answer ("Excel with SUMIF totals per phase"), so no change.
+- **Correction to Research's audit:** PaneldEx does have an Excel output (button "Excel (.xlsx)" in app.js; home title already says Excel & PDF).
+
+## 2026-11-15 (added 3 Dec, missing entry): PaneldEx examples and steps
+- **/42-circuit-panel-schedule** example table from the built-in panel; **/panel-schedule-template-pdf** example figure; **/3-phase-panel-schedule-template** and **/breaker-box-label-template** how-to step lists; dates 15 Nov. Commit fa6efc8. Why: pages lacked a shown example or steps (Assistant brief from the 7 Nov Google-update data).
+
 ## 2026-12-03: LabelFit Flipkart indexable, Flipkart and Meesho retitled (approved by Assistant chat, page map docs/seo-pagemaps/labelfit.md)
 - **Pages:** labels /flipkart-label-crop-4x6 (noindex removed in tools/index-plan.json, now in the sitemap; was noindex since 12 Nov, ChatGPT landing page, protected so edited in place, URL unchanged) and /meesho-label-crop-4x6 (indexed; URL unchanged).
 - **Wording:** titles "Flipkart Label Crop: Print on 4x6 Thermal Labels" and "Meesho Label Crop: Print on 4x6 Thermal Labels"; H1 "... Label Crop Tool for 4x6 Thermal Printers"; descriptions ("Save the crop once ... Free, nothing uploaded"), og tags updated.
