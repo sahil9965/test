@@ -184,3 +184,5 @@ details.gt-paste textarea{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas
 .example img{display:block;width:100%;max-width:880px;height:auto;border:1px solid var(--line,#ccd);border-radius:8px;background:#fff}
 .example figcaption{margin-top:6px;font-size:14px;color:var(--muted,#667)}
 .hero-dl{margin:12px 0 0;display:flex;flex-wrap:wrap;gap:8px}
+/* Reserve the tool's space before app.js renders it, so the article below does not jump (CLS). Only when scripts run. */
+@media (scripting:enabled){section.tool.card{min-height:1100px}}

@@ -81,7 +81,7 @@ function head({ title, desc, path, graph, lang }) {
 <meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="/base.css">
 <link rel="stylesheet" href="/style.css">
-<script src="/config.js"></script>
+<script defer src="/config.js"></script>
 <script defer src="/pro.js"></script>
 <script>window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments)};</script>
 <script type="application/ld+json">
