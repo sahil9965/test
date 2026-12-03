@@ -2,6 +2,16 @@
 
 One dated entry per change: date, tool, page, what, why. Newest first.
 
+## 2026-12-03: LabelFit Flipkart indexable, Flipkart and Meesho retitled (approved by Assistant chat, page map docs/seo-pagemaps/labelfit.md)
+- **Pages:** labels /flipkart-label-crop-4x6 (noindex removed in tools/index-plan.json, now in the sitemap; was noindex since 12 Nov, ChatGPT landing page, protected so edited in place, URL unchanged) and /meesho-label-crop-4x6 (indexed; URL unchanged).
+- **Wording:** titles "Flipkart Label Crop: Print on 4x6 Thermal Labels" and "Meesho Label Crop: Print on 4x6 Thermal Labels"; H1 "... Label Crop Tool for 4x6 Thermal Printers"; descriptions ("Save the crop once ... Free, nothing uploaded"), og tags updated.
+- **Why:** the volume query is "flipkart label crop" / "meesho label crop" (10k-100k a month in India, Keyword Planner); the "4x6" variants are 10-100.
+- **Not done (held):** SKU sort, A4 4-up, Flipkart/Meesho presets, Amazon India page, the 5 other noindex labelfit pages.
+
+## 2026-12-03: named owner and contact on /about (goaltally, labelfit, paneldex, ticketrun, preplabel)
+- **What:** new "Who runs it" section: made and maintained by Sahil Arora at Rooh Sites, Ludhiana, India, contact hello@roohsites.com; byline "Written by Sahil Arora, Rooh Sites"; last-updated 3 Dec 2026. No credentials, reviewers or counts added.
+- **Why:** gate T7 (trust); Assistant chat approved the wording.
+
 ## 2026-12-03: PDFs canonicalised to their HTML pages (goaltally, ticketrun)
 - **What:** `tools/cf-build.mjs` now writes a `Link: <page>; rel="canonical"` header for every `.pdf` on a listed tool (goaltally 24 PDFs, ticketrun 26; paneldex, preplabel and labelfit have none). Page = PDF name without `-letter`/`-a4`, with trailing segments dropped until a page exists; overrides in `tools/index-plan.json` `pdf_canonical` (goaltally task-analysis-handwashing and -blank to task-analysis-data-sheet; ticketrun raffle-tickets-8-per-page-1-200 to raffle-ticket-template-8-per-page). Rules per site 41 and 38, under Cloudflare's 100.
 - **Why:** Assistant chat, from Research's audit: Google crawls goaltally's /pdf/*.pdf as pages (27 URLs in Search Console vs 18 pages), competing with their own HTML pages; momentary-time-sampling-data-sheet-a4.pdf was indexed. PDFs stay downloadable; only their canonical changes.
