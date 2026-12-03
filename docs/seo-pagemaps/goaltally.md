@@ -20,7 +20,7 @@ Competitors (audit): abc data sheet = pbisvermont.org, biasbehavioral.com, menta
 | /about | 293 words, "Rooh Sites team", no named owner or contact | IMPROVE | Add a named owner (Sahil Arora, Rooh Sites) and contact email, what it does and does not do (already honest). No credentials we cannot back. |
 | /privacy | | KEEP | |
 | /pdf/*.pdf (24) | 11 crawled-not-indexed, 1 indexed | CANONICALISED | `Link rel=canonical` to the HTML page, done (8fb0a37). |
-| MERGE / REMOVE | none | n/a | No near-duplicates, no 404s found in the repo; Search Console's 19 404s are network-wide, not goaltally (to check with Research). |
+| MERGE / REMOVE | none | n/a | No near-duplicates; broken links not yet checked (Search Console shows 19 x 404 network-wide; which tool they belong to is for Research to confirm). |
 
 Internal links: every page has the same sitewide footer (each page has 17 inbound links), so the structure is flat and nothing is orphaned; the home is linked from the hub and from every GoalTally page. No hidden tool links in or out of the kept sites. Open question: the footer links all 12 data sheets from every page; fine for now, review after data.
 
