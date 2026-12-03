@@ -13,7 +13,7 @@
 2. Held by Assistant: LabelFit SKU sort, A4 4-up, Flipkart/Meesho presets, Amazon India page. Tambola generator next month. Ask Sahil before any new tool.
 3. First Search Console reading before touching /numbered-raffle-ticket-generator; check PDF canonicals in URL Inspection.
 4. 3 Dec decision: compare Search Console before/after 12 Nov, which hidden tools return.
-5. Pins: the 85 hidden-tool pins were removed from the schedule (158 to 73); tools/pins.mjs skips hidden tools. Pins already on Pinterest, and any queued in Pinterest itself, must be deleted by hand.
+5. Pins: the 85 pins to hidden tools stay; new pins only for the five kept tools.
 
 ## Know for next time
 - The proxy blocks roohsites.com: no live checks here; Research does live QA.
