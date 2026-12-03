@@ -35,3 +35,9 @@ One dated entry per change: date, tool, page, what, why. Newest first.
 - **Not touched:** kept tools' page content, URLs, redirects, the 6 labelfit noindex pages from 12 Nov (to be reviewed per tool), `sites/hub/pins/schedule.json` (still names hidden tools' pages).
 - **Checks:** seo-check 0 errors on all 19 folders; browser QA clean on the five kept tools, hub and bellbook.
 - **Why:** free-traffic recovery plan, docs/research/seo-recovery-plan-2026-12.md in sahil9965/roohsites; the five kept tools compete alone while the others are out of search.
+
+## 2026-12-03: GoalTally content (approved list, Assistant chat)
+- **What:** (1) Home: sample ABA graph figure (`img/aba-graph-example.png`, made by the tool from its built-in example) captioned "Sample data, no real student data". (2) `/abc-data-sheet`: "Download PDF: US Letter" and "Download PDF: A4" buttons in the first screen (same PDFs and Umami events as the existing links). (3) `/cold-probe-data-sheet`: filled-in example sheet image (`img/cold-probe-example.png`, rendered by the generator from invented sample data, labelled as such). (4) `/aba-graph-template-excel`: new `aba-graph-template.xlsx` (sample sessions, Baseline/Intervention split columns, line chart, how-to sheet), linked above the existing CSV; CSV kept. Last-updated dates set to 3 Dec on the four pages. Small `.example` and `.hero-dl` rules added to `style.css`.
+- **URLs:** none added, removed or redirected. The .xlsx is a new downloadable file, not a page.
+- **Why:** page maps `docs/seo-pagemaps/goaltally.md`: give each page something the competing results lack (a real example, a one-click download, a native Excel file).
+- **Not verified:** live rendering (agent proxy blocks roohsites.com); the .xlsx was checked by rendering in LibreOffice, not Excel. Cells showing #N/A are deliberate.

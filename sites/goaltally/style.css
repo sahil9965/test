@@ -180,3 +180,7 @@ details.gt-paste textarea{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas
 .ready ul{margin:6px 0 0;padding-left:18px;font-size:15px}
 .ready-img img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:6px;background:#fff}
 @media(max-width:560px){.ready{grid-template-columns:1fr}.ready-img{max-width:240px}}
+.example{margin:14px 0 18px}
+.example img{display:block;width:100%;max-width:880px;height:auto;border:1px solid var(--line,#ccd);border-radius:8px;background:#fff}
+.example figcaption{margin-top:6px;font-size:14px;color:var(--muted,#667)}
+.hero-dl{margin:12px 0 0;display:flex;flex-wrap:wrap;gap:8px}

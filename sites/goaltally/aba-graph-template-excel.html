@@ -46,7 +46,8 @@
     <section class="tool card" aria-label="ABA graph maker"><div id="gt-graph" data-preset="excel"></div><noscript><p>The graph maker needs JavaScript. Everything runs in your browser; nothing is uploaded.</p></noscript></section>
     <article class="content narrow">
       <p class="tldr"><strong>Quick answer:</strong> The quickest way to graph ABA data kept in Excel is to keep it in three columns (Session, Phase, Value), copy them and paste them into the graph maker on this page. Phase-change lines, broken data paths and labels are added automatically. If the graph has to live inside Excel, put each phase in its own column so the line breaks, insert a Line with Markers chart, then add the phase lines and labels by hand.</p>
-      <p><a class="btn" href="/aba-graph-template.csv" download>Download the ABA graph template (CSV)</a> &nbsp;It opens in Excel, Google Sheets and Numbers.</p>
+      <p><a class="btn" href="/aba-graph-template.xlsx" download data-umami-event="ready_xlsx">Download the Excel template (.xlsx)</a> <a class="btn ghost" href="/aba-graph-template.csv" download>CSV version</a></p>
+      <p class="small muted">The .xlsx has the sample sessions, Baseline and Intervention columns that break the line between phases (the #N/A cells are deliberate: Excel skips them), a ready line chart and a short how-to sheet. The sample numbers are demo data, not real student data.</p>
       <h2>Template layout</h2>
       <table><thead><tr><th>Session</th><th>Date</th><th>Phase</th><th>Percent correct</th></tr></thead><tbody>
       <tr><td>1</td><td>2026-09-01</td><td>Baseline</td><td>20</td></tr>
@@ -99,7 +100,7 @@
         <li><a href="/partial-interval-recording-data-sheet">Partial interval data sheet</a></li>
         <li><a href="/whole-interval-recording-data-sheet">Whole interval data sheet</a></li>
       </ul>
-      <p class="small muted">Last updated <time datetime="2026-10-10">10 October 2026</time> · Written by the Rooh Sites team. Microsoft Excel and Google Sheets are trademarks of their owners; GoalTally isn't affiliated with Microsoft or Google.</p>
+      <p class="small muted">Last updated <time datetime="2026-12-03">3 December 2026</time> · Written by the Rooh Sites team. Microsoft Excel and Google Sheets are trademarks of their owners; GoalTally isn't affiliated with Microsoft or Google.</p>
     </article>
   </main>
   <footer class="site">
