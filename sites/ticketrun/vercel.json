@@ -58,6 +58,36 @@
   ],
   "redirects": [
     {
+      "source": "/raffle-tickets-1-250",
+      "destination": "/raffle-tickets-1-500",
+      "permanent": true
+    },
+    {
+      "source": "/pdf/raffle-tickets-1-250-letter.pdf",
+      "destination": "/raffle-tickets-1-500",
+      "permanent": true
+    },
+    {
+      "source": "/pdf/raffle-tickets-1-250-a4.pdf",
+      "destination": "/raffle-tickets-1-500",
+      "permanent": true
+    },
+    {
+      "source": "/raffle-tickets-1-2000",
+      "destination": "/raffle-tickets-1-1000",
+      "permanent": true
+    },
+    {
+      "source": "/pdf/raffle-tickets-1-2000-letter.pdf",
+      "destination": "/raffle-tickets-1-1000",
+      "permanent": true
+    },
+    {
+      "source": "/pdf/raffle-tickets-1-2000-a4.pdf",
+      "destination": "/raffle-tickets-1-1000",
+      "permanent": true
+    },
+    {
       "source": "/:path*",
       "missing": [
         {

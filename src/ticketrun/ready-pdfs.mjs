@@ -18,7 +18,7 @@ const raffle = n => ({ page: `/raffle-tickets-1-${n}`, file: `raffle-tickets-1-$
 
 // page: the landing page that links the file; what: words used in the link sentence; over: text that replaces the preset's example text
 export const READY = [
-  ...[100, 250, 500, 1000, 2000].map(raffle),
+  ...[100, 500, 1000].map(raffle),
   { ...raffle(200), page: "/raffle-ticket-template-8-per-page", file: "raffle-tickets-8-per-page-1-200", perPage: 8,
     docTitle: "Raffle Ticket Template 8 per Page, Numbered 1-200" },
   { page: "/50-50-raffle-tickets", file: "50-50-raffle-tickets-1-500", preset: "fiftyfifty", end: 500, what: "50/50 raffle tickets with stubs",

@@ -29,7 +29,7 @@ const FOOT = `  <footer class="site">
     <div class="cols">
       <div><h4>${NAME}</h4><ul><li><a href="/">Raffle ticket generator</a></li><li><a href="/numbered-raffle-ticket-generator">Numbered ticket generator</a></li><li><a href="/raffle-winner-picker">Raffle winner picker</a></li><li><a href="/about">About</a></li><li><a href="/privacy">Privacy &amp; Terms</a></li></ul></div>
       <div><h4>Ticket types</h4><ul><li><a href="/50-50-raffle-tickets">50/50 raffle tickets</a></li><li><a href="/coat-check-tickets">Coat check tickets</a></li><li><a href="/drink-tickets">Drink tickets</a></li><li><a href="/door-prize-tickets">Door prize tickets</a></li><li><a href="/christmas-raffle-tickets">Christmas raffle tickets</a></li><li><a href="/turkey-raffle-tickets">Turkey raffle tickets</a></li><li><a href="/meal-tickets">Meal tickets</a></li><li><a href="/lucky-draw-coupon-generator">Lucky draw coupons</a></li><li><a href="/raffle-ticket-template-8-per-page">8 per page template</a></li></ul></div>
-      <div><h4>Number ranges</h4><ul><li><a href="/raffle-tickets-1-100">Raffle tickets 1-100</a></li><li><a href="/raffle-tickets-1-250">Raffle tickets 1-250</a></li><li><a href="/raffle-tickets-1-500">Raffle tickets 1-500</a></li><li><a href="/raffle-tickets-1-1000">Raffle tickets 1-1000</a></li><li><a href="/raffle-tickets-1-2000">Raffle tickets 1-2000</a></li><li><a href="/how-to-number-raffle-tickets-in-word">Numbering tickets in Word</a></li></ul></div>
+      <div><h4>Number ranges</h4><ul><li><a href="/raffle-tickets-1-100">Raffle tickets 1-100</a></li><li><a href="/raffle-tickets-1-500">Raffle tickets 1-500</a></li><li><a href="/raffle-tickets-1-1000">Raffle tickets 1-1000</a></li><li><a href="/how-to-number-raffle-tickets-in-word">Numbering tickets in Word</a></li></ul></div>
       <div><h4>More free tools</h4><!--NETWORK:START--><!--NETWORK:END--></div>
     </div>
     <p>© 2026 ${NAME} · Free tools that respect your privacy. ${NAME} is an independent tool, not affiliated with Microsoft or any ticket or paper supplier.</p>
@@ -195,7 +195,7 @@ const homeHowTo = {
     { "@type": "HowToStep", name: "Download and print", text: "Click Download PDF and print at 100% (Actual size). Cut along the crop marks and tear or fold along the dashed stub line." },
   ],
 };
-const rangeRows = [100, 250, 500, 1000, 2000].map(N => `<tr><td><a href="/raffle-tickets-1-${N}">1–${n(N)}</a></td><td>${Math.ceil(N / 8)}</td><td>${Math.ceil(N / 10)}</td><td>${String(N).length === 4 ? "0001" : "001"}–${N}</td></tr>`).join("\n          ");
+const rangeRows = [100, 250, 500, 1000, 2000].map(N => `<tr><td>${[100, 500, 1000].includes(N) ? `<a href="/raffle-tickets-1-${N}">1–${n(N)}</a>` : `1–${n(N)}`}</td><td>${Math.ceil(N / 8)}</td><td>${Math.ceil(N / 10)}</td><td>${String(N).length === 4 ? "0001" : "001"}–${N}</td></tr>`).join("\n          ");
 const home = {
   path: "/",
   title: "Printable Raffle Tickets with Numbers — Free PDF | TicketRun",
@@ -338,17 +338,6 @@ const RANGE = {
       <p>With <em>Digits: Auto</em>, numbers print as 001 to 100, because the last number has three digits. Same-width numbers are easier to read out and sort. Pick <em>No zeros</em> if you'd rather print 1 to 100.</p>`,
     faq: [["How many pages is 1-100?", "10 pages at 10 tickets per page, or 13 pages at 8 per page (the last page has 4 tickets)."], ["Can I print 1-100 on A4?", "Yes. Choose A4 in Paper and layout; each ticket is " + S.a10.mm + " at 10 per page."], ["What if I sell out?", "Print a second batch from 101 upward with the same settings. Use Saved designs to keep the layout for next time."]],
   },
-  250: {
-    title: "Raffle Tickets 1-250 Printable — Numbered Stubs, Free PDF",
-    desc: "Printable raffle tickets numbered 1-250 with matching stubs: 25 Letter or A4 sheets, ten books of 25 for volunteer sellers. Free PDF, no signup.",
-    lead: "Two hundred and fifty numbered tickets on 25 sheets, ready to split into ten books of 25 for your volunteers.",
-    intro: "250 tickets suits a school or PTA raffle, a youth sports team fundraiser or a church bazaar. It prints on 25 sheets at 10 per page and divides neatly into ten books of 25, so ten volunteers can each take one book.",
-    unique: `      <h2>Splitting 250 tickets between sellers</h2>
-      <p>Open <em>Seller books and tracking sheet</em>, set 25 tickets per book and tick <em>Print the book number on each stub</em>. Book 1 is 001–025, book 2 is 026–050, and so on up to book 10 (226–250). Download the seller log and write each volunteer's name next to their book when you hand it out. When books come back, count sold and unsold tickets against the cash before the draw.</p>
-      <h2>Keeping the stubs safe</h2>
-      <p>Ask sellers to return stubs and cash together in an envelope marked with their book number. Put stubs in the drum only after the book has been reconciled, so an unpaid ticket can't win.</p>`,
-    faq: [["How many sheets is 1-250?", "25 sheets at 10 per page, or 32 sheets at 8 per page (the last sheet has 2 tickets)."], ["How many books of 25 is 250 tickets?", "Exactly 10 books. Each book's range is printed on the seller log, for example book 4 is 076–100."], ["Should I number from 1 or 001?", "001 is easier to read and sort, and is the default. Choose No zeros in Digits for plain 1 to 250."]],
-  },
   500: {
     title: "Raffle Tickets 1-500 Printable — Free PDF with Stubs",
     desc: "Print raffle tickets numbered 1-500 with matching stubs: 50 sheets at 10 per page, Letter or A4, crop marks and cut-and-stack order. Free PDF, no signup.",
@@ -375,21 +364,6 @@ const RANGE = {
       <h2>Keep track of 1,000 tickets</h2>
       <p>At this volume the seller log matters. Number the books on the stubs, record who has each book, and reconcile before the draw: tickets sold + unsold returned + missing should equal 1,000. Leave unsold and missing numbers out of the draw. The <a href="/raffle-winner-picker">winner picker</a> lets you paste them as ranges such as 0476–0500.</p>`,
     faq: [["How many pages is 1-1000 raffle tickets?", "100 pages at 10 tickets per page, or 125 pages at 8 per page."], ["Why do the numbers start at 0001?", "With Digits set to Auto, every number gets as many digits as the last number, so 1000 makes them four digits. Choose No zeros to print 1 to 1000."], ["Can I print 1001-2000 later?", "Yes. Set the first number to 1001 and the last to 2000, keep the same digits setting, and the second batch carries on where the first ended."]],
-  },
-  2000: {
-    title: "Raffle Tickets 1-2000 Printable — Free Numbered PDF",
-    desc: "Print raffle tickets 1-2000 with matching stubs on 200 sheets: four-digit numbers, cut-and-stack piles of 200, seller books and log. Free PDF, no signup.",
-    lead: "Two thousand numbered tickets with stubs on 200 sheets, organised for cutting in stacks and selling in books.",
-    intro: "2,000 tickets is a festival, a fair or a regional raffle with many sellers. It prints on 200 sheets at 10 per page. Numbers print as 0001 to 2000, and the stack is easiest to handle in several print batches.",
-    unique: `      <h2>Printing 2,000 tickets at home or at a copy shop</h2>
-      <p>200 sheets is a lot for a home inkjet. Two options work well:</p>
-      <ul>
-        <li><strong>Print in batches.</strong> Download one PDF and print it in page ranges (for example 50 pages at a time), letting the ink dry between batches. Keep the batches in order if you use cut-and-stack.</li>
-        <li><strong>Use a copy shop.</strong> The PDF is a standard vector file at exact size, so a print shop can print and cut it. Ask them to print at 100% with no scaling and to cut on the crop marks.</li>
-      </ul>
-      <h2>Is a printed run better than double-roll tickets?</h2>
-      <p>Pre-printed double-roll tickets are cheap and come numbered, but they carry no event name, prize, date or price, and the stub has little room for a name and phone number. A printed run from TicketRun carries all of that, matches your branding and can include the book number on each stub. For a quick door prize, roll tickets are fine; for a raffle where you need to contact winners, printed stubs with write-in lines are more practical.</p>`,
-    faq: [["How many sheets is 2000 raffle tickets?", "200 sheets at 10 per page or 250 at 8 per page."], ["Can I put all 2,000 in one PDF?", "Yes. One PDF holds up to 20,000 tickets, and 2,000 tickets builds in a few seconds in most browsers."], ["How should I split 2,000 tickets between sellers?", "Books of 25 give 80 books, and books of 50 give 40 books. Set the size in Seller books and download the seller log to record who took each one."]],
   },
 };
 for (const [N0, R] of Object.entries(RANGE)) {

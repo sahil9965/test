@@ -22,10 +22,8 @@
 
 ## Number ranges
 - [Raffle tickets 1-100](https://raffle.roohsites.com/raffle-tickets-1-100): 10 sheets at 10 per page.
-- [Raffle tickets 1-250](https://raffle.roohsites.com/raffle-tickets-1-250): 25 sheets, ten books of 25.
 - [Raffle tickets 1-500](https://raffle.roohsites.com/raffle-tickets-1-500): 50 sheets, cut-and-stack piles of 50.
 - [Raffle tickets 1-1000](https://raffle.roohsites.com/raffle-tickets-1-1000): 100 sheets, numbers 0001-1000.
-- [Raffle tickets 1-2000](https://raffle.roohsites.com/raffle-tickets-1-2000): 200 sheets, printing in batches.
 
 ## Guides
 - [How to number raffle tickets in Word](https://raffle.roohsites.com/how-to-number-raffle-tickets-in-word): SEQ fields (\c repeats the number on the stub), mail merge, common problems.
