@@ -652,7 +652,7 @@ ${LUCKY_RELATED("/diwali-lucky-draw-coupons")}`,
 
 P.push({
   path: "/how-to-number-raffle-tickets-in-word", crumb: "Number raffle tickets in Word", date: ["2026-11-05", "5 November 2026"], tool: { preset: "raffle", end: 200, perPage: 8 },
-  title: "How to Number Raffle Tickets in Word: SEQ Fields or Mail Merge",
+  title: "How to Number Raffle Tickets in Word: SEQ or Mail Merge",
   desc: "Number raffle tickets in Microsoft Word with SEQ fields or mail merge, keep each stub matching its ticket, and see why a Word template numbers only one page.",
   h1: "How to Number Raffle Tickets in Word",
   lead: "Two reliable ways to get sequential numbers on tickets and stubs in Word, the mistakes that cause mismatched stubs, and a faster option if you just need the PDF.",
@@ -910,7 +910,7 @@ const HOLIDAY_DATE = ["2026-10-30", "30 October 2026"];
 P.push({
   path: "/christmas-raffle-tickets", crumb: "Christmas raffle tickets", date: HOLIDAY_DATE,
   tool: { preset: "raffle", end: 200, title: "Christmas Raffle", subtitle: "Prize: holiday gift basket", date: "Draw: Sat, Dec 12, 2026 at 3 pm", venue: "Holiday Craft Fair · Lincoln Elementary", price: "$2 · 3 for $5", fine: "Need not be present to win. Thank you for supporting our school!", color: "#b91c1c" },
-  title: "Christmas Raffle Tickets Printable: Numbered with Stubs, Free",
+  title: "Christmas Raffle Tickets Printable: Numbered Stubs, Free",
   desc: "Free printable Christmas raffle tickets with matching numbered stubs for holiday fairs, school and church raffles and office parties. Letter or A4 PDF.",
   h1: "Christmas Raffle Tickets (Printable, Numbered)",
   lead: "Numbered raffle tickets with matching stubs for a holiday fair, a school, church or club Christmas raffle, or an office party, ready to print on Letter or A4.",
