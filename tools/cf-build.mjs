@@ -73,13 +73,32 @@ const notFound = `<!doctype html>
 </head><body><h1>Page not found</h1><p>That page does not exist. <a href="/">Go to the home page</a>.</p></body></html>
 `;
 
+// PDFs on a listed tool are crawled as pages and compete with the HTML page that offers them (Search Console, 3 Dec 2026).
+// Send "Link: <page>; rel=canonical" for each PDF so Google folds it into that page. The page is the PDF's name with
+// -letter/-a4 removed, then trailing "-segments" dropped until an HTML page of that name exists. Hidden tools are already noindex.
+const pdfCanonicals = (dir, slug) => {
+  const plan = JSON.parse(readFileSync(join(root, "tools", "index-plan.json"), "utf8"));
+  const site = JSON.parse(readFileSync(join(root, "sites.json"), "utf8")).find(s => s.slug === slug);
+  if (!site || plan.hidden.includes(slug)) return "";
+  const rules = [];
+  for (const f of walk(dir).filter(f => f.endsWith(".pdf")).sort()) {
+    const rel = relative(dir, f).split(sep).join("/");
+    let name = rel.replace(/\.pdf$/, "").split("/").pop().replace(/-(letter|a4)$/, "");
+    name = (plan.pdf_canonical?.[slug] || {})[name] || name;
+    while (name && !existsSync(join(dir, name + ".html"))) name = name.includes("-") ? name.slice(0, name.lastIndexOf("-")) : "";
+    if (!name) fail(`${slug}: no HTML page found to canonicalise ${rel}`);
+    rules.push(`/${rel}`, `  Link: <${site.url}/${name}>; rel="canonical"`);
+  }
+  return rules.length ? rules.join("\n") + "\n" : "";
+};
+
 for (const slug of slugs) {
   const src = join(root, "sites", slug), out = join(root, "dist", slug), pub = join(out, "public");
   if (!existsSync(join(src, "index.html"))) fail(`site folder missing or not built: sites/${slug}`);
   const vj = JSON.parse(readFileSync(join(src, "vercel.json"), "utf8"));
   rmSync(out, { recursive: true, force: true });
   cpSync(src, pub, { recursive: true, filter: p => !skip(relative(src, p).split(sep).join("/")) });
-  writeFileSync(join(pub, "_headers"), headersFile(vj));
+  writeFileSync(join(pub, "_headers"), headersFile(vj) + pdfCanonicals(src, slug));
   writeFileSync(join(pub, "_redirects"), redirectsFile(vj, slug));
   writeFileSync(join(pub, "_routes.json"), JSON.stringify({ version: 1, include: ["/api/*"], exclude: [] }) + "\n"); // only /api/* runs the Function
   if (!existsSync(join(pub, "404.html"))) writeFileSync(join(pub, "404.html"), notFound);

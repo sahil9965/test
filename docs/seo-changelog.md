@@ -2,6 +2,11 @@
 
 One dated entry per change: date, tool, page, what, why. Newest first.
 
+## 2026-12-03: PDFs canonicalised to their HTML pages (goaltally, ticketrun)
+- **What:** `tools/cf-build.mjs` now writes a `Link: <page>; rel="canonical"` header for every `.pdf` on a listed tool (goaltally 24 PDFs, ticketrun 26; paneldex, preplabel and labelfit have none). Page = PDF name without `-letter`/`-a4`, with trailing segments dropped until a page exists; overrides in `tools/index-plan.json` `pdf_canonical` (goaltally task-analysis-handwashing and -blank to task-analysis-data-sheet; ticketrun raffle-tickets-8-per-page-1-200 to raffle-ticket-template-8-per-page). Rules per site 41 and 38, under Cloudflare's 100.
+- **Why:** Assistant chat, from Research's audit: Google crawls goaltally's /pdf/*.pdf as pages (27 URLs in Search Console vs 18 pages), competing with their own HTML pages; momentary-time-sampling-data-sheet-a4.pdf was indexed. PDFs stay downloadable; only their canonical changes.
+- **Not done:** noindex fallback (not needed if Google honours the Link header; check in URL Inspection after the next crawl).
+
 ## 2026-12-03: hide 13 tools, keep five (Sahil FINAL via Assistant chat)
 - **Kept, live and indexable:** goaltally, paneldex, ticketrun, preplabel, labelfit. Hub (tools.roohsites.com) stays live and now lists only these five.
 - **Hidden (13):** invoicekit, gradledger, roomproof, collabrate, bellbook, giftstub, streamweek, punchperk, lineupfair, glancesheet, priceboard, scorenight, quotewell. The brief said 14; `sites.json` has 18 tools, so 13 are hidden (the hub is not a tool and was not hidden).

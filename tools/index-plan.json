@@ -98,5 +98,14 @@
    "ticketrun",
    "labelfit"
   ]
+ },
+ "pdf_canonical": {
+  "goaltally": {
+   "task-analysis-handwashing": "task-analysis-data-sheet",
+   "task-analysis-data-sheet-blank": "task-analysis-data-sheet"
+  },
+  "ticketrun": {
+   "raffle-tickets-8-per-page-1-200": "raffle-ticket-template-8-per-page"
+  }
  }
 }
