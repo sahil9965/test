@@ -12,3 +12,4 @@ Branch `claude/ecstatic-pascal-yzcrhr`. Nothing verified live: the agent proxy b
 
 - **Post-QA fixes (this round):** sitemap lastmod from each page's Last updated date (`dcc7ac2`); email_off on the five About pages; 1-2000 pin removed. Pins: the 85 pins to hidden tools are KEPT (Assistant decision); no new pins for hidden tools, new pins only for the five kept tools (pins-auto already skips noindex pages). PrepLabel local CLS 0.2-0.4 FIXED (see below).
 - **PrepLabel CLS fix:** tool height reserved per page; local CLS now <= 0.02 on home and two inner pages at 3 widths, <= 0.05 on all pages. Live re-run needed.
+- **TicketRun LCP (live 2.1-2.6 s on the how-to page):** base.css + style.css inlined at build time (cf-build), local LCP about 590 to 340 ms; confirm live. PrepLabel CLS fix `3534e05` kept (Research live CLS 0.000; it only reserves height).

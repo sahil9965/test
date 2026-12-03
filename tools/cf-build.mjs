@@ -92,6 +92,22 @@ const pdfCanonicals = (dir, slug) => {
   return rules.length ? rules.join("\n") + "\n" : "";
 };
 
+// Sites whose two small stylesheets (base.css + style.css) are inlined into every built page, so first paint does not wait for two
+// render-blocking requests (TicketRun how-to page LCP 2.1-2.6 s live, 3 Dec 2026: style.css ~870 ms + base.css ~340 ms). Dist only; sources keep the links.
+const INLINE_CSS = new Set(["ticketrun"]);
+const inlineCss = pub => {
+  const link = /<link rel="stylesheet" href="\/base\.css">\s*<link rel="stylesheet" href="\/style\.css">/;
+  const css = ["base.css", "style.css"].map(f => readFileSync(join(pub, f), "utf8").trim()).join("\n");
+  if (/<\/style/i.test(css)) fail("css contains </style");
+  let n = 0;
+  for (const f of walk(pub).filter(f => f.endsWith(".html"))) {
+    const html = readFileSync(f, "utf8");
+    if (!link.test(html)) continue;
+    writeFileSync(f, html.replace(link, () => `<style>${css}</style>`)); n++;
+  }
+  return n;
+};
+
 for (const slug of slugs) {
   const src = join(root, "sites", slug), out = join(root, "dist", slug), pub = join(out, "public");
   if (!existsSync(join(src, "index.html"))) fail(`site folder missing or not built: sites/${slug}`);
@@ -104,6 +120,7 @@ for (const slug of slugs) {
   if (!existsSync(join(pub, "404.html"))) writeFileSync(join(pub, "404.html"), notFound);
   mkdirSync(join(out, "functions/api"), { recursive: true });
   cpSync(join(root, "kit/functions/api/indexnow.js"), join(out, "functions/api/indexnow.js"));
+  if (INLINE_CSS.has(slug)) console.log(`${slug}: stylesheets inlined in ${inlineCss(pub)} pages`);
   const bad = walk(pub).filter(f => f.endsWith(".html") && readFileSync(f, "utf8").includes("_vercel/insights"));
   if (bad.length) fail(`${slug}: ${bad.length} built page(s) still contain _vercel/insights, e.g. ${relative(root, bad[0])}`);
   console.log(`${slug}: dist/${slug}/public (${walk(pub).length} files)`);

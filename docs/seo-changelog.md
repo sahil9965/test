@@ -63,3 +63,9 @@ One dated entry per change: date, tool, page, what, why. Newest first.
 - **Cause:** the label tool (`#pl-tool`) mounts empty and grows to 500-1,950 px once app.js renders, pushing the article down (local CLS 0.2-0.4 on the home and most tool pages).
 - **Fix:** each tool page reserves its measured tool height before the script runs: inline `--tool-d` / `--tool-m` on `section.tool` and a `min-height` rule in `style.css` (only when scripting is enabled; about 97% of the measured height, so no big blank gap). No content, URL or title change; no change to Last updated dates.
 - **Re-measure (local, 3 runs each, identical):** home 0.015 desktop / 0 mobile / 0.019 tablet; /fnsku-labels-from-csv 0.011 / 0 / 0; /suffocation-warning-label 0.014 / 0 / 0.02. All 10 tool pages at 1280 and 390: <= 0.05. Target 0.1 met locally; Research's live run still needed.
+
+## 2026-12-03: TicketRun LCP, inline the two stylesheets at build time (Assistant chat, from Research's live re-check)
+- **Why:** Research live: /how-to-number-raffle-tickets-in-word LCP 2.6 / 2.1 / 2.6 s (limit 2.5); LCP element p.lead, delayed by render-blocking style.css (~870 ms) and base.css (~340 ms).
+- **What:** `tools/cf-build.mjs` now inlines base.css + style.css (about 14 KB, no url() or @import) into a `<style>` in every built TicketRun page (20 pages; dist only, the sources in sites/ticketrun keep their links, so editing CSS still works). No text, title, URL or markup change. Page HTML grows from 21.6 KB to 35.4 KB uncompressed; the CSS files stay in place. No CSP on the site.
+- **Local measure (slow 4G + 4x CPU, p.lead, 3 runs):** 540 / 624 / 592 ms before, 304 / 316 / 412 ms after. Built output browser QA clean on all 21 pages. Live effect to be confirmed by Research.
+- **Also noted:** PrepLabel CLS fix (3534e05) kept: it only sets a min-height before scripts run; Research measured 0.000 live, so it is a harmless safeguard.
