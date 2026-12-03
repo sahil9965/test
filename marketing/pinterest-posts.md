@@ -1440,3 +1440,12 @@ One pin a day, in this order. Cowork reads the same list from https://tools.rooh
 - **Description:** Per project is easier to sell and to approve. Hourly is fairer when the scope is unclear. Many freelancers quote per project and track hours internally. Free tool: invoice.roohsites.com
 - **Alt text:** Should I invoice hourly or per project?: Per project is easier to sell and to approve. The image shows a one-page document preview, from invoice.roohsites.com.
 - **Keywords:** freelance invoice template, invoice template, free invoice generator, small business
+
+## Day 159: Random Raffle Number Picker
+
+- **Board:** Raffle & Event Tickets
+- **Image:** https://tools.roohsites.com/pins/random-raffle-number-picker.png
+- **Link:** https://raffle.roohsites.com/raffle-winner-picker?utm_source=pinterest&utm_medium=social&utm_campaign=pins
+- **Description:** Pick raffle winners fairly: enter your ticket range, leave out unsold numbers and draw one or more winners with an unbiased random generator. Free, no signup.
+- **Alt text:** Random Raffle Number Picker: Printable numbered raffle tickets with stubs. The image shows a sheet of numbered raffle tickets with matching stubs, from raffle.roohsites.com.
+- **Keywords:** random raffle number picker, raffle tickets, fundraiser, printable tickets
