@@ -1449,3 +1449,30 @@ One pin a day, in this order. Cowork reads the same list from https://tools.rooh
 - **Description:** Pick raffle winners fairly: enter your ticket range, leave out unsold numbers and draw one or more winners with an unbiased random generator. Free, no signup.
 - **Alt text:** Random Raffle Number Picker: Printable numbered raffle tickets with stubs. The image shows a sheet of numbered raffle tickets with matching stubs, from raffle.roohsites.com.
 - **Keywords:** random raffle number picker, raffle tickets, fundraiser, printable tickets
+
+## Day 160: Where does a 3-pole breaker go?
+
+- **Board:** Electrician Printables
+- **Image:** https://tools.roohsites.com/pins/where-does-a-3-pole-breaker-go.png
+- **Link:** https://panelschedule.roohsites.com/3-phase-panel-schedule-template?utm_source=pinterest&utm_medium=social&utm_campaign=pins
+- **Description:** In three vertically adjacent spaces of one column, such as 1, 3 and 5, which puts one pole on each of A, B and C. The editor blocks a 3-pole breaker that would run off the bottom of the column or overlap another breaker. Free tool: panelschedule.roohsites.com
+- **Alt text:** Where does a 3-pole breaker go?: Panel schedules, door directories and breaker labels. The image shows a two-column breaker panel schedule with numbered circuits, from panelschedule.roohsites.com.
+- **Keywords:** 3 phase panel schedule template, panel schedule, breaker labels, electrician
+
+## Day 161: Will a 2 × 1 in FNSKU label scan at the fulfillment center?
+
+- **Board:** Amazon FBA Prep Labels
+- **Image:** https://tools.roohsites.com/pins/will-a-2-1-in-fnsku-label-scan-at-the-fulfillment-center.png
+- **Link:** https://fnsku.roohsites.com/fnsku-label-2x1-thermal?utm_source=pinterest&utm_medium=social&utm_campaign=pins
+- **Description:** It should if it prints crisp at 100% scale with enough clear space around the bars. Amazon's guidance has described labels between 1 × 2 in and 2 × 3 in, and 2 × 1 in is a common choice. Test-scan a label before labeling a shipment. Free tool: fnsku.roohsites.com
+- **Alt text:** Will a 2 × 1 in FNSKU label scan at the fulfillment center?: FNSKU, suffocation and set labels for FBA prep. The image shows a sheet of FNSKU barcode labels with product names, from fnsku.roohsites.com.
+- **Keywords:** fnsku labels for 2x1 thermal printers, amazon fba, fba prep, fnsku labels
+
+## Day 162: Will the label be rotated correctly?
+
+- **Board:** Online Seller Shipping
+- **Image:** https://tools.roohsites.com/pins/will-the-label-be-rotated-correctly.png
+- **Link:** https://labels.roohsites.com/usps-label-to-4x6?utm_source=pinterest&utm_medium=social&utm_campaign=pins
+- **Description:** LabelFit turns a landscape label 90° so it fills the portrait 4 × 6 page. You can rotate it the other way or 180° with the Rotate buttons. Free tool: labels.roohsites.com
+- **Alt text:** Will the label be rotated correctly?: Turn A4 shipping labels into 6x4 thermal labels. The image shows an A4 label page converted into a 6 by 4 inch thermal label, from labels.roohsites.com.
+- **Keywords:** convert a usps.com label to 4x6, shipping label, 4x6 label, thermal printer

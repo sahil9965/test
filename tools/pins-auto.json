@@ -2283,6 +2283,57 @@
       "desc": "Pick raffle winners fairly: enter your ticket range, leave out unsold numbers and draw one or more winners with an unbiased random generator. Free, no signup.",
       "keywords": "random raffle number picker, raffle tickets, fundraiser, printable tickets",
       "added": "2026-12-03"
+    },
+    {
+      "slug": "paneldex",
+      "file": "where-does-a-3-pole-breaker-go",
+      "path": "/3-phase-panel-schedule-template",
+      "board": "Electrician Printables",
+      "headline": "Where does a 3-pole breaker go?",
+      "sub": "Panel schedules, door directories and breaker labels",
+      "points": [
+        "Excel with live formulas",
+        "PDF, door directory & labels",
+        "Split-phase & 3-phase"
+      ],
+      "visual": "panel",
+      "desc": "In three vertically adjacent spaces of one column, such as 1, 3 and 5, which puts one pole on each of A, B and C. The editor blocks a 3-pole breaker that would run off the bottom of the column or overlap another breaker. Free tool: panelschedule.roohsites.com",
+      "keywords": "3 phase panel schedule template, panel schedule, breaker labels, electrician",
+      "added": "2026-12-04"
+    },
+    {
+      "slug": "preplabel",
+      "file": "will-a-2-1-in-fnsku-label-scan-at-the-fulfillment-center",
+      "path": "/fnsku-label-2x1-thermal",
+      "board": "Amazon FBA Prep Labels",
+      "headline": "Will a 2 × 1 in FNSKU label scan at the fulfillment center?",
+      "sub": "FNSKU, suffocation and set labels for FBA prep",
+      "points": [
+        "Rollo, Zebra & DYMO",
+        "Vector PDF + ZPL",
+        "No signup"
+      ],
+      "visual": "fnsku",
+      "desc": "It should if it prints crisp at 100% scale with enough clear space around the bars. Amazon's guidance has described labels between 1 × 2 in and 2 × 3 in, and 2 × 1 in is a common choice. Test-scan a label before labeling a shipment. Free tool: fnsku.roohsites.com",
+      "keywords": "fnsku labels for 2x1 thermal printers, amazon fba, fba prep, fnsku labels",
+      "added": "2026-12-04"
+    },
+    {
+      "slug": "labelfit",
+      "file": "will-the-label-be-rotated-correctly",
+      "path": "/usps-label-to-4x6",
+      "board": "Online Seller Shipping",
+      "headline": "Will the label be rotated correctly?",
+      "sub": "Turn A4 shipping labels into 6x4 thermal labels",
+      "points": [
+        "Sharp vector PDF",
+        "Phone image option",
+        "Nothing uploaded"
+      ],
+      "visual": "label",
+      "desc": "LabelFit turns a landscape label 90° so it fills the portrait 4 × 6 page. You can rotate it the other way or 180° with the Rotate buttons. Free tool: labels.roohsites.com",
+      "keywords": "convert a usps.com label to 4x6, shipping label, 4x6 label, thermal printer",
+      "added": "2026-12-04"
     }
   ]
 }
