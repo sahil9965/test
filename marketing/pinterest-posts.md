@@ -1476,3 +1476,30 @@ One pin a day, in this order. Cowork reads the same list from https://tools.rooh
 - **Description:** LabelFit turns a landscape label 90° so it fills the portrait 4 × 6 page. You can rotate it the other way or 180° with the Rotate buttons. Free tool: labels.roohsites.com
 - **Alt text:** Will the label be rotated correctly?: Turn A4 shipping labels into 6x4 thermal labels. The image shows an A4 label page converted into a 6 by 4 inch thermal label, from labels.roohsites.com.
 - **Keywords:** convert a usps.com label to 4x6, shipping label, 4x6 label, thermal printer
+
+## Day 163: Can a 42-space panel have more than 42 circuits?
+
+- **Board:** Electrician Printables
+- **Image:** https://tools.roohsites.com/pins/can-a-42-space-panel-have-more-than-42-circuits.png
+- **Link:** https://panelschedule.roohsites.com/42-circuit-panel-schedule?utm_source=pinterest&utm_medium=social&utm_campaign=pins
+- **Description:** Only with tandem breakers, and only if the panel's label allows tandems in those spaces. Each tandem space holds two circuits, numbered like 13A and 13B on the schedule. Free tool: panelschedule.roohsites.com
+- **Alt text:** Can a 42-space panel have more than 42 circuits?: Panel schedules, door directories and breaker labels. The image shows a two-column breaker panel schedule with numbered circuits, from panelschedule.roohsites.com.
+- **Keywords:** 42 circuit panel schedule template, panel schedule, breaker labels, electrician
+
+## Day 164: Does Amazon still put FNSKU labels on my products for a fee?
+
+- **Board:** Amazon FBA Prep Labels
+- **Image:** https://tools.roohsites.com/pins/does-amazon-still-put-fnsku-labels-on-my-products-for-a-fee.png
+- **Link:** https://fnsku.roohsites.com/fnsku-labeling-requirements-2026?utm_source=pinterest&utm_medium=social&utm_campaign=pins
+- **Description:** Not in the US for shipments created from 1 January 2026, according to the announcement as reported by seller guides. Sellers or their prep centers now apply labels before shipping. Free tool: fnsku.roohsites.com
+- **Alt text:** Does Amazon still put FNSKU labels on my products for a fee?: FNSKU, suffocation and set labels for FBA prep. The image shows a sheet of FNSKU barcode labels with product names, from fnsku.roohsites.com.
+- **Keywords:** fnsku labeling requirements (2026), amazon fba, fba prep, fnsku labels
+
+## Day 165: Can I print Vinted labels from my phone?
+
+- **Board:** Online Seller Shipping
+- **Image:** https://tools.roohsites.com/pins/can-i-print-vinted-labels-from-my-phone.png
+- **Link:** https://labels.roohsites.com/vinted-label-thermal-printer?utm_source=pinterest&utm_medium=social&utm_campaign=pins
+- **Description:** Yes. Choose Image, then Share to printer app to send a 100 × 150 mm image straight to your Bluetooth printer's app. Free tool: labels.roohsites.com
+- **Alt text:** Can I print Vinted labels from my phone?: Turn A4 shipping labels into 6x4 thermal labels. The image shows an A4 label page converted into a 6 by 4 inch thermal label, from labels.roohsites.com.
+- **Keywords:** print a vinted label on a thermal printer, shipping label, 4x6 label, thermal printer
