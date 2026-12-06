@@ -1503,3 +1503,30 @@ One pin a day, in this order. Cowork reads the same list from https://tools.rooh
 - **Description:** Yes. Choose Image, then Share to printer app to send a 100 × 150 mm image straight to your Bluetooth printer's app. Free tool: labels.roohsites.com
 - **Alt text:** Can I print Vinted labels from my phone?: Turn A4 shipping labels into 6x4 thermal labels. The image shows an A4 label page converted into a 6 by 4 inch thermal label, from labels.roohsites.com.
 - **Keywords:** print a vinted label on a thermal printer, shipping label, 4x6 label, thermal printer
+
+## Day 166: Momentary Time Sampling Data Sheet
+
+- **Board:** ABA Data Sheets & Graphs
+- **Image:** https://tools.roohsites.com/pins/momentary-time-sampling-data-sheet.png
+- **Link:** https://abagraph.roohsites.com/momentary-time-sampling-data-sheet?utm_source=pinterest&utm_medium=social&utm_campaign=pins
+- **Description:** Momentary time sampling (MTS) records whether a behavior is happening at the moment each interval ends. Free printable data sheet with a beep timer.
+- **Alt text:** Momentary Time Sampling Data Sheet: ABA graphs and data sheets for IEP goals. The image shows a printable data sheet grid with plus and minus scores, from abagraph.roohsites.com.
+- **Keywords:** momentary time sampling data sheet, aba graph, data sheet, special education
+
+## Day 167: What paper should I print breaker labels on?
+
+- **Board:** Electrician Printables
+- **Image:** https://tools.roohsites.com/pins/what-paper-should-i-print-breaker-labels-on.png
+- **Link:** https://panelschedule.roohsites.com/breaker-box-label-template?utm_source=pinterest&utm_medium=social&utm_campaign=pins
+- **Description:** Plain paper with clear tape over it works, and full-sheet sticker paper is quicker: print, cut on the dashed lines and peel. Labels that will be handled often last longer laminated or covered with clear tape. Free tool: panelschedule.roohsites.com
+- **Alt text:** What paper should I print breaker labels on?: Panel schedules, door directories and breaker labels. The image shows numbered breaker labels with short circuit names and cut lines, from panelschedule.roohsites.com.
+- **Keywords:** breaker box label template, panel schedule, breaker labels, electrician
+
+## Day 168: Bulk FNSKU Labels from CSV or Excel
+
+- **Board:** Amazon FBA Prep Labels
+- **Image:** https://tools.roohsites.com/pins/bulk-fnsku-labels-from-csv-or-excel.png
+- **Link:** https://fnsku.roohsites.com/fnsku-labels-from-csv?utm_source=pinterest&utm_medium=social&utm_campaign=pins
+- **Description:** Print FNSKU labels in bulk from a CSV or Excel file with a quantity per SKU. Works with Seller Central inventory reports. Thermal or sheet PDF, free.
+- **Alt text:** Bulk FNSKU Labels from CSV or Excel: FNSKU, suffocation and set labels for FBA prep. The image shows a sheet of FNSKU barcode labels with product names, from fnsku.roohsites.com.
+- **Keywords:** bulk fnsku labels from a csv or excel file, amazon fba, fba prep, fnsku labels

@@ -2385,6 +2385,57 @@
       "desc": "Yes. Choose Image, then Share to printer app to send a 100 × 150 mm image straight to your Bluetooth printer's app. Free tool: labels.roohsites.com",
       "keywords": "print a vinted label on a thermal printer, shipping label, 4x6 label, thermal printer",
       "added": "2026-12-05"
+    },
+    {
+      "slug": "goaltally",
+      "file": "momentary-time-sampling-data-sheet",
+      "path": "/momentary-time-sampling-data-sheet",
+      "board": "ABA Data Sheets & Graphs",
+      "headline": "Momentary Time Sampling Data Sheet",
+      "sub": "ABA graphs and data sheets for IEP goals",
+      "points": [
+        "Nothing uploaded",
+        "Works offline",
+        "No signup"
+      ],
+      "visual": "grid",
+      "desc": "Momentary time sampling (MTS) records whether a behavior is happening at the moment each interval ends. Free printable data sheet with a beep timer.",
+      "keywords": "momentary time sampling data sheet, aba graph, data sheet, special education",
+      "added": "2026-12-06"
+    },
+    {
+      "slug": "paneldex",
+      "file": "what-paper-should-i-print-breaker-labels-on",
+      "path": "/breaker-box-label-template",
+      "board": "Electrician Printables",
+      "headline": "What paper should I print breaker labels on?",
+      "sub": "Panel schedules, door directories and breaker labels",
+      "points": [
+        "Excel with live formulas",
+        "PDF, door directory & labels",
+        "Split-phase & 3-phase"
+      ],
+      "visual": "strips",
+      "desc": "Plain paper with clear tape over it works, and full-sheet sticker paper is quicker: print, cut on the dashed lines and peel. Labels that will be handled often last longer laminated or covered with clear tape. Free tool: panelschedule.roohsites.com",
+      "keywords": "breaker box label template, panel schedule, breaker labels, electrician",
+      "added": "2026-12-06"
+    },
+    {
+      "slug": "preplabel",
+      "file": "bulk-fnsku-labels-from-csv-or-excel",
+      "path": "/fnsku-labels-from-csv",
+      "board": "Amazon FBA Prep Labels",
+      "headline": "Bulk FNSKU Labels from CSV or Excel",
+      "sub": "FNSKU, suffocation and set labels for FBA prep",
+      "points": [
+        "Rollo, Zebra & DYMO",
+        "Vector PDF + ZPL",
+        "No signup"
+      ],
+      "visual": "fnsku",
+      "desc": "Print FNSKU labels in bulk from a CSV or Excel file with a quantity per SKU. Works with Seller Central inventory reports. Thermal or sheet PDF, free.",
+      "keywords": "bulk fnsku labels from a csv or excel file, amazon fba, fba prep, fnsku labels",
+      "added": "2026-12-06"
     }
   ]
 }
