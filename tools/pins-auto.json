@@ -2436,6 +2436,57 @@
       "desc": "Print FNSKU labels in bulk from a CSV or Excel file with a quantity per SKU. Works with Seller Central inventory reports. Thermal or sheet PDF, free.",
       "keywords": "bulk fnsku labels from a csv or excel file, amazon fba, fba prep, fnsku labels",
       "added": "2026-12-06"
+    },
+    {
+      "slug": "labelfit",
+      "file": "which-printers-does-it-work-with",
+      "path": "/",
+      "board": "Online Seller Shipping",
+      "headline": "Which printers does it work with?",
+      "sub": "Turn A4 shipping labels into 6x4 thermal labels",
+      "points": [
+        "Sharp vector PDF",
+        "Phone image option",
+        "Nothing uploaded"
+      ],
+      "visual": "label",
+      "desc": "Any printer that takes 4 × 6 in or 100 × 150 mm labels: desktop thermal label printers such as Rollo, Munbyn, Zebra or iDPRT models, Bluetooth label printers that print from a phone app, and ordinary printers with half-sheet label paper (use the 2-per-sheet sizes). Free tool: labels.roohsites.com",
+      "keywords": "a4 to 6x4 label converter, shipping label, 4x6 label, thermal printer",
+      "added": "2026-12-07"
+    },
+    {
+      "slug": "paneldex",
+      "file": "how-big-is-the-text",
+      "path": "/circuit-breaker-directory-printable",
+      "board": "Electrician Printables",
+      "headline": "How big is the text?",
+      "sub": "Panel schedules, door directories and breaker labels",
+      "points": [
+        "Excel with live formulas",
+        "PDF, door directory & labels",
+        "Split-phase & 3-phase"
+      ],
+      "visual": "panel",
+      "desc": "The text scales to the page and the number of spaces: fewer spaces or a bigger page means larger text. Each row gets an equal share of the height, and long descriptions wrap onto two lines before they shrink. Free tool: panelschedule.roohsites.com",
+      "keywords": "circuit breaker directory printable, panel schedule, breaker labels, electrician",
+      "added": "2026-12-07"
+    },
+    {
+      "slug": "preplabel",
+      "file": "convert-fnsku-label-pdf-to-thermal-2x1-dymo",
+      "path": "/fnsku-pdf-to-thermal",
+      "board": "Amazon FBA Prep Labels",
+      "headline": "Convert FNSKU Label PDF to Thermal (2x1, DYMO)",
+      "sub": "FNSKU, suffocation and set labels for FBA prep",
+      "points": [
+        "Rollo, Zebra & DYMO",
+        "Vector PDF + ZPL",
+        "No signup"
+      ],
+      "visual": "fnsku",
+      "desc": "Turn a Seller Central FNSKU label sheet PDF into 2x1 in or DYMO 30334 thermal labels, one per page. Barcodes stay vector. Free, and the PDF is never uploaded.",
+      "keywords": "convert an fnsku label pdf to thermal labels, amazon fba, fba prep, fnsku labels",
+      "added": "2026-12-07"
     }
   ]
 }

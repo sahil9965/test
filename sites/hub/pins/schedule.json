@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "boards": {
     "Raffle & Event Tickets": "Free printable raffle, 50/50, drink and meal tickets with numbered stubs for fundraisers, PTOs, schools and events.",
     "Teacher Planning & A/B Day Calendars": "Free A/B day and rotating-schedule calendars, dated lesson planners and printables for teachers.",
@@ -1696,6 +1696,36 @@
       "link": "https://fnsku.roohsites.com/fnsku-labels-from-csv?utm_source=pinterest&utm_medium=social&utm_campaign=pins",
       "alt": "Bulk FNSKU Labels from CSV or Excel: FNSKU, suffocation and set labels for FBA prep. The image shows a sheet of FNSKU barcode labels with product names, from fnsku.roohsites.com.",
       "keywords": "bulk fnsku labels from a csv or excel file, amazon fba, fba prep, fnsku labels"
+    },
+    {
+      "day": 169,
+      "title": "Which printers does it work with?",
+      "description": "Any printer that takes 4 × 6 in or 100 × 150 mm labels: desktop thermal label printers such as Rollo, Munbyn, Zebra or iDPRT models, Bluetooth label printers that print from a phone app, and ordinary printers with half-sheet label paper (use the 2-per-sheet sizes). Free tool: labels.roohsites.com",
+      "board": "Online Seller Shipping",
+      "image": "https://tools.roohsites.com/pins/which-printers-does-it-work-with.png",
+      "link": "https://labels.roohsites.com/?utm_source=pinterest&utm_medium=social&utm_campaign=pins",
+      "alt": "Which printers does it work with?: Turn A4 shipping labels into 6x4 thermal labels. The image shows an A4 label page converted into a 6 by 4 inch thermal label, from labels.roohsites.com.",
+      "keywords": "a4 to 6x4 label converter, shipping label, 4x6 label, thermal printer"
+    },
+    {
+      "day": 170,
+      "title": "How big is the text?",
+      "description": "The text scales to the page and the number of spaces: fewer spaces or a bigger page means larger text. Each row gets an equal share of the height, and long descriptions wrap onto two lines before they shrink. Free tool: panelschedule.roohsites.com",
+      "board": "Electrician Printables",
+      "image": "https://tools.roohsites.com/pins/how-big-is-the-text.png",
+      "link": "https://panelschedule.roohsites.com/circuit-breaker-directory-printable?utm_source=pinterest&utm_medium=social&utm_campaign=pins",
+      "alt": "How big is the text?: Panel schedules, door directories and breaker labels. The image shows a two-column breaker panel schedule with numbered circuits, from panelschedule.roohsites.com.",
+      "keywords": "circuit breaker directory printable, panel schedule, breaker labels, electrician"
+    },
+    {
+      "day": 171,
+      "title": "Convert FNSKU Label PDF to Thermal (2x1, DYMO)",
+      "description": "Turn a Seller Central FNSKU label sheet PDF into 2x1 in or DYMO 30334 thermal labels, one per page. Barcodes stay vector. Free, and the PDF is never uploaded.",
+      "board": "Amazon FBA Prep Labels",
+      "image": "https://tools.roohsites.com/pins/convert-fnsku-label-pdf-to-thermal-2x1-dymo.png",
+      "link": "https://fnsku.roohsites.com/fnsku-pdf-to-thermal?utm_source=pinterest&utm_medium=social&utm_campaign=pins",
+      "alt": "Convert FNSKU Label PDF to Thermal (2x1, DYMO): FNSKU, suffocation and set labels for FBA prep. The image shows a sheet of FNSKU barcode labels with product names, from fnsku.roohsites.com.",
+      "keywords": "convert an fnsku label pdf to thermal labels, amazon fba, fba prep, fnsku labels"
     }
   ]
 }
