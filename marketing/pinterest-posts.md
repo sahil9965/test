@@ -1557,3 +1557,30 @@ One pin a day, in this order. Cowork reads the same list from https://tools.rooh
 - **Description:** Turn a Seller Central FNSKU label sheet PDF into 2x1 in or DYMO 30334 thermal labels, one per page. Barcodes stay vector. Free, and the PDF is never uploaded.
 - **Alt text:** Convert FNSKU Label PDF to Thermal (2x1, DYMO): FNSKU, suffocation and set labels for FBA prep. The image shows a sheet of FNSKU barcode labels with product names, from fnsku.roohsites.com.
 - **Keywords:** convert an fnsku label pdf to thermal labels, amazon fba, fba prep, fnsku labels
+
+## Day 172: Will the stub and the ticket always have the same number?
+
+- **Board:** Raffle & Event Tickets
+- **Image:** https://tools.roohsites.com/pins/will-the-stub-and-the-ticket-always-have-the-same-number.png
+- **Link:** https://raffle.roohsites.com/?utm_source=pinterest&utm_medium=social&utm_campaign=pins
+- **Description:** Yes. Both halves of each ticket are drawn from the same number in one pass, so a stub can never get out of step with its ticket the way it can when you copy and paste numbers by hand. Free tool: raffle.roohsites.com
+- **Alt text:** Will the stub and the ticket always have the same number?: Printable numbered raffle tickets with stubs. The image shows a sheet of numbered raffle tickets with matching stubs, from raffle.roohsites.com.
+- **Keywords:** printable raffle tickets with numbers, raffle tickets, fundraiser, printable tickets
+
+## Day 173: Does it work with Mercari or other letter-size labels?
+
+- **Board:** Online Seller Shipping
+- **Image:** https://tools.roohsites.com/pins/does-it-work-with-mercari-or-other-letter-size-labels.png
+- **Link:** https://labels.roohsites.com/usps-label-to-4x6?utm_source=pinterest&utm_medium=social&utm_campaign=pins
+- **Description:** Yes. Use the Mercari letter preset, or Auto-detect for any other 8.5 × 11 in label PDF. Free tool: labels.roohsites.com
+- **Alt text:** Does it work with Mercari or other letter-size labels?: Turn A4 shipping labels into 6x4 thermal labels. The image shows an A4 label page converted into a 6 by 4 inch thermal label, from labels.roohsites.com.
+- **Keywords:** convert a usps.com label to 4x6, shipping label, 4x6 label, thermal printer
+
+## Day 174: Where do I get the VA for each circuit?
+
+- **Board:** Electrician Printables
+- **Image:** https://tools.roohsites.com/pins/where-do-i-get-the-va-for-each-circuit.png
+- **Link:** https://panelschedule.roohsites.com/panel-load-balancing-calculator?utm_source=pinterest&utm_medium=social&utm_campaign=pins
+- **Description:** From the equipment: appliance nameplates list watts or amps. Watts are close to VA for heating loads; for others, volts × amps gives VA. Enter the whole load for a 240 V appliance and PanelDex splits it across the two poles. Free tool: panelschedule.roohsites.com
+- **Alt text:** Where do I get the VA for each circuit?: From the equipment: appliance nameplates list watts or amps. The image shows a two-column breaker panel schedule with numbered circuits, from panelschedule.roohsites.com.
+- **Keywords:** panel load balancing calculator, panel schedule, breaker labels, electrician

@@ -2487,6 +2487,57 @@
       "desc": "Turn a Seller Central FNSKU label sheet PDF into 2x1 in or DYMO 30334 thermal labels, one per page. Barcodes stay vector. Free, and the PDF is never uploaded.",
       "keywords": "convert an fnsku label pdf to thermal labels, amazon fba, fba prep, fnsku labels",
       "added": "2026-12-07"
+    },
+    {
+      "slug": "ticketrun",
+      "file": "will-the-stub-and-the-ticket-always-have-the-same-number",
+      "path": "/",
+      "board": "Raffle & Event Tickets",
+      "headline": "Will the stub and the ticket always have the same number?",
+      "sub": "Printable numbered raffle tickets with stubs",
+      "points": [
+        "Up to 20,000 tickets",
+        "Matching stubs",
+        "Letter & A4"
+      ],
+      "visual": "tickets",
+      "desc": "Yes. Both halves of each ticket are drawn from the same number in one pass, so a stub can never get out of step with its ticket the way it can when you copy and paste numbers by hand. Free tool: raffle.roohsites.com",
+      "keywords": "printable raffle tickets with numbers, raffle tickets, fundraiser, printable tickets",
+      "added": "2026-12-08"
+    },
+    {
+      "slug": "labelfit",
+      "file": "does-it-work-with-mercari-or-other-letter-size-labels",
+      "path": "/usps-label-to-4x6",
+      "board": "Online Seller Shipping",
+      "headline": "Does it work with Mercari or other letter-size labels?",
+      "sub": "Turn A4 shipping labels into 6x4 thermal labels",
+      "points": [
+        "Sharp vector PDF",
+        "Phone image option",
+        "Nothing uploaded"
+      ],
+      "visual": "label",
+      "desc": "Yes. Use the Mercari letter preset, or Auto-detect for any other 8.5 × 11 in label PDF. Free tool: labels.roohsites.com",
+      "keywords": "convert a usps.com label to 4x6, shipping label, 4x6 label, thermal printer",
+      "added": "2026-12-08"
+    },
+    {
+      "slug": "paneldex",
+      "file": "where-do-i-get-the-va-for-each-circuit",
+      "path": "/panel-load-balancing-calculator",
+      "board": "Electrician Printables",
+      "headline": "Where do I get the VA for each circuit?",
+      "sub": "From the equipment: appliance nameplates list watts or amps",
+      "points": [
+        "Excel with live formulas",
+        "PDF, door directory & labels",
+        "Split-phase & 3-phase"
+      ],
+      "visual": "panel",
+      "desc": "From the equipment: appliance nameplates list watts or amps. Watts are close to VA for heating loads; for others, volts × amps gives VA. Enter the whole load for a 240 V appliance and PanelDex splits it across the two poles. Free tool: panelschedule.roohsites.com",
+      "keywords": "panel load balancing calculator, panel schedule, breaker labels, electrician",
+      "added": "2026-12-08"
     }
   ]
 }
