@@ -1584,3 +1584,30 @@ One pin a day, in this order. Cowork reads the same list from https://tools.rooh
 - **Description:** From the equipment: appliance nameplates list watts or amps. Watts are close to VA for heating loads; for others, volts × amps gives VA. Enter the whole load for a 240 V appliance and PanelDex splits it across the two poles. Free tool: panelschedule.roohsites.com
 - **Alt text:** Where do I get the VA for each circuit?: From the equipment: appliance nameplates list watts or amps. The image shows a two-column breaker panel schedule with numbered circuits, from panelschedule.roohsites.com.
 - **Keywords:** panel load balancing calculator, panel schedule, breaker labels, electrician
+
+## Day 175: Which Zebra printers accept this ZPL?
+
+- **Board:** Amazon FBA Prep Labels
+- **Image:** https://tools.roohsites.com/pins/which-zebra-printers-accept-this-zpl.png
+- **Link:** https://fnsku.roohsites.com/fnsku-zpl-zebra?utm_source=pinterest&utm_medium=social&utm_campaign=pins
+- **Description:** Zebra desktop and industrial printers that use ZPL II, such as the GK, GX, ZD and ZT series. Printers from other brands may emulate ZPL; check your manual, or use the PDF instead. Free tool: fnsku.roohsites.com
+- **Alt text:** Which Zebra printers accept this ZPL?: FNSKU, suffocation and set labels for FBA prep. The image shows a sheet of FNSKU barcode labels with product names, from fnsku.roohsites.com.
+- **Keywords:** fnsku label zpl for zebra printers, amazon fba, fba prep, fnsku labels
+
+## Day 176: Why is the schedule landscape?
+
+- **Board:** Electrician Printables
+- **Image:** https://tools.roohsites.com/pins/why-is-the-schedule-landscape.png
+- **Link:** https://panelschedule.roohsites.com/panel-schedule-template-pdf?utm_source=pinterest&utm_medium=social&utm_campaign=pins
+- **Description:** A panel has two columns of circuits, and each side needs room for a description, room, wire size, protection, breaker and load. Landscape gives both sides enough width to stay readable at normal print sizes. Free tool: panelschedule.roohsites.com
+- **Alt text:** Why is the schedule landscape?: Panel schedules, door directories and breaker labels. The image shows a two-column breaker panel schedule with numbered circuits, from panelschedule.roohsites.com.
+- **Keywords:** panel schedule template pdf, panel schedule, breaker labels, electrician
+
+## Day 177: Partial Interval Recording Data Sheet
+
+- **Board:** ABA Data Sheets & Graphs
+- **Image:** https://tools.roohsites.com/pins/partial-interval-recording-data-sheet.png
+- **Link:** https://abagraph.roohsites.com/partial-interval-recording-data-sheet?utm_source=pinterest&utm_medium=social&utm_campaign=pins
+- **Description:** Free partial interval recording data sheet: set interval length and observation time, mark intervals where the behavior occurred and get % of intervals. PDF.
+- **Alt text:** Partial Interval Recording Data Sheet: ABA graphs and data sheets for IEP goals. The image shows a printable data sheet grid with plus and minus scores, from abagraph.roohsites.com.
+- **Keywords:** partial interval recording data sheet, aba graph, data sheet, special education

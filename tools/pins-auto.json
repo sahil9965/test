@@ -2538,6 +2538,57 @@
       "desc": "From the equipment: appliance nameplates list watts or amps. Watts are close to VA for heating loads; for others, volts × amps gives VA. Enter the whole load for a 240 V appliance and PanelDex splits it across the two poles. Free tool: panelschedule.roohsites.com",
       "keywords": "panel load balancing calculator, panel schedule, breaker labels, electrician",
       "added": "2026-12-08"
+    },
+    {
+      "slug": "preplabel",
+      "file": "which-zebra-printers-accept-this-zpl",
+      "path": "/fnsku-zpl-zebra",
+      "board": "Amazon FBA Prep Labels",
+      "headline": "Which Zebra printers accept this ZPL?",
+      "sub": "FNSKU, suffocation and set labels for FBA prep",
+      "points": [
+        "Rollo, Zebra & DYMO",
+        "Vector PDF + ZPL",
+        "No signup"
+      ],
+      "visual": "fnsku",
+      "desc": "Zebra desktop and industrial printers that use ZPL II, such as the GK, GX, ZD and ZT series. Printers from other brands may emulate ZPL; check your manual, or use the PDF instead. Free tool: fnsku.roohsites.com",
+      "keywords": "fnsku label zpl for zebra printers, amazon fba, fba prep, fnsku labels",
+      "added": "2026-12-09"
+    },
+    {
+      "slug": "paneldex",
+      "file": "why-is-the-schedule-landscape",
+      "path": "/panel-schedule-template-pdf",
+      "board": "Electrician Printables",
+      "headline": "Why is the schedule landscape?",
+      "sub": "Panel schedules, door directories and breaker labels",
+      "points": [
+        "Excel with live formulas",
+        "PDF, door directory & labels",
+        "Split-phase & 3-phase"
+      ],
+      "visual": "panel",
+      "desc": "A panel has two columns of circuits, and each side needs room for a description, room, wire size, protection, breaker and load. Landscape gives both sides enough width to stay readable at normal print sizes. Free tool: panelschedule.roohsites.com",
+      "keywords": "panel schedule template pdf, panel schedule, breaker labels, electrician",
+      "added": "2026-12-09"
+    },
+    {
+      "slug": "goaltally",
+      "file": "partial-interval-recording-data-sheet",
+      "path": "/partial-interval-recording-data-sheet",
+      "board": "ABA Data Sheets & Graphs",
+      "headline": "Partial Interval Recording Data Sheet",
+      "sub": "ABA graphs and data sheets for IEP goals",
+      "points": [
+        "Nothing uploaded",
+        "Works offline",
+        "No signup"
+      ],
+      "visual": "grid",
+      "desc": "Free partial interval recording data sheet: set interval length and observation time, mark intervals where the behavior occurred and get % of intervals. PDF.",
+      "keywords": "partial interval recording data sheet, aba graph, data sheet, special education",
+      "added": "2026-12-09"
     }
   ]
 }

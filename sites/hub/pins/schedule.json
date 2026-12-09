@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "boards": {
     "Raffle & Event Tickets": "Free printable raffle, 50/50, drink and meal tickets with numbered stubs for fundraisers, PTOs, schools and events.",
     "Teacher Planning & A/B Day Calendars": "Free A/B day and rotating-schedule calendars, dated lesson planners and printables for teachers.",
@@ -1756,6 +1756,36 @@
       "link": "https://panelschedule.roohsites.com/panel-load-balancing-calculator?utm_source=pinterest&utm_medium=social&utm_campaign=pins",
       "alt": "Where do I get the VA for each circuit?: From the equipment: appliance nameplates list watts or amps. The image shows a two-column breaker panel schedule with numbered circuits, from panelschedule.roohsites.com.",
       "keywords": "panel load balancing calculator, panel schedule, breaker labels, electrician"
+    },
+    {
+      "day": 175,
+      "title": "Which Zebra printers accept this ZPL?",
+      "description": "Zebra desktop and industrial printers that use ZPL II, such as the GK, GX, ZD and ZT series. Printers from other brands may emulate ZPL; check your manual, or use the PDF instead. Free tool: fnsku.roohsites.com",
+      "board": "Amazon FBA Prep Labels",
+      "image": "https://tools.roohsites.com/pins/which-zebra-printers-accept-this-zpl.png",
+      "link": "https://fnsku.roohsites.com/fnsku-zpl-zebra?utm_source=pinterest&utm_medium=social&utm_campaign=pins",
+      "alt": "Which Zebra printers accept this ZPL?: FNSKU, suffocation and set labels for FBA prep. The image shows a sheet of FNSKU barcode labels with product names, from fnsku.roohsites.com.",
+      "keywords": "fnsku label zpl for zebra printers, amazon fba, fba prep, fnsku labels"
+    },
+    {
+      "day": 176,
+      "title": "Why is the schedule landscape?",
+      "description": "A panel has two columns of circuits, and each side needs room for a description, room, wire size, protection, breaker and load. Landscape gives both sides enough width to stay readable at normal print sizes. Free tool: panelschedule.roohsites.com",
+      "board": "Electrician Printables",
+      "image": "https://tools.roohsites.com/pins/why-is-the-schedule-landscape.png",
+      "link": "https://panelschedule.roohsites.com/panel-schedule-template-pdf?utm_source=pinterest&utm_medium=social&utm_campaign=pins",
+      "alt": "Why is the schedule landscape?: Panel schedules, door directories and breaker labels. The image shows a two-column breaker panel schedule with numbered circuits, from panelschedule.roohsites.com.",
+      "keywords": "panel schedule template pdf, panel schedule, breaker labels, electrician"
+    },
+    {
+      "day": 177,
+      "title": "Partial Interval Recording Data Sheet",
+      "description": "Free partial interval recording data sheet: set interval length and observation time, mark intervals where the behavior occurred and get % of intervals. PDF.",
+      "board": "ABA Data Sheets & Graphs",
+      "image": "https://tools.roohsites.com/pins/partial-interval-recording-data-sheet.png",
+      "link": "https://abagraph.roohsites.com/partial-interval-recording-data-sheet?utm_source=pinterest&utm_medium=social&utm_campaign=pins",
+      "alt": "Partial Interval Recording Data Sheet: ABA graphs and data sheets for IEP goals. The image shows a printable data sheet grid with plus and minus scores, from abagraph.roohsites.com.",
+      "keywords": "partial interval recording data sheet, aba graph, data sheet, special education"
     }
   ]
 }
