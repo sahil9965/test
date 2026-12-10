@@ -1611,3 +1611,30 @@ One pin a day, in this order. Cowork reads the same list from https://tools.rooh
 - **Description:** Free partial interval recording data sheet: set interval length and observation time, mark intervals where the behavior occurred and get % of intervals. PDF.
 - **Alt text:** Partial Interval Recording Data Sheet: ABA graphs and data sheets for IEP goals. The image shows a printable data sheet grid with plus and minus scores, from abagraph.roohsites.com.
 - **Keywords:** partial interval recording data sheet, aba graph, data sheet, special education
+
+## Day 178: Sold as Set
+
+- **Board:** Amazon FBA Prep Labels
+- **Image:** https://tools.roohsites.com/pins/sold-as-set.png
+- **Link:** https://fnsku.roohsites.com/sold-as-set-label?utm_source=pinterest&utm_medium=social&utm_campaign=pins
+- **Description:** Print “Sold as set / Do not separate” and “This is a set” labels for FBA bundles on thermal rolls or Avery-size sheets. Big bold text, free PDF, no signup.
+- **Alt text:** Sold as Set: FNSKU, suffocation and set labels for FBA prep. The image shows a one-page document preview, from fnsku.roohsites.com.
+- **Keywords:** sold as set / do not separate labels, amazon fba, fba prep, fnsku labels
+
+## Day 179: How do I enter a tandem breaker?
+
+- **Board:** Electrician Printables
+- **Image:** https://tools.roohsites.com/pins/how-do-i-enter-a-tandem-breaker.png
+- **Link:** https://panelschedule.roohsites.com/?utm_source=pinterest&utm_medium=social&utm_campaign=pins
+- **Description:** Select the space and choose Tandem / twin. The space gets two circuits labelled with the space number plus A and B, such as 13A and 13B, each with its own description, amps and load. Tandems only belong in panels whose label allows them, and only in the spaces it allows. Free tool: panelschedule.roohsites.com
+- **Alt text:** How do I enter a tandem breaker?: Select the space and choose Tandem / twin. The image shows a two-column breaker panel schedule with numbered circuits, from panelschedule.roohsites.com.
+- **Keywords:** electrical panel schedule template (excel & pdf), panel schedule, breaker labels, electrician
+
+## Day 180: Printable 50/50 Raffle Tickets
+
+- **Board:** Raffle & Event Tickets
+- **Image:** https://tools.roohsites.com/pins/printable-50-50-raffle-tickets.png
+- **Link:** https://raffle.roohsites.com/50-50-raffle-tickets?utm_source=pinterest&utm_medium=social&utm_campaign=pins
+- **Description:** Printable 50/50 raffle tickets with numbered stubs for games, galas and fundraisers. Print your price deals on Letter or A4, then pick a winner fairly.
+- **Alt text:** Printable 50/50 Raffle Tickets: Printable numbered raffle tickets with stubs. The image shows a sheet of numbered raffle tickets with matching stubs, from raffle.roohsites.com.
+- **Keywords:** printable 50/50 raffle tickets, raffle tickets, fundraiser, printable tickets

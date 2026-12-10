@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "boards": {
     "Raffle & Event Tickets": "Free printable raffle, 50/50, drink and meal tickets with numbered stubs for fundraisers, PTOs, schools and events.",
     "Teacher Planning & A/B Day Calendars": "Free A/B day and rotating-schedule calendars, dated lesson planners and printables for teachers.",
@@ -1786,6 +1786,36 @@
       "link": "https://abagraph.roohsites.com/partial-interval-recording-data-sheet?utm_source=pinterest&utm_medium=social&utm_campaign=pins",
       "alt": "Partial Interval Recording Data Sheet: ABA graphs and data sheets for IEP goals. The image shows a printable data sheet grid with plus and minus scores, from abagraph.roohsites.com.",
       "keywords": "partial interval recording data sheet, aba graph, data sheet, special education"
+    },
+    {
+      "day": 178,
+      "title": "Sold as Set",
+      "description": "Print “Sold as set / Do not separate” and “This is a set” labels for FBA bundles on thermal rolls or Avery-size sheets. Big bold text, free PDF, no signup.",
+      "board": "Amazon FBA Prep Labels",
+      "image": "https://tools.roohsites.com/pins/sold-as-set.png",
+      "link": "https://fnsku.roohsites.com/sold-as-set-label?utm_source=pinterest&utm_medium=social&utm_campaign=pins",
+      "alt": "Sold as Set: FNSKU, suffocation and set labels for FBA prep. The image shows a one-page document preview, from fnsku.roohsites.com.",
+      "keywords": "sold as set / do not separate labels, amazon fba, fba prep, fnsku labels"
+    },
+    {
+      "day": 179,
+      "title": "How do I enter a tandem breaker?",
+      "description": "Select the space and choose Tandem / twin. The space gets two circuits labelled with the space number plus A and B, such as 13A and 13B, each with its own description, amps and load. Tandems only belong in panels whose label allows them, and only in the spaces it allows. Free tool: panelschedule.roohsites.com",
+      "board": "Electrician Printables",
+      "image": "https://tools.roohsites.com/pins/how-do-i-enter-a-tandem-breaker.png",
+      "link": "https://panelschedule.roohsites.com/?utm_source=pinterest&utm_medium=social&utm_campaign=pins",
+      "alt": "How do I enter a tandem breaker?: Select the space and choose Tandem / twin. The image shows a two-column breaker panel schedule with numbered circuits, from panelschedule.roohsites.com.",
+      "keywords": "electrical panel schedule template (excel & pdf), panel schedule, breaker labels, electrician"
+    },
+    {
+      "day": 180,
+      "title": "Printable 50/50 Raffle Tickets",
+      "description": "Printable 50/50 raffle tickets with numbered stubs for games, galas and fundraisers. Print your price deals on Letter or A4, then pick a winner fairly.",
+      "board": "Raffle & Event Tickets",
+      "image": "https://tools.roohsites.com/pins/printable-50-50-raffle-tickets.png",
+      "link": "https://raffle.roohsites.com/50-50-raffle-tickets?utm_source=pinterest&utm_medium=social&utm_campaign=pins",
+      "alt": "Printable 50/50 Raffle Tickets: Printable numbered raffle tickets with stubs. The image shows a sheet of numbered raffle tickets with matching stubs, from raffle.roohsites.com.",
+      "keywords": "printable 50/50 raffle tickets, raffle tickets, fundraiser, printable tickets"
     }
   ]
 }

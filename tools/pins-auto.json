@@ -2589,6 +2589,57 @@
       "desc": "Free partial interval recording data sheet: set interval length and observation time, mark intervals where the behavior occurred and get % of intervals. PDF.",
       "keywords": "partial interval recording data sheet, aba graph, data sheet, special education",
       "added": "2026-12-09"
+    },
+    {
+      "slug": "preplabel",
+      "file": "sold-as-set",
+      "path": "/sold-as-set-label",
+      "board": "Amazon FBA Prep Labels",
+      "headline": "Sold as Set",
+      "sub": "FNSKU, suffocation and set labels for FBA prep",
+      "points": [
+        "Rollo, Zebra & DYMO",
+        "Vector PDF + ZPL",
+        "No signup"
+      ],
+      "visual": "document",
+      "desc": "Print “Sold as set / Do not separate” and “This is a set” labels for FBA bundles on thermal rolls or Avery-size sheets. Big bold text, free PDF, no signup.",
+      "keywords": "sold as set / do not separate labels, amazon fba, fba prep, fnsku labels",
+      "added": "2026-12-10"
+    },
+    {
+      "slug": "paneldex",
+      "file": "how-do-i-enter-a-tandem-breaker",
+      "path": "/",
+      "board": "Electrician Printables",
+      "headline": "How do I enter a tandem breaker?",
+      "sub": "Select the space and choose Tandem / twin",
+      "points": [
+        "Excel with live formulas",
+        "PDF, door directory & labels",
+        "Split-phase & 3-phase"
+      ],
+      "visual": "panel",
+      "desc": "Select the space and choose Tandem / twin. The space gets two circuits labelled with the space number plus A and B, such as 13A and 13B, each with its own description, amps and load. Tandems only belong in panels whose label allows them, and only in the spaces it allows. Free tool: panelschedule.roohsites.com",
+      "keywords": "electrical panel schedule template (excel & pdf), panel schedule, breaker labels, electrician",
+      "added": "2026-12-10"
+    },
+    {
+      "slug": "ticketrun",
+      "file": "printable-50-50-raffle-tickets",
+      "path": "/50-50-raffle-tickets",
+      "board": "Raffle & Event Tickets",
+      "headline": "Printable 50/50 Raffle Tickets",
+      "sub": "Printable numbered raffle tickets with stubs",
+      "points": [
+        "Up to 20,000 tickets",
+        "Matching stubs",
+        "Letter & A4"
+      ],
+      "visual": "tickets",
+      "desc": "Printable 50/50 raffle tickets with numbered stubs for games, galas and fundraisers. Print your price deals on Letter or A4, then pick a winner fairly.",
+      "keywords": "printable 50/50 raffle tickets, raffle tickets, fundraiser, printable tickets",
+      "added": "2026-12-10"
     }
   ]
 }
