@@ -2640,6 +2640,57 @@
       "desc": "Printable 50/50 raffle tickets with numbered stubs for games, galas and fundraisers. Print your price deals on Letter or A4, then pick a winner fairly.",
       "keywords": "printable 50/50 raffle tickets, raffle tickets, fundraiser, printable tickets",
       "added": "2026-12-10"
+    },
+    {
+      "slug": "preplabel",
+      "file": "suffocation-warning-labels",
+      "path": "/suffocation-warning-label",
+      "board": "Amazon FBA Prep Labels",
+      "headline": "Suffocation Warning Labels",
+      "sub": "FNSKU, suffocation and set labels for FBA prep",
+      "points": [
+        "Rollo, Zebra & DYMO",
+        "Vector PDF + ZPL",
+        "No signup"
+      ],
+      "visual": "document",
+      "desc": "Printable suffocation warning labels with the font size picked from your poly bag size. English, French, German, Spanish, Italian and Dutch. Free PDF.",
+      "keywords": "printable suffocation warning labels, amazon fba, fba prep, fnsku labels",
+      "added": "2026-12-11"
+    },
+    {
+      "slug": "paneldex",
+      "file": "how-are-amps-per-phase-estimated",
+      "path": "/3-phase-panel-schedule-template",
+      "board": "Electrician Printables",
+      "headline": "How are amps per phase estimated?",
+      "sub": "Panel schedules, door directories and breaker labels",
+      "points": [
+        "Excel with live formulas",
+        "PDF, door directory & labels",
+        "Split-phase & 3-phase"
+      ],
+      "visual": "panel",
+      "desc": "Phase VA divided by 120 V on a 120/208 V panel, or by 277 V on a 277/480 V panel. A 2-pole load on these panels is connected between two phases and draws somewhat more current than this even-split estimate shows. Free tool: panelschedule.roohsites.com",
+      "keywords": "3 phase panel schedule template, panel schedule, breaker labels, electrician",
+      "added": "2026-12-11"
+    },
+    {
+      "slug": "goaltally",
+      "file": "phase-change-line-graph-maker",
+      "path": "/phase-change-line-graph",
+      "board": "ABA Data Sheets & Graphs",
+      "headline": "Phase Change Line Graph Maker",
+      "sub": "ABA graphs and data sheets for IEP goals",
+      "points": [
+        "Nothing uploaded",
+        "Works offline",
+        "No signup"
+      ],
+      "visual": "graph",
+      "desc": "Make a phase change line graph for ABA: dashed condition lines, broken data paths and labels for AB, ABAB and changing-criterion designs. Free PNG or PDF.",
+      "keywords": "phase change line graph maker, aba graph, data sheet, special education",
+      "added": "2026-12-11"
     }
   ]
 }

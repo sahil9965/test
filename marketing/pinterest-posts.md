@@ -1638,3 +1638,30 @@ One pin a day, in this order. Cowork reads the same list from https://tools.rooh
 - **Description:** Printable 50/50 raffle tickets with numbered stubs for games, galas and fundraisers. Print your price deals on Letter or A4, then pick a winner fairly.
 - **Alt text:** Printable 50/50 Raffle Tickets: Printable numbered raffle tickets with stubs. The image shows a sheet of numbered raffle tickets with matching stubs, from raffle.roohsites.com.
 - **Keywords:** printable 50/50 raffle tickets, raffle tickets, fundraiser, printable tickets
+
+## Day 181: Suffocation Warning Labels
+
+- **Board:** Amazon FBA Prep Labels
+- **Image:** https://tools.roohsites.com/pins/suffocation-warning-labels.png
+- **Link:** https://fnsku.roohsites.com/suffocation-warning-label?utm_source=pinterest&utm_medium=social&utm_campaign=pins
+- **Description:** Printable suffocation warning labels with the font size picked from your poly bag size. English, French, German, Spanish, Italian and Dutch. Free PDF.
+- **Alt text:** Suffocation Warning Labels: FNSKU, suffocation and set labels for FBA prep. The image shows a one-page document preview, from fnsku.roohsites.com.
+- **Keywords:** printable suffocation warning labels, amazon fba, fba prep, fnsku labels
+
+## Day 182: How are amps per phase estimated?
+
+- **Board:** Electrician Printables
+- **Image:** https://tools.roohsites.com/pins/how-are-amps-per-phase-estimated.png
+- **Link:** https://panelschedule.roohsites.com/3-phase-panel-schedule-template?utm_source=pinterest&utm_medium=social&utm_campaign=pins
+- **Description:** Phase VA divided by 120 V on a 120/208 V panel, or by 277 V on a 277/480 V panel. A 2-pole load on these panels is connected between two phases and draws somewhat more current than this even-split estimate shows. Free tool: panelschedule.roohsites.com
+- **Alt text:** How are amps per phase estimated?: Panel schedules, door directories and breaker labels. The image shows a two-column breaker panel schedule with numbered circuits, from panelschedule.roohsites.com.
+- **Keywords:** 3 phase panel schedule template, panel schedule, breaker labels, electrician
+
+## Day 183: Phase Change Line Graph Maker
+
+- **Board:** ABA Data Sheets & Graphs
+- **Image:** https://tools.roohsites.com/pins/phase-change-line-graph-maker.png
+- **Link:** https://abagraph.roohsites.com/phase-change-line-graph?utm_source=pinterest&utm_medium=social&utm_campaign=pins
+- **Description:** Make a phase change line graph for ABA: dashed condition lines, broken data paths and labels for AB, ABAB and changing-criterion designs. Free PNG or PDF.
+- **Alt text:** Phase Change Line Graph Maker: ABA graphs and data sheets for IEP goals. The image shows a line graph with a dashed phase change line between baseline and intervention, from abagraph.roohsites.com.
+- **Keywords:** phase change line graph maker, aba graph, data sheet, special education

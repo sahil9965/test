@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "boards": {
     "Raffle & Event Tickets": "Free printable raffle, 50/50, drink and meal tickets with numbered stubs for fundraisers, PTOs, schools and events.",
     "Teacher Planning & A/B Day Calendars": "Free A/B day and rotating-schedule calendars, dated lesson planners and printables for teachers.",
@@ -1816,6 +1816,36 @@
       "link": "https://raffle.roohsites.com/50-50-raffle-tickets?utm_source=pinterest&utm_medium=social&utm_campaign=pins",
       "alt": "Printable 50/50 Raffle Tickets: Printable numbered raffle tickets with stubs. The image shows a sheet of numbered raffle tickets with matching stubs, from raffle.roohsites.com.",
       "keywords": "printable 50/50 raffle tickets, raffle tickets, fundraiser, printable tickets"
+    },
+    {
+      "day": 181,
+      "title": "Suffocation Warning Labels",
+      "description": "Printable suffocation warning labels with the font size picked from your poly bag size. English, French, German, Spanish, Italian and Dutch. Free PDF.",
+      "board": "Amazon FBA Prep Labels",
+      "image": "https://tools.roohsites.com/pins/suffocation-warning-labels.png",
+      "link": "https://fnsku.roohsites.com/suffocation-warning-label?utm_source=pinterest&utm_medium=social&utm_campaign=pins",
+      "alt": "Suffocation Warning Labels: FNSKU, suffocation and set labels for FBA prep. The image shows a one-page document preview, from fnsku.roohsites.com.",
+      "keywords": "printable suffocation warning labels, amazon fba, fba prep, fnsku labels"
+    },
+    {
+      "day": 182,
+      "title": "How are amps per phase estimated?",
+      "description": "Phase VA divided by 120 V on a 120/208 V panel, or by 277 V on a 277/480 V panel. A 2-pole load on these panels is connected between two phases and draws somewhat more current than this even-split estimate shows. Free tool: panelschedule.roohsites.com",
+      "board": "Electrician Printables",
+      "image": "https://tools.roohsites.com/pins/how-are-amps-per-phase-estimated.png",
+      "link": "https://panelschedule.roohsites.com/3-phase-panel-schedule-template?utm_source=pinterest&utm_medium=social&utm_campaign=pins",
+      "alt": "How are amps per phase estimated?: Panel schedules, door directories and breaker labels. The image shows a two-column breaker panel schedule with numbered circuits, from panelschedule.roohsites.com.",
+      "keywords": "3 phase panel schedule template, panel schedule, breaker labels, electrician"
+    },
+    {
+      "day": 183,
+      "title": "Phase Change Line Graph Maker",
+      "description": "Make a phase change line graph for ABA: dashed condition lines, broken data paths and labels for AB, ABAB and changing-criterion designs. Free PNG or PDF.",
+      "board": "ABA Data Sheets & Graphs",
+      "image": "https://tools.roohsites.com/pins/phase-change-line-graph-maker.png",
+      "link": "https://abagraph.roohsites.com/phase-change-line-graph?utm_source=pinterest&utm_medium=social&utm_campaign=pins",
+      "alt": "Phase Change Line Graph Maker: ABA graphs and data sheets for IEP goals. The image shows a line graph with a dashed phase change line between baseline and intervention, from abagraph.roohsites.com.",
+      "keywords": "phase change line graph maker, aba graph, data sheet, special education"
     }
   ]
 }
