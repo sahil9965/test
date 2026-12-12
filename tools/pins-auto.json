@@ -2691,6 +2691,57 @@
       "desc": "Make a phase change line graph for ABA: dashed condition lines, broken data paths and labels for AB, ABAB and changing-criterion designs. Free PNG or PDF.",
       "keywords": "phase change line graph maker, aba graph, data sheet, special education",
       "added": "2026-12-11"
+    },
+    {
+      "slug": "preplabel",
+      "file": "what-barcode-type-does-an-fnsku-label-use",
+      "path": "/",
+      "board": "Amazon FBA Prep Labels",
+      "headline": "What barcode type does an FNSKU label use?",
+      "sub": "Code 128",
+      "points": [
+        "Rollo, Zebra & DYMO",
+        "Vector PDF + ZPL",
+        "No signup"
+      ],
+      "visual": "document",
+      "desc": "Code 128. PrepLabel encodes FNSKUs in Code 128 subset A, which some labeling guides specify (scanners read the same code from any Code 128 subset), draws every bar as vector artwork and snaps bar widths to your printer's dots. Free tool: fnsku.roohsites.com",
+      "keywords": "fnsku label generator, amazon fba, fba prep, fnsku labels",
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "paneldex",
+      "file": "why-can-t-i-put-a-2-pole-breaker-in-space-41",
+      "path": "/42-circuit-panel-schedule",
+      "board": "Electrician Printables",
+      "headline": "Why can't I put a 2-pole breaker in space 41?",
+      "sub": "Panel schedules, door directories and breaker labels",
+      "points": [
+        "Excel with live formulas",
+        "PDF, door directory & labels",
+        "Split-phase & 3-phase"
+      ],
+      "visual": "panel",
+      "desc": "A 2-pole breaker needs the space below it in the same column, which would be 43. A 42-space panel stops at 41 on the left, so the editor blocks it. Spaces 39 and 41 work. Free tool: panelschedule.roohsites.com",
+      "keywords": "42 circuit panel schedule template, panel schedule, breaker labels, electrician",
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "ticketrun",
+      "file": "can-i-print-christmas-raffle-tickets-in-red-or-green",
+      "path": "/christmas-raffle-tickets",
+      "board": "Raffle & Event Tickets",
+      "headline": "Can I print Christmas raffle tickets in red or green?",
+      "sub": "Printable numbered raffle tickets with stubs",
+      "points": [
+        "Up to 20,000 tickets",
+        "Matching stubs",
+        "Letter & A4"
+      ],
+      "visual": "tickets",
+      "desc": "Yes. The page starts in holiday red. Open the design options to pick another colour, such as a deep green, or upload your school, church or club logo. Free tool: raffle.roohsites.com",
+      "keywords": "christmas raffle tickets, raffle tickets, fundraiser, printable tickets",
+      "added": "2026-12-12"
     }
   ]
 }

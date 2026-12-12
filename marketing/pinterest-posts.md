@@ -1665,3 +1665,30 @@ One pin a day, in this order. Cowork reads the same list from https://tools.rooh
 - **Description:** Make a phase change line graph for ABA: dashed condition lines, broken data paths and labels for AB, ABAB and changing-criterion designs. Free PNG or PDF.
 - **Alt text:** Phase Change Line Graph Maker: ABA graphs and data sheets for IEP goals. The image shows a line graph with a dashed phase change line between baseline and intervention, from abagraph.roohsites.com.
 - **Keywords:** phase change line graph maker, aba graph, data sheet, special education
+
+## Day 184: What barcode type does an FNSKU label use?
+
+- **Board:** Amazon FBA Prep Labels
+- **Image:** https://tools.roohsites.com/pins/what-barcode-type-does-an-fnsku-label-use.png
+- **Link:** https://fnsku.roohsites.com/?utm_source=pinterest&utm_medium=social&utm_campaign=pins
+- **Description:** Code 128. PrepLabel encodes FNSKUs in Code 128 subset A, which some labeling guides specify (scanners read the same code from any Code 128 subset), draws every bar as vector artwork and snaps bar widths to your printer's dots. Free tool: fnsku.roohsites.com
+- **Alt text:** What barcode type does an FNSKU label use?: Code 128. The image shows a one-page document preview, from fnsku.roohsites.com.
+- **Keywords:** fnsku label generator, amazon fba, fba prep, fnsku labels
+
+## Day 185: Why can't I put a 2-pole breaker in space 41?
+
+- **Board:** Electrician Printables
+- **Image:** https://tools.roohsites.com/pins/why-can-t-i-put-a-2-pole-breaker-in-space-41.png
+- **Link:** https://panelschedule.roohsites.com/42-circuit-panel-schedule?utm_source=pinterest&utm_medium=social&utm_campaign=pins
+- **Description:** A 2-pole breaker needs the space below it in the same column, which would be 43. A 42-space panel stops at 41 on the left, so the editor blocks it. Spaces 39 and 41 work. Free tool: panelschedule.roohsites.com
+- **Alt text:** Why can't I put a 2-pole breaker in space 41?: Panel schedules, door directories and breaker labels. The image shows a two-column breaker panel schedule with numbered circuits, from panelschedule.roohsites.com.
+- **Keywords:** 42 circuit panel schedule template, panel schedule, breaker labels, electrician
+
+## Day 186: Can I print Christmas raffle tickets in red or green?
+
+- **Board:** Raffle & Event Tickets
+- **Image:** https://tools.roohsites.com/pins/can-i-print-christmas-raffle-tickets-in-red-or-green.png
+- **Link:** https://raffle.roohsites.com/christmas-raffle-tickets?utm_source=pinterest&utm_medium=social&utm_campaign=pins
+- **Description:** Yes. The page starts in holiday red. Open the design options to pick another colour, such as a deep green, or upload your school, church or club logo. Free tool: raffle.roohsites.com
+- **Alt text:** Can I print Christmas raffle tickets in red or green?: Printable numbered raffle tickets with stubs. The image shows a sheet of numbered raffle tickets with matching stubs, from raffle.roohsites.com.
+- **Keywords:** christmas raffle tickets, raffle tickets, fundraiser, printable tickets

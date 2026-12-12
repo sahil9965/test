@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "boards": {
     "Raffle & Event Tickets": "Free printable raffle, 50/50, drink and meal tickets with numbered stubs for fundraisers, PTOs, schools and events.",
     "Teacher Planning & A/B Day Calendars": "Free A/B day and rotating-schedule calendars, dated lesson planners and printables for teachers.",
@@ -1846,6 +1846,36 @@
       "link": "https://abagraph.roohsites.com/phase-change-line-graph?utm_source=pinterest&utm_medium=social&utm_campaign=pins",
       "alt": "Phase Change Line Graph Maker: ABA graphs and data sheets for IEP goals. The image shows a line graph with a dashed phase change line between baseline and intervention, from abagraph.roohsites.com.",
       "keywords": "phase change line graph maker, aba graph, data sheet, special education"
+    },
+    {
+      "day": 184,
+      "title": "What barcode type does an FNSKU label use?",
+      "description": "Code 128. PrepLabel encodes FNSKUs in Code 128 subset A, which some labeling guides specify (scanners read the same code from any Code 128 subset), draws every bar as vector artwork and snaps bar widths to your printer's dots. Free tool: fnsku.roohsites.com",
+      "board": "Amazon FBA Prep Labels",
+      "image": "https://tools.roohsites.com/pins/what-barcode-type-does-an-fnsku-label-use.png",
+      "link": "https://fnsku.roohsites.com/?utm_source=pinterest&utm_medium=social&utm_campaign=pins",
+      "alt": "What barcode type does an FNSKU label use?: Code 128. The image shows a one-page document preview, from fnsku.roohsites.com.",
+      "keywords": "fnsku label generator, amazon fba, fba prep, fnsku labels"
+    },
+    {
+      "day": 185,
+      "title": "Why can't I put a 2-pole breaker in space 41?",
+      "description": "A 2-pole breaker needs the space below it in the same column, which would be 43. A 42-space panel stops at 41 on the left, so the editor blocks it. Spaces 39 and 41 work. Free tool: panelschedule.roohsites.com",
+      "board": "Electrician Printables",
+      "image": "https://tools.roohsites.com/pins/why-can-t-i-put-a-2-pole-breaker-in-space-41.png",
+      "link": "https://panelschedule.roohsites.com/42-circuit-panel-schedule?utm_source=pinterest&utm_medium=social&utm_campaign=pins",
+      "alt": "Why can't I put a 2-pole breaker in space 41?: Panel schedules, door directories and breaker labels. The image shows a two-column breaker panel schedule with numbered circuits, from panelschedule.roohsites.com.",
+      "keywords": "42 circuit panel schedule template, panel schedule, breaker labels, electrician"
+    },
+    {
+      "day": 186,
+      "title": "Can I print Christmas raffle tickets in red or green?",
+      "description": "Yes. The page starts in holiday red. Open the design options to pick another colour, such as a deep green, or upload your school, church or club logo. Free tool: raffle.roohsites.com",
+      "board": "Raffle & Event Tickets",
+      "image": "https://tools.roohsites.com/pins/can-i-print-christmas-raffle-tickets-in-red-or-green.png",
+      "link": "https://raffle.roohsites.com/christmas-raffle-tickets?utm_source=pinterest&utm_medium=social&utm_campaign=pins",
+      "alt": "Can I print Christmas raffle tickets in red or green?: Printable numbered raffle tickets with stubs. The image shows a sheet of numbered raffle tickets with matching stubs, from raffle.roohsites.com.",
+      "keywords": "christmas raffle tickets, raffle tickets, fundraiser, printable tickets"
     }
   ]
 }
