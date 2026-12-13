@@ -2742,6 +2742,57 @@
       "desc": "Yes. The page starts in holiday red. Open the design options to pick another colour, such as a deep green, or upload your school, church or club logo. Free tool: raffle.roohsites.com",
       "keywords": "christmas raffle tickets, raffle tickets, fundraiser, printable tickets",
       "added": "2026-12-12"
+    },
+    {
+      "slug": "preplabel",
+      "file": "can-i-print-bin-labels-on-avery-5160-sheets",
+      "path": "/bin-location-labels",
+      "board": "Amazon FBA Prep Labels",
+      "headline": "Can I print bin labels on Avery 5160 sheets?",
+      "sub": "FNSKU, suffocation and set labels for FBA prep",
+      "points": [
+        "Rollo, Zebra & DYMO",
+        "Vector PDF + ZPL",
+        "No signup"
+      ],
+      "visual": "document",
+      "desc": "Yes. Choose US Letter 30 per sheet, enter your codes and download the PDF. Set the start position to use up a part-used sheet. Free tool: fnsku.roohsites.com",
+      "keywords": "printable bin location labels, amazon fba, fba prep, fnsku labels",
+      "added": "2026-12-13"
+    },
+    {
+      "slug": "paneldex",
+      "file": "how-are-2-pole-and-tandem-breakers-labelled",
+      "path": "/breaker-box-label-template",
+      "board": "Electrician Printables",
+      "headline": "How are 2-pole and tandem breakers labelled?",
+      "sub": "Panel schedules, door directories and breaker labels",
+      "points": [
+        "Excel with live formulas",
+        "PDF, door directory & labels",
+        "Split-phase & 3-phase"
+      ],
+      "visual": "strips",
+      "desc": "A 2-pole breaker gets one label with both space numbers, such as 3/5, and a 3-pole gets three, such as 1/3/5. A tandem gets two labels, such as 13A and 13B, one for each circuit. Free tool: panelschedule.roohsites.com",
+      "keywords": "breaker box label template, panel schedule, breaker labels, electrician",
+      "added": "2026-12-13"
+    },
+    {
+      "slug": "goaltally",
+      "file": "prompt-level-data-sheet",
+      "path": "/prompt-level-data-sheet",
+      "board": "ABA Data Sheets & Graphs",
+      "headline": "Prompt Level Data Sheet",
+      "sub": "ABA graphs and data sheets for IEP goals",
+      "points": [
+        "Nothing uploaded",
+        "Works offline",
+        "No signup"
+      ],
+      "visual": "grid",
+      "desc": "Free prompt level data sheet: circle FP, PP, M, G, V or I on each trial, edit the prompt hierarchy and get % independent per session. Print or download a PDF.",
+      "keywords": "prompt level data sheet, aba graph, data sheet, special education",
+      "added": "2026-12-13"
     }
   ]
 }

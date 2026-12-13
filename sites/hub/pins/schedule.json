@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "boards": {
     "Raffle & Event Tickets": "Free printable raffle, 50/50, drink and meal tickets with numbered stubs for fundraisers, PTOs, schools and events.",
     "Teacher Planning & A/B Day Calendars": "Free A/B day and rotating-schedule calendars, dated lesson planners and printables for teachers.",
@@ -1876,6 +1876,36 @@
       "link": "https://raffle.roohsites.com/christmas-raffle-tickets?utm_source=pinterest&utm_medium=social&utm_campaign=pins",
       "alt": "Can I print Christmas raffle tickets in red or green?: Printable numbered raffle tickets with stubs. The image shows a sheet of numbered raffle tickets with matching stubs, from raffle.roohsites.com.",
       "keywords": "christmas raffle tickets, raffle tickets, fundraiser, printable tickets"
+    },
+    {
+      "day": 187,
+      "title": "Can I print bin labels on Avery 5160 sheets?",
+      "description": "Yes. Choose US Letter 30 per sheet, enter your codes and download the PDF. Set the start position to use up a part-used sheet. Free tool: fnsku.roohsites.com",
+      "board": "Amazon FBA Prep Labels",
+      "image": "https://tools.roohsites.com/pins/can-i-print-bin-labels-on-avery-5160-sheets.png",
+      "link": "https://fnsku.roohsites.com/bin-location-labels?utm_source=pinterest&utm_medium=social&utm_campaign=pins",
+      "alt": "Can I print bin labels on Avery 5160 sheets?: FNSKU, suffocation and set labels for FBA prep. The image shows a one-page document preview, from fnsku.roohsites.com.",
+      "keywords": "printable bin location labels, amazon fba, fba prep, fnsku labels"
+    },
+    {
+      "day": 188,
+      "title": "How are 2-pole and tandem breakers labelled?",
+      "description": "A 2-pole breaker gets one label with both space numbers, such as 3/5, and a 3-pole gets three, such as 1/3/5. A tandem gets two labels, such as 13A and 13B, one for each circuit. Free tool: panelschedule.roohsites.com",
+      "board": "Electrician Printables",
+      "image": "https://tools.roohsites.com/pins/how-are-2-pole-and-tandem-breakers-labelled.png",
+      "link": "https://panelschedule.roohsites.com/breaker-box-label-template?utm_source=pinterest&utm_medium=social&utm_campaign=pins",
+      "alt": "How are 2-pole and tandem breakers labelled?: Panel schedules, door directories and breaker labels. The image shows numbered breaker labels with short circuit names and cut lines, from panelschedule.roohsites.com.",
+      "keywords": "breaker box label template, panel schedule, breaker labels, electrician"
+    },
+    {
+      "day": 189,
+      "title": "Prompt Level Data Sheet",
+      "description": "Free prompt level data sheet: circle FP, PP, M, G, V or I on each trial, edit the prompt hierarchy and get % independent per session. Print or download a PDF.",
+      "board": "ABA Data Sheets & Graphs",
+      "image": "https://tools.roohsites.com/pins/prompt-level-data-sheet.png",
+      "link": "https://abagraph.roohsites.com/prompt-level-data-sheet?utm_source=pinterest&utm_medium=social&utm_campaign=pins",
+      "alt": "Prompt Level Data Sheet: ABA graphs and data sheets for IEP goals. The image shows a printable data sheet grid with plus and minus scores, from abagraph.roohsites.com.",
+      "keywords": "prompt level data sheet, aba graph, data sheet, special education"
     }
   ]
 }
