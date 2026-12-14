@@ -1719,3 +1719,30 @@ One pin a day, in this order. Cowork reads the same list from https://tools.rooh
 - **Description:** Free prompt level data sheet: circle FP, PP, M, G, V or I on each trial, edit the prompt hierarchy and get % independent per session. Print or download a PDF.
 - **Alt text:** Prompt Level Data Sheet: ABA graphs and data sheets for IEP goals. The image shows a printable data sheet grid with plus and minus scores, from abagraph.roohsites.com.
 - **Keywords:** prompt level data sheet, aba graph, data sheet, special education
+
+## Day 190: Can I convert my Seller Central label PDF to DYMO 30334?
+
+- **Board:** Amazon FBA Prep Labels
+- **Image:** https://tools.roohsites.com/pins/can-i-convert-my-seller-central-label-pdf-to-dymo-30334.png
+- **Link:** https://fnsku.roohsites.com/dymo-30334-fnsku-labels?utm_source=pinterest&utm_medium=social&utm_campaign=pins
+- **Description:** Yes. Open the PDF to thermal tab, choose the 2.25 × 1.25 in size and drop in the PDF. Each label is cut out and placed on its own 30334-sized page. Free tool: fnsku.roohsites.com
+- **Alt text:** Can I convert my Seller Central label PDF to DYMO 30334?: FNSKU, suffocation and set labels for FBA prep. The image shows a sheet of FNSKU barcode labels with product names, from fnsku.roohsites.com.
+- **Keywords:** dymo 30334 fnsku labels, amazon fba, fba prep, fnsku labels
+
+## Day 191: Can I print a blank breaker directory?
+
+- **Board:** Electrician Printables
+- **Image:** https://tools.roohsites.com/pins/can-i-print-a-blank-breaker-directory.png
+- **Link:** https://panelschedule.roohsites.com/circuit-breaker-directory-printable?utm_source=pinterest&utm_medium=social&utm_campaign=pins
+- **Description:** Yes. Start a new blank panel with the right number of spaces and download the directory. You'll get numbered, empty rows in two columns to fill in by hand. Free tool: panelschedule.roohsites.com
+- **Alt text:** Can I print a blank breaker directory?: Panel schedules, door directories and breaker labels. The image shows a two-column breaker panel schedule with numbered circuits, from panelschedule.roohsites.com.
+- **Keywords:** circuit breaker directory printable, panel schedule, breaker labels, electrician
+
+## Day 192: Coat Check Tickets Printable
+
+- **Board:** Raffle & Event Tickets
+- **Image:** https://tools.roohsites.com/pins/coat-check-tickets-printable.png
+- **Link:** https://raffle.roohsites.com/coat-check-tickets?utm_source=pinterest&utm_medium=social&utm_campaign=pins
+- **Description:** Printable numbered coat check tickets in two parts: one half for the hanger, one for the guest, each with the same big number. Letter or A4, free PDF.
+- **Alt text:** Coat Check Tickets Printable: Printable numbered raffle tickets with stubs. The image shows a sheet of numbered raffle tickets with matching stubs, from raffle.roohsites.com.
+- **Keywords:** printable coat check tickets, numbered, raffle tickets, fundraiser, printable tickets
