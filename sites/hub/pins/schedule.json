@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "boards": {
     "Raffle & Event Tickets": "Free printable raffle, 50/50, drink and meal tickets with numbered stubs for fundraisers, PTOs, schools and events.",
     "Teacher Planning & A/B Day Calendars": "Free A/B day and rotating-schedule calendars, dated lesson planners and printables for teachers.",
@@ -1936,6 +1936,36 @@
       "link": "https://raffle.roohsites.com/coat-check-tickets?utm_source=pinterest&utm_medium=social&utm_campaign=pins",
       "alt": "Coat Check Tickets Printable: Printable numbered raffle tickets with stubs. The image shows a sheet of numbered raffle tickets with matching stubs, from raffle.roohsites.com.",
       "keywords": "printable coat check tickets, numbered, raffle tickets, fundraiser, printable tickets"
+    },
+    {
+      "day": 193,
+      "title": "How big should the expiration date be?",
+      "description": "Seller guides cite 36 pt or larger on cartons, and some apply the same minimum to units. Use 36 pt wherever the packaging has room. PrepLabel shows the text size it reached on your label. Free tool: fnsku.roohsites.com",
+      "board": "Amazon FBA Prep Labels",
+      "image": "https://tools.roohsites.com/pins/how-big-should-the-expiration-date-be.png",
+      "link": "https://fnsku.roohsites.com/expiration-date-label?utm_source=pinterest&utm_medium=social&utm_campaign=pins",
+      "alt": "How big should the expiration date be?: FNSKU, suffocation and set labels for FBA prep. The image shows a one-page document preview, from fnsku.roohsites.com.",
+      "keywords": "fba expiration date labels, amazon fba, fba prep, fnsku labels"
+    },
+    {
+      "day": 194,
+      "title": "What imbalance is acceptable?",
+      "description": "PanelDex shows the percentage but doesn't judge it. Whether and how to move circuits between legs is a decision for a licensed electrician, who can also check things these totals don't cover. Free tool: panelschedule.roohsites.com",
+      "board": "Electrician Printables",
+      "image": "https://tools.roohsites.com/pins/what-imbalance-is-acceptable.png",
+      "link": "https://panelschedule.roohsites.com/panel-load-balancing-calculator?utm_source=pinterest&utm_medium=social&utm_campaign=pins",
+      "alt": "What imbalance is acceptable?: PanelDex shows the percentage but doesn't judge it. The image shows a two-column breaker panel schedule with numbered circuits, from panelschedule.roohsites.com.",
+      "keywords": "panel load balancing calculator, panel schedule, breaker labels, electrician"
+    },
+    {
+      "day": 195,
+      "title": "Whole Interval Recording Data Sheet",
+      "description": "Free whole interval recording data sheet for behaviors like on-task: mark an interval only if the behavior lasted the whole time and get % of intervals. PDF.",
+      "board": "ABA Data Sheets & Graphs",
+      "image": "https://tools.roohsites.com/pins/whole-interval-recording-data-sheet.png",
+      "link": "https://abagraph.roohsites.com/whole-interval-recording-data-sheet?utm_source=pinterest&utm_medium=social&utm_campaign=pins",
+      "alt": "Whole Interval Recording Data Sheet: ABA graphs and data sheets for IEP goals. The image shows a printable data sheet grid with plus and minus scores, from abagraph.roohsites.com.",
+      "keywords": "whole interval recording data sheet, aba graph, data sheet, special education"
     }
   ]
 }

@@ -2844,6 +2844,57 @@
       "desc": "Printable numbered coat check tickets in two parts: one half for the hanger, one for the guest, each with the same big number. Letter or A4, free PDF.",
       "keywords": "printable coat check tickets, numbered, raffle tickets, fundraiser, printable tickets",
       "added": "2026-12-14"
+    },
+    {
+      "slug": "preplabel",
+      "file": "how-big-should-the-expiration-date-be",
+      "path": "/expiration-date-label",
+      "board": "Amazon FBA Prep Labels",
+      "headline": "How big should the expiration date be?",
+      "sub": "FNSKU, suffocation and set labels for FBA prep",
+      "points": [
+        "Rollo, Zebra & DYMO",
+        "Vector PDF + ZPL",
+        "No signup"
+      ],
+      "visual": "document",
+      "desc": "Seller guides cite 36 pt or larger on cartons, and some apply the same minimum to units. Use 36 pt wherever the packaging has room. PrepLabel shows the text size it reached on your label. Free tool: fnsku.roohsites.com",
+      "keywords": "fba expiration date labels, amazon fba, fba prep, fnsku labels",
+      "added": "2026-12-15"
+    },
+    {
+      "slug": "paneldex",
+      "file": "what-imbalance-is-acceptable",
+      "path": "/panel-load-balancing-calculator",
+      "board": "Electrician Printables",
+      "headline": "What imbalance is acceptable?",
+      "sub": "PanelDex shows the percentage but doesn't judge it",
+      "points": [
+        "Excel with live formulas",
+        "PDF, door directory & labels",
+        "Split-phase & 3-phase"
+      ],
+      "visual": "panel",
+      "desc": "PanelDex shows the percentage but doesn't judge it. Whether and how to move circuits between legs is a decision for a licensed electrician, who can also check things these totals don't cover. Free tool: panelschedule.roohsites.com",
+      "keywords": "panel load balancing calculator, panel schedule, breaker labels, electrician",
+      "added": "2026-12-15"
+    },
+    {
+      "slug": "goaltally",
+      "file": "whole-interval-recording-data-sheet",
+      "path": "/whole-interval-recording-data-sheet",
+      "board": "ABA Data Sheets & Graphs",
+      "headline": "Whole Interval Recording Data Sheet",
+      "sub": "ABA graphs and data sheets for IEP goals",
+      "points": [
+        "Nothing uploaded",
+        "Works offline",
+        "No signup"
+      ],
+      "visual": "grid",
+      "desc": "Free whole interval recording data sheet for behaviors like on-task: mark an interval only if the behavior lasted the whole time and get % of intervals. PDF.",
+      "keywords": "whole interval recording data sheet, aba graph, data sheet, special education",
+      "added": "2026-12-15"
     }
   ]
 }

@@ -1746,3 +1746,30 @@ One pin a day, in this order. Cowork reads the same list from https://tools.rooh
 - **Description:** Printable numbered coat check tickets in two parts: one half for the hanger, one for the guest, each with the same big number. Letter or A4, free PDF.
 - **Alt text:** Coat Check Tickets Printable: Printable numbered raffle tickets with stubs. The image shows a sheet of numbered raffle tickets with matching stubs, from raffle.roohsites.com.
 - **Keywords:** printable coat check tickets, numbered, raffle tickets, fundraiser, printable tickets
+
+## Day 193: How big should the expiration date be?
+
+- **Board:** Amazon FBA Prep Labels
+- **Image:** https://tools.roohsites.com/pins/how-big-should-the-expiration-date-be.png
+- **Link:** https://fnsku.roohsites.com/expiration-date-label?utm_source=pinterest&utm_medium=social&utm_campaign=pins
+- **Description:** Seller guides cite 36 pt or larger on cartons, and some apply the same minimum to units. Use 36 pt wherever the packaging has room. PrepLabel shows the text size it reached on your label. Free tool: fnsku.roohsites.com
+- **Alt text:** How big should the expiration date be?: FNSKU, suffocation and set labels for FBA prep. The image shows a one-page document preview, from fnsku.roohsites.com.
+- **Keywords:** fba expiration date labels, amazon fba, fba prep, fnsku labels
+
+## Day 194: What imbalance is acceptable?
+
+- **Board:** Electrician Printables
+- **Image:** https://tools.roohsites.com/pins/what-imbalance-is-acceptable.png
+- **Link:** https://panelschedule.roohsites.com/panel-load-balancing-calculator?utm_source=pinterest&utm_medium=social&utm_campaign=pins
+- **Description:** PanelDex shows the percentage but doesn't judge it. Whether and how to move circuits between legs is a decision for a licensed electrician, who can also check things these totals don't cover. Free tool: panelschedule.roohsites.com
+- **Alt text:** What imbalance is acceptable?: PanelDex shows the percentage but doesn't judge it. The image shows a two-column breaker panel schedule with numbered circuits, from panelschedule.roohsites.com.
+- **Keywords:** panel load balancing calculator, panel schedule, breaker labels, electrician
+
+## Day 195: Whole Interval Recording Data Sheet
+
+- **Board:** ABA Data Sheets & Graphs
+- **Image:** https://tools.roohsites.com/pins/whole-interval-recording-data-sheet.png
+- **Link:** https://abagraph.roohsites.com/whole-interval-recording-data-sheet?utm_source=pinterest&utm_medium=social&utm_campaign=pins
+- **Description:** Free whole interval recording data sheet for behaviors like on-task: mark an interval only if the behavior lasted the whole time and get % of intervals. PDF.
+- **Alt text:** Whole Interval Recording Data Sheet: ABA graphs and data sheets for IEP goals. The image shows a printable data sheet grid with plus and minus scores, from abagraph.roohsites.com.
+- **Keywords:** whole interval recording data sheet, aba graph, data sheet, special education
