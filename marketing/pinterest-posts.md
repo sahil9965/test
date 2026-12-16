@@ -1773,3 +1773,30 @@ One pin a day, in this order. Cowork reads the same list from https://tools.rooh
 - **Description:** Free whole interval recording data sheet for behaviors like on-task: mark an interval only if the behavior lasted the whole time and get % of intervals. PDF.
 - **Alt text:** Whole Interval Recording Data Sheet: ABA graphs and data sheets for IEP goals. The image shows a printable data sheet grid with plus and minus scores, from abagraph.roohsites.com.
 - **Keywords:** whole interval recording data sheet, aba graph, data sheet, special education
+
+## Day 196: Should I choose 203 dpi or 300 dpi?
+
+- **Board:** Amazon FBA Prep Labels
+- **Image:** https://tools.roohsites.com/pins/should-i-choose-203-dpi-or-300-dpi.png
+- **Link:** https://fnsku.roohsites.com/fnsku-label-2x1-thermal?utm_source=pinterest&utm_medium=social&utm_campaign=pins
+- **Description:** Choose the resolution your printer actually has. Most Rollo, Munbyn and entry-level Zebra printers are 203 dpi. PrepLabel uses it to size the bars in whole printer dots. Free tool: fnsku.roohsites.com
+- **Alt text:** Should I choose 203 dpi or 300 dpi?: Choose the resolution your printer actually has. The image shows a sheet of FNSKU barcode labels with product names, from fnsku.roohsites.com.
+- **Keywords:** fnsku labels for 2x1 thermal printers, amazon fba, fba prep, fnsku labels
+
+## Day 197: What if my panel has 84 spaces?
+
+- **Board:** Electrician Printables
+- **Image:** https://tools.roohsites.com/pins/what-if-my-panel-has-84-spaces.png
+- **Link:** https://panelschedule.roohsites.com/panel-schedule-template-pdf?utm_source=pinterest&utm_medium=social&utm_campaign=pins
+- **Description:** The schedule continues on a second page with the header repeated. A 2-pole or 3-pole breaker is never split across a page break, and the load totals print once, at the end. Free tool: panelschedule.roohsites.com
+- **Alt text:** What if my panel has 84 spaces?: The schedule continues on a second page with the header repeated. The image shows a two-column breaker panel schedule with numbered circuits, from panelschedule.roohsites.com.
+- **Keywords:** panel schedule template pdf, panel schedule, breaker labels, electrician
+
+## Day 198: Door Prize Tickets Printable
+
+- **Board:** Raffle & Event Tickets
+- **Image:** https://tools.roohsites.com/pins/door-prize-tickets-printable.png
+- **Link:** https://raffle.roohsites.com/door-prize-tickets?utm_source=pinterest&utm_medium=social&utm_campaign=pins
+- **Description:** Printable numbered door prize tickets with stubs: guests keep one half and drop the stub in the box. Letter or A4 PDF, plus a random number picker. Free.
+- **Alt text:** Door Prize Tickets Printable: Printable numbered raffle tickets with stubs. The image shows a sheet of numbered raffle tickets with matching stubs, from raffle.roohsites.com.
+- **Keywords:** printable door prize tickets, raffle tickets, fundraiser, printable tickets

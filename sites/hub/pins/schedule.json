@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "boards": {
     "Raffle & Event Tickets": "Free printable raffle, 50/50, drink and meal tickets with numbered stubs for fundraisers, PTOs, schools and events.",
     "Teacher Planning & A/B Day Calendars": "Free A/B day and rotating-schedule calendars, dated lesson planners and printables for teachers.",
@@ -1966,6 +1966,36 @@
       "link": "https://abagraph.roohsites.com/whole-interval-recording-data-sheet?utm_source=pinterest&utm_medium=social&utm_campaign=pins",
       "alt": "Whole Interval Recording Data Sheet: ABA graphs and data sheets for IEP goals. The image shows a printable data sheet grid with plus and minus scores, from abagraph.roohsites.com.",
       "keywords": "whole interval recording data sheet, aba graph, data sheet, special education"
+    },
+    {
+      "day": 196,
+      "title": "Should I choose 203 dpi or 300 dpi?",
+      "description": "Choose the resolution your printer actually has. Most Rollo, Munbyn and entry-level Zebra printers are 203 dpi. PrepLabel uses it to size the bars in whole printer dots. Free tool: fnsku.roohsites.com",
+      "board": "Amazon FBA Prep Labels",
+      "image": "https://tools.roohsites.com/pins/should-i-choose-203-dpi-or-300-dpi.png",
+      "link": "https://fnsku.roohsites.com/fnsku-label-2x1-thermal?utm_source=pinterest&utm_medium=social&utm_campaign=pins",
+      "alt": "Should I choose 203 dpi or 300 dpi?: Choose the resolution your printer actually has. The image shows a sheet of FNSKU barcode labels with product names, from fnsku.roohsites.com.",
+      "keywords": "fnsku labels for 2x1 thermal printers, amazon fba, fba prep, fnsku labels"
+    },
+    {
+      "day": 197,
+      "title": "What if my panel has 84 spaces?",
+      "description": "The schedule continues on a second page with the header repeated. A 2-pole or 3-pole breaker is never split across a page break, and the load totals print once, at the end. Free tool: panelschedule.roohsites.com",
+      "board": "Electrician Printables",
+      "image": "https://tools.roohsites.com/pins/what-if-my-panel-has-84-spaces.png",
+      "link": "https://panelschedule.roohsites.com/panel-schedule-template-pdf?utm_source=pinterest&utm_medium=social&utm_campaign=pins",
+      "alt": "What if my panel has 84 spaces?: The schedule continues on a second page with the header repeated. The image shows a two-column breaker panel schedule with numbered circuits, from panelschedule.roohsites.com.",
+      "keywords": "panel schedule template pdf, panel schedule, breaker labels, electrician"
+    },
+    {
+      "day": 198,
+      "title": "Door Prize Tickets Printable",
+      "description": "Printable numbered door prize tickets with stubs: guests keep one half and drop the stub in the box. Letter or A4 PDF, plus a random number picker. Free.",
+      "board": "Raffle & Event Tickets",
+      "image": "https://tools.roohsites.com/pins/door-prize-tickets-printable.png",
+      "link": "https://raffle.roohsites.com/door-prize-tickets?utm_source=pinterest&utm_medium=social&utm_campaign=pins",
+      "alt": "Door Prize Tickets Printable: Printable numbered raffle tickets with stubs. The image shows a sheet of numbered raffle tickets with matching stubs, from raffle.roohsites.com.",
+      "keywords": "printable door prize tickets, raffle tickets, fundraiser, printable tickets"
     }
   ]
 }

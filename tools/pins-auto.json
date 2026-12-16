@@ -2895,6 +2895,57 @@
       "desc": "Free whole interval recording data sheet for behaviors like on-task: mark an interval only if the behavior lasted the whole time and get % of intervals. PDF.",
       "keywords": "whole interval recording data sheet, aba graph, data sheet, special education",
       "added": "2026-12-15"
+    },
+    {
+      "slug": "preplabel",
+      "file": "should-i-choose-203-dpi-or-300-dpi",
+      "path": "/fnsku-label-2x1-thermal",
+      "board": "Amazon FBA Prep Labels",
+      "headline": "Should I choose 203 dpi or 300 dpi?",
+      "sub": "Choose the resolution your printer actually has",
+      "points": [
+        "Rollo, Zebra & DYMO",
+        "Vector PDF + ZPL",
+        "No signup"
+      ],
+      "visual": "fnsku",
+      "desc": "Choose the resolution your printer actually has. Most Rollo, Munbyn and entry-level Zebra printers are 203 dpi. PrepLabel uses it to size the bars in whole printer dots. Free tool: fnsku.roohsites.com",
+      "keywords": "fnsku labels for 2x1 thermal printers, amazon fba, fba prep, fnsku labels",
+      "added": "2026-12-16"
+    },
+    {
+      "slug": "paneldex",
+      "file": "what-if-my-panel-has-84-spaces",
+      "path": "/panel-schedule-template-pdf",
+      "board": "Electrician Printables",
+      "headline": "What if my panel has 84 spaces?",
+      "sub": "The schedule continues on a second page with the header repeated",
+      "points": [
+        "Excel with live formulas",
+        "PDF, door directory & labels",
+        "Split-phase & 3-phase"
+      ],
+      "visual": "panel",
+      "desc": "The schedule continues on a second page with the header repeated. A 2-pole or 3-pole breaker is never split across a page break, and the load totals print once, at the end. Free tool: panelschedule.roohsites.com",
+      "keywords": "panel schedule template pdf, panel schedule, breaker labels, electrician",
+      "added": "2026-12-16"
+    },
+    {
+      "slug": "ticketrun",
+      "file": "door-prize-tickets-printable",
+      "path": "/door-prize-tickets",
+      "board": "Raffle & Event Tickets",
+      "headline": "Door Prize Tickets Printable",
+      "sub": "Printable numbered raffle tickets with stubs",
+      "points": [
+        "Up to 20,000 tickets",
+        "Matching stubs",
+        "Letter & A4"
+      ],
+      "visual": "tickets",
+      "desc": "Printable numbered door prize tickets with stubs: guests keep one half and drop the stub in the box. Letter or A4 PDF, plus a random number picker. Free.",
+      "keywords": "printable door prize tickets, raffle tickets, fundraiser, printable tickets",
+      "added": "2026-12-16"
     }
   ]
 }
