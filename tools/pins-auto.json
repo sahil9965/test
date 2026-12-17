@@ -2946,6 +2946,57 @@
       "desc": "Printable numbered door prize tickets with stubs: guests keep one half and drop the stub in the box. Letter or A4 PDF, plus a random number picker. Free.",
       "keywords": "printable door prize tickets, raffle tickets, fundraiser, printable tickets",
       "added": "2026-12-16"
+    },
+    {
+      "slug": "preplabel",
+      "file": "do-brand-registry-sellers-need-fnsku-labels",
+      "path": "/fnsku-labeling-requirements-2026",
+      "board": "Amazon FBA Prep Labels",
+      "headline": "Do Brand Registry sellers need FNSKU labels?",
+      "sub": "FNSKU, suffocation and set labels for FBA prep",
+      "points": [
+        "Rollo, Zebra & DYMO",
+        "Vector PDF + ZPL",
+        "No signup"
+      ],
+      "visual": "fnsku",
+      "desc": "Reports say sellers with the Brand Representative role in Brand Registry can keep using manufacturer barcodes. Resellers without that role need FNSKU labels. Check the barcode setting for each offer in Seller Central. Free tool: fnsku.roohsites.com",
+      "keywords": "fnsku labeling requirements (2026), amazon fba, fba prep, fnsku labels",
+      "added": "2026-12-17"
+    },
+    {
+      "slug": "paneldex",
+      "file": "what-s-the-difference-between-a-spare-and-a-space",
+      "path": "/",
+      "board": "Electrician Printables",
+      "headline": "What's the difference between a spare and a space?",
+      "sub": "Panel schedules, door directories and breaker labels",
+      "points": [
+        "Excel with live formulas",
+        "PDF, door directory & labels",
+        "Split-phase & 3-phase"
+      ],
+      "visual": "panel",
+      "desc": "A spare is a breaker that's installed but has nothing connected to it. A space is an empty position with no breaker at all. Both show on the schedule, so whoever adds a circuit later can see what's free. Free tool: panelschedule.roohsites.com",
+      "keywords": "electrical panel schedule template (excel & pdf), panel schedule, breaker labels, electrician",
+      "added": "2026-12-17"
+    },
+    {
+      "slug": "goaltally",
+      "file": "free-aba-graph-maker-graphing-software",
+      "path": "/",
+      "board": "ABA Data Sheets & Graphs",
+      "headline": "Free ABA Graph Maker & Graphing Software",
+      "sub": "ABA graphs and data sheets for IEP goals",
+      "points": [
+        "Nothing uploaded",
+        "Works offline",
+        "No signup"
+      ],
+      "visual": "graph",
+      "desc": "Free ABA graph maker with phase change lines, broken data paths, condition labels, aim and trend lines and a mastery check. PNG or PDF, no signup, no uploads.",
+      "keywords": "aba graph maker, aba graph, data sheet, special education",
+      "added": "2026-12-17"
     }
   ]
 }
