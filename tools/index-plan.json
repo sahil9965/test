@@ -1,18 +1,18 @@
 {
- "_note": "3 Dec 2026 (Sahil, FINAL, via Assistant): kept = the five tools in 'keep'; every other tool is hidden completely: noindex,nofollow,noarchive (meta + X-Robots-Tag), no sitemap, robots.txt disallows AI crawlers (Googlebot and Bingbot stay allowed only so they can read the noindex; full Disallow later, only when Sahil says), and no links to hidden tools from kept tools or the hub. Tools stay usable by direct link. Earlier clean-up (12 Nov): noindex_pages on kept tools stays as is for now. Apply: node tools/index-plan.mjs. Undo: empty 'hidden' and run it again.",
+ "_note": "3 Dec 2026 (Sahil, FINAL, via Assistant): kept = the five tools in 'keep'; every other tool is hidden completely: noindex,nofollow,noarchive (meta + X-Robots-Tag), no sitemap, robots.txt disallows AI crawlers (Googlebot and Bingbot stay allowed only so they can read the noindex; full Disallow later, only when Sahil says), and no links to hidden tools from kept tools or the hub. Tools stay usable by direct link. Earlier clean-up (12 Nov): noindex_pages on kept tools stays as is for now. Apply: node tools/index-plan.mjs. Undo: empty 'hidden' and run it again. 18 Dec 2026 (Sahil asked to fix the low-quality pages and rebuild trust): BellBook moved from 'hidden' to 'keep' (its /today page was the best performer before the hide), with its six zero-impression planner pages in noindex_pages.",
  "keep": [
   "goaltally",
   "paneldex",
   "ticketrun",
   "preplabel",
-  "labelfit"
+  "labelfit",
+  "bellbook"
  ],
  "hidden": [
   "invoicekit",
   "gradledger",
   "roomproof",
   "collabrate",
-  "bellbook",
   "giftstub",
   "streamweek",
   "punchperk",
@@ -29,10 +29,20 @@
    "print-shipping-label-from-phone.html",
    "royal-mail-label-6x4.html",
    "split-shipping-label-and-packing-slip.html"
+  ],
+  "bellbook": [
+   "6-day-cycle-calendar.html",
+   "ab-day-lesson-planner.html",
+   "block-schedule-calendar.html",
+   "dated-lesson-plan-book.html",
+   "second-semester-lesson-planner.html",
+   "teacher-planner-2027-2028.html"
   ]
  },
  "related": {
-  "goaltally": [],
+  "goaltally": [
+   "bellbook"
+  ],
   "paneldex": [
    "labelfit"
   ],
@@ -62,8 +72,7 @@
    "labelfit"
   ],
   "bellbook": [
-   "ticketrun",
-   "labelfit"
+   "goaltally"
   ],
   "giftstub": [
    "ticketrun",
