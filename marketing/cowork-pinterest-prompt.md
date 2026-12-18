@@ -1,5 +1,7 @@
 # Cowork: daily Pinterest posting
 
+> **Paused 18 Dec 2026 (Sahil):** mini tools pins stopped. The pins-daily workflow is disabled and schedule.json has no posts, so the Cowork task finds nothing to post. The 201 mini tools posts are kept in sites/hub/pins/schedule-minitools-paused.json. Pinterest now moves to Rooh Salon Software posts.
+
 Hand the prompt below to Claude Cowork as a **scheduled task that runs 3 times a day**, spread over the US day (most visitors are American): **9:00 AM, 1:00 PM and 8:00 PM US Eastern** (6:30 PM, 10:30 PM and 5:30 AM IST; one hour later in IST after US daylight saving ends on 1 Nov). Each run posts one pin.
 
 **Before the first run (one-time, 5 minutes)**
