@@ -16,14 +16,11 @@
 - [Raffle ticket template, 8 per page](https://raffle.roohsites.com/raffle-ticket-template-8-per-page): 2 x 4 layout, sizes and comparison with 10 per page.
 
 ## Lucky draw coupons (India)
-- [Lucky draw coupon generator](https://raffle.roohsites.com/lucky-draw-coupon-generator): free numbered coupons with matching stubs, 10 per A4 page, prize tiers, printing and cutting, running the draw fairly.
-- [Lucky draw coupons 1 to 1000](https://raffle.roohsites.com/lucky-draw-coupons-1-to-1000): 100 A4 sheets, numbers 0001-1000, cut-and-stack piles of 100, books of 25 or 50, keeping stubs safe.
+- [Lucky draw coupon generator](https://raffle.roohsites.com/lucky-draw-coupon-generator): free numbered coupons with matching stubs, 10 per A4 page, prize tiers, printing and cutting, big draws of 1,000 coupons, running the draw fairly.
 - [Diwali lucky draw coupons](https://raffle.roohsites.com/diwali-lucky-draw-coupons): coupons for Diwali melas, housing society get-togethers and office parties, with a plan counted back from the event day.
 
 ## Number ranges
-- [Raffle tickets 1-100](https://raffle.roohsites.com/raffle-tickets-1-100): 10 sheets at 10 per page.
-- [Raffle tickets 1-500](https://raffle.roohsites.com/raffle-tickets-1-500): 50 sheets, cut-and-stack piles of 50.
-- [Raffle tickets 1-1000](https://raffle.roohsites.com/raffle-tickets-1-1000): 100 sheets, numbers 0001-1000.
+- [Raffle tickets 1-100, 1-500 and 1-1000](https://raffle.roohsites.com/raffle-tickets-1-1000): free numbered PDFs for each run, which run to choose, money raised, prize odds, seller books.
 
 ## Guides
 - [How to number raffle tickets in Word](https://raffle.roohsites.com/how-to-number-raffle-tickets-in-word): SEQ fields (\c repeats the number on the stub), mail merge, common problems.

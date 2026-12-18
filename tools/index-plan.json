@@ -104,7 +104,9 @@
    "task-analysis-data-sheet-blank": "task-analysis-data-sheet"
   },
   "ticketrun": {
-   "raffle-tickets-8-per-page-1-200": "raffle-ticket-template-8-per-page"
+   "raffle-tickets-8-per-page-1-200": "raffle-ticket-template-8-per-page",
+   "raffle-tickets-1-100": "raffle-tickets-1-1000",
+   "raffle-tickets-1-500": "raffle-tickets-1-1000"
   }
  }
 }

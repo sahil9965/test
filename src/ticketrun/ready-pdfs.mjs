@@ -13,7 +13,7 @@ import { fileURLToPath, pathToFileURL } from "node:url";
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "../..");
 const BLANK = { subtitle: "Prize: ____________________", date: "Drawing: ______________________", venue: "Event: ______________________________", price: "$_____" };
 const KEEP = "Keep this ticket. The winner must show the matching number.";
-const raffle = n => ({ page: `/raffle-tickets-1-${n}`, file: `raffle-tickets-1-${n}`, preset: "raffle", end: n, what: "raffle tickets with stubs",
+const raffle = n => ({ page: "/raffle-tickets-1-1000", file: `raffle-tickets-1-${n}`, preset: "raffle", end: n, what: "raffle tickets with stubs",
   docTitle: `Raffle Tickets 1-${n} Printable, Numbered with Stubs`, over: { typeLabel: "Raffle ticket", title: "Raffle", ...BLANK, fine: KEEP } });
 
 // page: the landing page that links the file; what: words used in the link sentence; over: text that replaces the preset's example text

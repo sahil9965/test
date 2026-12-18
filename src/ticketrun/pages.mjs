@@ -1,5 +1,8 @@
 // Generates every TicketRun page (home, landing pages, about, privacy) from one layout.
 // Usage: node src/ticketrun/pages.mjs   (writes into sites/ticketrun/)
+// 18 Dec 2026: /raffle-tickets-1-100 and /raffle-tickets-1-500 were merged into /raffle-tickets-1-1000 (now one page for all three runs)
+// and /lucky-draw-coupons-1-to-1000 into /lucky-draw-coupon-generator, with 301s in sites/ticketrun/vercel.json. The committed HTML of
+// those two pages is the source of truth; RANGE 100/500 and the lucky 1-1000 page below are kept only as history. Do not run this script.
 import { writeFileSync, readFileSync, existsSync } from "node:fs";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -29,7 +32,7 @@ const FOOT = `  <footer class="site">
     <div class="cols">
       <div><h4>${NAME}</h4><ul><li><a href="/">Raffle ticket generator</a></li><li><a href="/numbered-raffle-ticket-generator">Numbered ticket generator</a></li><li><a href="/raffle-winner-picker">Raffle winner picker</a></li><li><a href="/about">About</a></li><li><a href="/privacy">Privacy &amp; Terms</a></li></ul></div>
       <div><h4>Ticket types</h4><ul><li><a href="/50-50-raffle-tickets">50/50 raffle tickets</a></li><li><a href="/coat-check-tickets">Coat check tickets</a></li><li><a href="/drink-tickets">Drink tickets</a></li><li><a href="/door-prize-tickets">Door prize tickets</a></li><li><a href="/christmas-raffle-tickets">Christmas raffle tickets</a></li><li><a href="/turkey-raffle-tickets">Turkey raffle tickets</a></li><li><a href="/meal-tickets">Meal tickets</a></li><li><a href="/lucky-draw-coupon-generator">Lucky draw coupons</a></li><li><a href="/raffle-ticket-template-8-per-page">8 per page template</a></li></ul></div>
-      <div><h4>Number ranges</h4><ul><li><a href="/raffle-tickets-1-100">Raffle tickets 1-100</a></li><li><a href="/raffle-tickets-1-500">Raffle tickets 1-500</a></li><li><a href="/raffle-tickets-1-1000">Raffle tickets 1-1000</a></li><li><a href="/how-to-number-raffle-tickets-in-word">Numbering tickets in Word</a></li></ul></div>
+      <div><h4>Number ranges</h4><ul><li><a href="/raffle-tickets-1-1000">Raffle tickets 1-100 to 1-1000</a></li><li><a href="/how-to-number-raffle-tickets-in-word">Numbering tickets in Word</a></li></ul></div>
       <div><h4>More free tools</h4><!--NETWORK:START--><!--NETWORK:END--></div>
     </div>
     <p>© 2026 ${NAME} · Free tools that respect your privacy. ${NAME} is an independent tool, not affiliated with Microsoft or any ticket or paper supplier.</p>
@@ -48,8 +51,7 @@ const RELATED = `      <h2>More ticket types and guides</h2>
         <li><a href="/meal-tickets">Meal tickets</a></li>
         <li><a href="/lucky-draw-coupon-generator">Lucky draw coupons</a></li>
         <li><a href="/raffle-ticket-template-8-per-page">8 per page template</a></li>
-        <li><a href="/raffle-tickets-1-500">Raffle tickets 1-500</a></li>
-        <li><a href="/raffle-tickets-1-1000">Raffle tickets 1-1000</a></li>
+        <li><a href="/raffle-tickets-1-1000">Raffle tickets 1-100 to 1-1000</a></li>
         <li><a href="/how-to-number-raffle-tickets-in-word">Number tickets in Word</a></li>
         <li><a href="/raffle-winner-picker">Raffle winner picker</a></li>
       </ul>`;
@@ -195,7 +197,7 @@ const homeHowTo = {
     { "@type": "HowToStep", name: "Download and print", text: "Click Download PDF and print at 100% (Actual size). Cut along the crop marks and tear or fold along the dashed stub line." },
   ],
 };
-const rangeRows = [100, 250, 500, 1000, 2000].map(N => `<tr><td>${[100, 500, 1000].includes(N) ? `<a href="/raffle-tickets-1-${N}">1–${n(N)}</a>` : `1–${n(N)}`}</td><td>${Math.ceil(N / 8)}</td><td>${Math.ceil(N / 10)}</td><td>${String(N).length === 4 ? "0001" : "001"}–${N}</td></tr>`).join("\n          ");
+const rangeRows = [100, 250, 500, 1000, 2000].map(N => `<tr><td>${[100, 500, 1000].includes(N) ? `<a href="/raffle-tickets-1-1000">1–${n(N)}</a>` : `1–${n(N)}`}</td><td>${Math.ceil(N / 8)}</td><td>${Math.ceil(N / 10)}</td><td>${String(N).length === 4 ? "0001" : "001"}–${N}</td></tr>`).join("\n          ");
 const home = {
   path: "/",
   title: "Printable Raffle Tickets with Numbers — Free PDF | TicketRun",
@@ -418,7 +420,7 @@ const INR = v => "₹" + Number(v).toLocaleString("en-IN");
 const LEGAL_IN = `<p class="note"><strong>Check local rules before you start.</strong> Rules on lucky draws and lotteries differ between Indian states. These coupons are meant for community occasions such as society functions, school fetes and office parties. If you plan to sell coupons to the public, or the prizes are large, check local rules first. This page is general information, not legal advice.</p>`;
 const LUCKY_LEGAL = ["Is a lucky draw legal?", "Rules on lucky draws and lotteries differ between Indian states. For a draw where coupons are sold to the public or the prizes are large, check local rules before you start. This site does not give legal advice."];
 const LUCKY_RELATED = cur => {
-  const L = [["/lucky-draw-coupon-generator", "Lucky draw coupon generator"], ["/lucky-draw-coupons-1-to-1000", "Lucky draw coupons 1 to 1000"], ["/diwali-lucky-draw-coupons", "Diwali lucky draw coupons"], ["/raffle-winner-picker", "Winner picker for the draw"], ["/door-prize-tickets", "Free entry tickets with stubs"], ["/numbered-raffle-ticket-generator", "Prefixes, digits and number order"]];
+  const L = [["/lucky-draw-coupon-generator", "Lucky draw coupon generator"], ["/diwali-lucky-draw-coupons", "Diwali lucky draw coupons"], ["/raffle-winner-picker", "Winner picker for the draw"], ["/door-prize-tickets", "Free entry tickets with stubs"], ["/numbered-raffle-ticket-generator", "Prefixes, digits and number order"]];
   return `      <h2>More lucky draw guides</h2>\n      <ul class="related">\n${L.filter(([h]) => h !== cur).map(([h, t]) => `        <li><a href="${h}">${t}</a></li>`).join("\n")}\n      </ul>`;
 };
 const lucky1000 = [10, 20, 50, 100];
