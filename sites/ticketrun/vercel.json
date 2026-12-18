@@ -58,6 +58,17 @@
   ],
   "redirects": [
     {
+      "source": "/:path*",
+      "missing": [
+        {
+          "type": "host",
+          "value": "raffle.roohsites.com"
+        }
+      ],
+      "destination": "https://raffle.roohsites.com/:path*",
+      "permanent": true
+    },
+    {
       "source": "/raffle-tickets-1-250",
       "destination": "/raffle-tickets-1-1000",
       "permanent": true
@@ -100,17 +111,6 @@
     {
       "source": "/lucky-draw-coupons-1-to-1000",
       "destination": "/lucky-draw-coupon-generator",
-      "permanent": true
-    },
-    {
-      "source": "/:path*",
-      "missing": [
-        {
-          "type": "host",
-          "value": "raffle.roohsites.com"
-        }
-      ],
-      "destination": "https://raffle.roohsites.com/:path*",
       "permanent": true
     }
   ]
