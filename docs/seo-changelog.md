@@ -2,6 +2,14 @@
 
 One dated entry per change: date, tool, page, what, why. Newest first.
 
+## 2026-12-18: quality pass after the November core update (Sahil: "fix these low-quality pages", branch claude/seo-quality-fixes-2026-12, not live)
+- **Amazon blocks removed** from the five kept tools and BellBook (67 pages; tools/affiliate.json, _comment says how to restore). Hidden tools unchanged. Gives up any small affiliate income on those pages.
+- **FAQPage/HowTo JSON-LD dropped** on kept tools by new tools/schema-trim.mjs, run from finalize.mjs (71 pages incl. BellBook). Visible FAQs and steps stay; BreadcrumbList, WebApplication and Article stay. Google shows neither rich result for sites like these, and identical markup on every page reads as templated.
+- **TicketRun 20 -> 17 pages:** /raffle-tickets-1-100 and /raffle-tickets-1-500 (about half their main text shared with 1-1000, Dec audit C4 FAIL) merged into /raffle-tickets-1-1000, rewritten as one page for all three runs (which run, money, odds, seller books, print). /lucky-draw-coupons-1-to-1000 merged into /lucky-draw-coupon-generator (new section "A big draw: 1,000 coupons or more"). 301s in vercel.json; /raffle-tickets-1-250 retargeted to 1-1000 (no chain); 1-100/1-500 PDFs kept with pdf_canonical to the merged page. Links, llms.txt, hub, src mirrors updated. Pinterest pins to the old URLs now redirect.
+- **BellBook back in search:** moved from hidden to keep in tools/index-plan.json. Indexable: /, /today, /rotating-schedule-calendar-maker, /about, /privacy; the six planner pages with no impressions are noindex. Robots, X-Robots-Tag and sitemap restored; hub lists it again; GoalTally and BellBook link to each other in the footer; About gets "Who runs it".
+- **Not done:** GoalTally merges (no page pair shares more than 20% of its text, so nothing to merge); more text on the GoalTally, PaneldEx and TicketRun homes (1,200 to 1,700 words of unique text already; their problem is trust and links, not length).
+- **Why:** indexed pages fell from 160 to 101 by 9 Nov and impressions from ~76 to ~10 a day after the 10 Nov core update; no manual action. These remove the patterns that core updates discount (affiliate boxes on thin tool pages, same-template range pages, identical rich-result markup) and bring back the best performer.
+
 ## 2026-12-03: PaneldEx home downloads line, directory example (page map docs/seo-pagemaps/paneldex.md)
 - **/ (home):** a "Downloads" line in the first screen naming the PDF, Excel (.xlsx, live per-leg totals), CSV (importable), door directory and label sheet, with a link to the editor. Last-updated 3 Dec.
 - **/circuit-breaker-directory-printable:** real example image of the directory PDF made by the tool from its built-in example (img/door-directory-example.png, 605 x 935), with a short explanation. Last-updated 3 Dec.
