@@ -2,6 +2,11 @@
 
 One dated entry per change: date, tool, page, what, why. Newest first.
 
+## 2026-12-20: links between the kept tools, TicketRun generator page merged into home (Sahil: "Go for it", after the 20 Dec reading)
+- **Why:** Search Console (Pages report 14 Dec, Links report) showed only LabelFit (82 internal links) and PrepLabel (72) still indexed; GoalTally 2 pages, TicketRun 3, PanelDex 0, their homes "crawled, currently not indexed". No outside links to any mini tool. Keyword use on dropped pages (0.6-3.7%) is lower than on the indexed ones (1.8-6.4%); no TicketRun duplicates flagged. Crawling healthy (94% 200, no 403/5xx), no manual action.
+- **Footer links:** tools/index-plan.json "related" rebalanced so every kept tool gets links from two others: GoalTally <-> BellBook <-> TicketRun, PanelDex <-> LabelFit <-> PrepLabel. GoalTally pages get a contextual BellBook link (tools/toollinks.json).
+- **TicketRun 17 -> 16 pages:** /numbered-raffle-ticket-generator (same searches as the home page) 301 to /. Its number formats, seller books and generator-vs-Word sections moved to the home page; home title now "Raffle Ticket Generator: Printable Numbered Tickets, Free"; links, llms.txt, src mirror updated.
+
 ## 2026-12-18: quality pass after the November core update (Sahil: "fix these low-quality pages", branch claude/seo-quality-fixes-2026-12, not live)
 - **Amazon blocks removed** from the five kept tools and BellBook (67 pages; tools/affiliate.json, _comment says how to restore). Hidden tools unchanged. Gives up any small affiliate income on those pages.
 - **FAQPage/HowTo JSON-LD dropped** on kept tools by new tools/schema-trim.mjs, run from finalize.mjs (71 pages incl. BellBook). Visible FAQs and steps stay; BreadcrumbList, WebApplication and Article stay. Google shows neither rich result for sites like these, and identical markup on every page reads as templated.

@@ -1,7 +1,8 @@
 // Generates every TicketRun page (home, landing pages, about, privacy) from one layout.
 // Usage: node src/ticketrun/pages.mjs   (writes into sites/ticketrun/)
 // 18 Dec 2026: /raffle-tickets-1-100 and /raffle-tickets-1-500 were merged into /raffle-tickets-1-1000 (now one page for all three runs)
-// and /lucky-draw-coupons-1-to-1000 into /lucky-draw-coupon-generator, with 301s in sites/ticketrun/vercel.json. The committed HTML of
+// and /lucky-draw-coupons-1-to-1000 into /lucky-draw-coupon-generator; 20 Dec 2026: /numbered-raffle-ticket-generator merged into / (its
+// number formats, seller books and comparison sections moved to the home page), with 301s in sites/ticketrun/vercel.json. The committed HTML of
 // those two pages is the source of truth; RANGE 100/500 and the lucky 1-1000 page below are kept only as history. Do not run this script.
 import { writeFileSync, readFileSync, existsSync } from "node:fs";
 import { join, dirname } from "node:path";
@@ -30,7 +31,7 @@ const S = { l8: size("letter", 8), l10: size("letter", 10), l20: size("letter", 
 
 const FOOT = `  <footer class="site">
     <div class="cols">
-      <div><h4>${NAME}</h4><ul><li><a href="/">Raffle ticket generator</a></li><li><a href="/numbered-raffle-ticket-generator">Numbered ticket generator</a></li><li><a href="/raffle-winner-picker">Raffle winner picker</a></li><li><a href="/about">About</a></li><li><a href="/privacy">Privacy &amp; Terms</a></li></ul></div>
+      <div><h4>${NAME}</h4><ul><li><a href="/">Raffle ticket generator</a></li><li><a href="/raffle-winner-picker">Raffle winner picker</a></li><li><a href="/about">About</a></li><li><a href="/privacy">Privacy &amp; Terms</a></li></ul></div>
       <div><h4>Ticket types</h4><ul><li><a href="/50-50-raffle-tickets">50/50 raffle tickets</a></li><li><a href="/coat-check-tickets">Coat check tickets</a></li><li><a href="/drink-tickets">Drink tickets</a></li><li><a href="/door-prize-tickets">Door prize tickets</a></li><li><a href="/christmas-raffle-tickets">Christmas raffle tickets</a></li><li><a href="/turkey-raffle-tickets">Turkey raffle tickets</a></li><li><a href="/meal-tickets">Meal tickets</a></li><li><a href="/lucky-draw-coupon-generator">Lucky draw coupons</a></li><li><a href="/raffle-ticket-template-8-per-page">8 per page template</a></li></ul></div>
       <div><h4>Number ranges</h4><ul><li><a href="/raffle-tickets-1-1000">Raffle tickets 1-100 to 1-1000</a></li><li><a href="/how-to-number-raffle-tickets-in-word">Numbering tickets in Word</a></li></ul></div>
       <div><h4>More free tools</h4><!--NETWORK:START--><!--NETWORK:END--></div>
@@ -41,7 +42,7 @@ const FOOT = `  <footer class="site">
 const RELATED = `      <h2>More ticket types and guides</h2>
       <ul class="related">
         <li><a href="/">Raffle tickets with numbers</a></li>
-        <li><a href="/numbered-raffle-ticket-generator">Numbered ticket generator</a></li>
+        
         <li><a href="/50-50-raffle-tickets">50/50 raffle tickets</a></li>
         <li><a href="/coat-check-tickets">Coat check tickets</a></li>
         <li><a href="/drink-tickets">Drink tickets</a></li>

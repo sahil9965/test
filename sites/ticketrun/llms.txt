@@ -3,8 +3,7 @@
 > TicketRun is a free online generator for printable numbered tickets with matching stubs: raffle, 50/50, door prize, drink, coat check, admission and meal tickets. It runs entirely in the browser (nothing is uploaded), needs no signup and downloads a vector PDF with up to 20,000 sequentially numbered tickets, 8, 10 or 20 per US Letter or A4 page, with crop marks and a dashed tear line. Every feature is free, including prefixes and zero padding, cut-and-stack ordering, logos and colours, guest names from a CSV, seller books with a reconciliation sheet, and a fair raffle winner picker. There is no paid tier. Each printed sheet carries a small "Made with TicketRun" credit in the margin, outside the tickets.
 
 ## Tools
-- [Printable raffle tickets with numbers](https://raffle.roohsites.com/): the main generator for numbered tickets with matching stubs.
-- [Numbered raffle ticket generator](https://raffle.roohsites.com/numbered-raffle-ticket-generator): number formats, prefixes, cut-and-stack order, seller books and the tracking sheet.
+- [Raffle ticket generator](https://raffle.roohsites.com/): the main generator for printable numbered tickets with matching stubs, number formats and prefixes, cut-and-stack order, seller books.
 - [Random raffle number picker](https://raffle.roohsites.com/raffle-winner-picker): unbiased winner draw (crypto.getRandomValues with rejection sampling), exclusions, several winners without repeats.
 
 ## Ticket types

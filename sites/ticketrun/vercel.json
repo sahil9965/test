@@ -112,6 +112,11 @@
       "source": "/lucky-draw-coupons-1-to-1000",
       "destination": "/lucky-draw-coupon-generator",
       "permanent": true
+    },
+    {
+      "source": "/numbered-raffle-ticket-generator",
+      "destination": "/",
+      "permanent": true
     }
   ]
 }

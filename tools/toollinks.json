@@ -107,7 +107,13 @@
     "/today": []
   },
   "goaltally": {
-    "*": []
+    "*": [
+      [
+        "https://abday.roohsites.com/",
+        "A/B day calendar generator",
+        "plan sessions and data days around an A/B or rotating school schedule"
+      ]
+    ]
   },
   "roomproof": {
     "*": [

@@ -1,5 +1,5 @@
 {
- "_note": "3 Dec 2026 (Sahil, FINAL, via Assistant): kept = the five tools in 'keep'; every other tool is hidden completely: noindex,nofollow,noarchive (meta + X-Robots-Tag), no sitemap, robots.txt disallows AI crawlers (Googlebot and Bingbot stay allowed only so they can read the noindex; full Disallow later, only when Sahil says), and no links to hidden tools from kept tools or the hub. Tools stay usable by direct link. Earlier clean-up (12 Nov): noindex_pages on kept tools stays as is for now. Apply: node tools/index-plan.mjs. Undo: empty 'hidden' and run it again. 18 Dec 2026 (Sahil asked to fix the low-quality pages and rebuild trust): BellBook moved from 'hidden' to 'keep' (its /today page was the best performer before the hide), with its six zero-impression planner pages in noindex_pages.",
+ "_note": "3 Dec 2026 (Sahil, FINAL, via Assistant): kept = the five tools in 'keep'; every other tool is hidden completely: noindex,nofollow,noarchive (meta + X-Robots-Tag), no sitemap, robots.txt disallows AI crawlers (Googlebot and Bingbot stay allowed only so they can read the noindex; full Disallow later, only when Sahil says), and no links to hidden tools from kept tools or the hub. Tools stay usable by direct link. Earlier clean-up (12 Nov): noindex_pages on kept tools stays as is for now. Apply: node tools/index-plan.mjs. Undo: empty 'hidden' and run it again. 18 Dec 2026 (Sahil asked to fix the low-quality pages and rebuild trust): BellBook moved from 'hidden' to 'keep' (its /today page was the best performer before the hide), with its six zero-impression planner pages in noindex_pages. 20 Dec 2026 (Sahil: add the links, then go live): 'related' rebalanced so every kept tool gets footer links from two others (Search Console showed only LabelFit and PrepLabel, the two heavily linked tools, still indexed).",
  "keep": [
   "goaltally",
   "paneldex",
@@ -41,19 +41,24 @@
  },
  "related": {
   "goaltally": [
-   "bellbook"
+   "bellbook",
+   "ticketrun"
   ],
   "paneldex": [
-   "labelfit"
+   "labelfit",
+   "preplabel"
   ],
   "ticketrun": [
-   "labelfit"
+   "bellbook",
+   "goaltally"
   ],
   "preplabel": [
-   "labelfit"
+   "labelfit",
+   "paneldex"
   ],
   "labelfit": [
-   "preplabel"
+   "preplabel",
+   "paneldex"
   ],
   "invoicekit": [
    "ticketrun",
@@ -72,7 +77,8 @@
    "labelfit"
   ],
   "bellbook": [
-   "goaltally"
+   "goaltally",
+   "ticketrun"
   ],
   "giftstub": [
    "ticketrun",
