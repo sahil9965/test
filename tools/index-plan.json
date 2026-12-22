@@ -123,5 +123,9 @@
    "raffle-tickets-1-100": "raffle-tickets-1-1000",
    "raffle-tickets-1-500": "raffle-tickets-1-1000"
   }
+ },
+ "google_noindex": {
+  "on": true,
+  "_note": "22 Dec 2026, Sahil: take the mini tools out of Google only, keep Bing and ChatGPT. Applied by tools/google-noindex.mjs (also run by finalize.mjs): googlebot-only meta and X-Robots-Tag on every live, non-hidden tool and the hub. Undo: set on to false, run node tools/google-noindex.mjs, commit, push to the live branch."
  }
 }

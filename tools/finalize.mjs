@@ -4,6 +4,7 @@
 //  2. Inject the cross-site "More free tools" footer links (tools/network.mjs).
 //  3. Put the favicon link block (tools/favicons.mjs) into every page.
 //  3b. Drop FAQPage/HowTo JSON-LD on the kept tools (tools/schema-trim.mjs).
+//  3c. Google-only noindex switch (tools/google-noindex.mjs, "google_noindex" in tools/index-plan.json).
 //  4. Run the SEO linter on every site and exit non-zero if any site has errors.
 // Usage: node tools/finalize.mjs
 import { readFileSync, writeFileSync, existsSync } from "node:fs";
@@ -28,6 +29,7 @@ execFileSync("node", [join(root, "tools/network.mjs")], { stdio: "inherit" });
 execFileSync("node", [join(root, "tools/toollinks.mjs")], { stdio: "inherit" });
 execFileSync("node", [join(root, "tools/affiliate.mjs")], { stdio: "inherit" });
 execFileSync("node", [join(root, "tools/schema-trim.mjs")], { stdio: "inherit" });
+execFileSync("node", [join(root, "tools/google-noindex.mjs")], { stdio: "inherit" });
 execFileSync("node", [join(root, "tools/leadline.mjs")], { stdio: "inherit" });
 execFileSync("node", [join(root, "tools/umami.mjs")], { stdio: "inherit" });
 execFileSync("node", [join(root, "tools/favicons.mjs")], { stdio: "inherit" });

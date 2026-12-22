@@ -2,6 +2,12 @@
 
 One dated entry per change: date, tool, page, what, why. Newest first.
 
+## 2026-12-22: Google-only noindex switch, prepared, NOT live (Sahil: "remove them from google completely for now ... let them rely on" Bing and ChatGPT)
+- **What:** new tools/google-noindex.mjs, switched by "google_noindex": {"on": true} in tools/index-plan.json and run by finalize.mjs. Every page of the six kept tools (LabelFit, PrepLabel, TicketRun, GoalTally, BellBook, PanelDex) and the hub gets `<meta name="googlebot" content="noindex">` (82 pages), and each site's vercel.json "/(.*)" rule sends `X-Robots-Tag: googlebot: noindex` (covers PDFs and images). index-plan.mjs now leaves that header alone.
+- **Not touched:** robots.txt (Google must still crawl to see the noindex), sitemaps, Bingbot/OAI-SearchBot/GPTBot/ChatGPT-User access, hidden tools (already noindex for every crawler), roohsites.com, booking and salon pages (not in this repo's sites/).
+- **Data:** Search Console 23 Nov-20 Dec: 0 clicks on every tool subdomain and the hub; property total 1 click, 134 impressions.
+- **Undo:** set "on" to false, `node tools/google-noindex.mjs`, commit, push to the live branch; then request indexing in Search Console. Google takes weeks to bring pages back.
+
 ## 2026-12-20: links between the kept tools, TicketRun generator page merged into home (Sahil: "Go for it", after the 20 Dec reading)
 - **Why:** Search Console (Pages report 14 Dec, Links report) showed only LabelFit (82 internal links) and PrepLabel (72) still indexed; GoalTally 2 pages, TicketRun 3, PanelDex 0, their homes "crawled, currently not indexed". No outside links to any mini tool. Keyword use on dropped pages (0.6-3.7%) is lower than on the indexed ones (1.8-6.4%); no TicketRun duplicates flagged. Crawling healthy (94% 200, no 403/5xx), no manual action.
 - **Footer links:** tools/index-plan.json "related" rebalanced so every kept tool gets links from two others: GoalTally <-> BellBook <-> TicketRun, PanelDex <-> LabelFit <-> PrepLabel. GoalTally pages get a contextual BellBook link (tools/toollinks.json).

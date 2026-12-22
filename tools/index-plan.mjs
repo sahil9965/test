@@ -61,10 +61,10 @@ for (const s of sites) {
     const vj = JSON.parse(readFileSync(vjPath, "utf8"));
     const rule = (vj.headers || []).find(r => r.source === "/(.*)");
     if (rule) {
-      const have = rule.headers.findIndex(h => h.key === "X-Robots-Tag");
+      const have = rule.headers.findIndex(h => h.key === "X-Robots-Tag" && h.value !== "googlebot: noindex");
       if (hidden && have < 0) rule.headers.push({ key: "X-Robots-Tag", value: HIDDEN_HEADER });
       if (hidden && have >= 0) rule.headers[have].value = HIDDEN_HEADER;
-      if (!hidden && have >= 0) rule.headers.splice(have, 1);
+      if (!hidden && have >= 0 && rule.headers[have].value === HIDDEN_HEADER) rule.headers.splice(have, 1); // leave the googlebot-only header (tools/google-noindex.mjs)
       const text = JSON.stringify(vj, null, 2) + "\n";
       if (text !== readFileSync(vjPath, "utf8")) { writeFileSync(vjPath, text); changed++; }
     } else if (hidden) { console.error(`index-plan: ${s.slug}/vercel.json has no "/(.*)" header rule`); process.exitCode = 1; }
